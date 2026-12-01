@@ -1,0 +1,1826 @@
+{
+  "checked_at_utc": "2026-12-01T04:52:57.788757+00:00",
+  "theorems": 162,
+  "module_theorems": {
+    "EMFInequalities/RealNumbers.lean": 12,
+    "EMFInequalities/Vectors.lean": 7,
+    "EMFInequalities/Matrices.lean": 12,
+    "EMFInequalities/Probability.lean": 28,
+    "EMFInequalities/MatrixCauchySchwarz.lean": 11,
+    "EMFInequalities/Rademacher.lean": 20,
+    "EMFInequalities/RademacherVariables.lean": 13,
+    "EMFInequalities/Symmetrization.lean": 9,
+    "EMFInequalities/Bernstein.lean": 6,
+    "EMFInequalities/Maximal.lean": 12,
+    "EMFInequalities/Rosenthal.lean": 14,
+    "EMFInequalities/WhittleQuadratic.lean": 11,
+    "EMFInequalities/VonBahrEsseen.lean": 7
+  },
+  "audited_declarations": 177,
+  "declarations": [
+    {
+      "name": "Econometrics.Inequalities.realnum_abs_add_le",
+      "kind": "theorem",
+      "module": "EMFInequalities/RealNumbers.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_1",
+      "kind": "theorem",
+      "module": "EMFInequalities/RealNumbers.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_2",
+      "kind": "theorem",
+      "module": "EMFInequalities/RealNumbers.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_2_concave",
+      "kind": "theorem",
+      "module": "EMFInequalities/RealNumbers.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_3",
+      "kind": "theorem",
+      "module": "EMFInequalities/RealNumbers.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_3_concave",
+      "kind": "theorem",
+      "module": "EMFInequalities/RealNumbers.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_4",
+      "kind": "theorem",
+      "module": "EMFInequalities/RealNumbers.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.realnum_sum_rpow_le_one",
+      "kind": "theorem",
+      "module": "EMFInequalities/RealNumbers.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_8",
+      "kind": "theorem",
+      "module": "EMFInequalities/RealNumbers.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_5",
+      "kind": "theorem",
+      "module": "EMFInequalities/RealNumbers.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_6",
+      "kind": "theorem",
+      "module": "EMFInequalities/RealNumbers.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_7",
+      "kind": "theorem",
+      "module": "EMFInequalities/RealNumbers.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.vectorsPNorm",
+      "kind": "def",
+      "module": "EMFInequalities/Vectors.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.vectors_vnorm_eq_pnorm",
+      "kind": "theorem",
+      "module": "EMFInequalities/Vectors.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_9",
+      "kind": "theorem",
+      "module": "EMFInequalities/Vectors.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_10",
+      "kind": "theorem",
+      "module": "EMFInequalities/Vectors.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_11",
+      "kind": "theorem",
+      "module": "EMFInequalities/Vectors.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_12",
+      "kind": "theorem",
+      "module": "EMFInequalities/Vectors.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_13",
+      "kind": "theorem",
+      "module": "EMFInequalities/Vectors.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_14",
+      "kind": "theorem",
+      "module": "EMFInequalities/Vectors.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_15_frobenius",
+      "kind": "theorem",
+      "module": "EMFInequalities/Matrices.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_15_spectral",
+      "kind": "theorem",
+      "module": "EMFInequalities/Matrices.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_16_frobenius",
+      "kind": "theorem",
+      "module": "EMFInequalities/Matrices.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_16_spectral",
+      "kind": "theorem",
+      "module": "EMFInequalities/Matrices.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.matrices_abs_eigenvalue_le",
+      "kind": "theorem",
+      "module": "EMFInequalities/Matrices.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_17",
+      "kind": "theorem",
+      "module": "EMFInequalities/Matrices.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_18",
+      "kind": "theorem",
+      "module": "EMFInequalities/Matrices.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_19",
+      "kind": "theorem",
+      "module": "EMFInequalities/Matrices.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_20",
+      "kind": "theorem",
+      "module": "EMFInequalities/Matrices.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.matrices_sq_quad_bounds",
+      "kind": "theorem",
+      "module": "EMFInequalities/Matrices.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.matrices_eigen_real_form",
+      "kind": "theorem",
+      "module": "EMFInequalities/Matrices.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_21",
+      "kind": "theorem",
+      "module": "EMFInequalities/Matrices.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_22",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_23",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_24",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_25",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_26",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_26_lintegral",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.probability_convex_continuous",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_27",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_27_concave",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_28",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_28_concave",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.probability_convexOn_abs_rpow",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_29",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_30",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.probability_holder",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.probability_minkowski",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.probability_lyapunov",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.probability_fnorm_nonneg",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.probability_continuous_fnorm",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.probability_fnorm_transpose",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_31",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_32",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_34",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_35",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_36",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_37",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_38",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_39",
+      "kind": "theorem",
+      "module": "EMFInequalities/Probability.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.mcsMoment",
+      "kind": "def",
+      "module": "EMFInequalities/MatrixCauchySchwarz.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.mcs_integrable_mul",
+      "kind": "theorem",
+      "module": "EMFInequalities/MatrixCauchySchwarz.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.mcs_moment_transpose",
+      "kind": "theorem",
+      "module": "EMFInequalities/MatrixCauchySchwarz.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.mcs_memLp_mulVec",
+      "kind": "theorem",
+      "module": "EMFInequalities/MatrixCauchySchwarz.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.mcs_moment_mulVec_left",
+      "kind": "theorem",
+      "module": "EMFInequalities/MatrixCauchySchwarz.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.mcs_moment_mulVec_right",
+      "kind": "theorem",
+      "module": "EMFInequalities/MatrixCauchySchwarz.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.mcs_moment_sub_left",
+      "kind": "theorem",
+      "module": "EMFInequalities/MatrixCauchySchwarz.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.mcs_moment_sub_right",
+      "kind": "theorem",
+      "module": "EMFInequalities/MatrixCauchySchwarz.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.mcs_moment_posSemidef",
+      "kind": "theorem",
+      "module": "EMFInequalities/MatrixCauchySchwarz.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.mcs_moment_row_zero",
+      "kind": "theorem",
+      "module": "EMFInequalities/MatrixCauchySchwarz.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.mcs_range",
+      "kind": "theorem",
+      "module": "EMFInequalities/MatrixCauchySchwarz.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_33",
+      "kind": "theorem",
+      "module": "EMFInequalities/MatrixCauchySchwarz.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.radSign",
+      "kind": "def",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rad_sign_sq",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rad_abs_sign",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.radAvg",
+      "kind": "def",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rad_card",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.radAvg_const",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.radAvg_mono",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.radAvg_add",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.radAvg_const_mul",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.radAvg_sum",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.radAvg_nonneg",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.radAvg_prod",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.radAvg_neg",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_66",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.radAvg_exp_le",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.radAvg_sq",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.khintchineConst",
+      "kind": "def",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.khintchineConst_pos",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rad_rpow_le_exp",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rad_abs_rpow_eq",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.radAvg_khintchine",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rad_fin_nonempty",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.radAvg_max_khintchine",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rademacher.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rademacher",
+      "kind": "def",
+      "module": "EMFInequalities/RademacherVariables.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rademacher_apply",
+      "kind": "theorem",
+      "module": "EMFInequalities/RademacherVariables.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rademacher_isProbabilityMeasure",
+      "kind": "theorem",
+      "module": "EMFInequalities/RademacherVariables.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rademacher_singleton_one",
+      "kind": "theorem",
+      "module": "EMFInequalities/RademacherVariables.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rademacher_singleton_neg_one",
+      "kind": "theorem",
+      "module": "EMFInequalities/RademacherVariables.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rademacher_compl",
+      "kind": "theorem",
+      "module": "EMFInequalities/RademacherVariables.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rademacher_integral",
+      "kind": "theorem",
+      "module": "EMFInequalities/RademacherVariables.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rademacher_mgf",
+      "kind": "theorem",
+      "module": "EMFInequalities/RademacherVariables.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rademacher_integral_eq_radAvg",
+      "kind": "theorem",
+      "module": "EMFInequalities/RademacherVariables.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rademacher_pi_instance",
+      "kind": "theorem",
+      "module": "EMFInequalities/RademacherVariables.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_43",
+      "kind": "theorem",
+      "module": "EMFInequalities/RademacherVariables.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_45",
+      "kind": "theorem",
+      "module": "EMFInequalities/RademacherVariables.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_45_le_two",
+      "kind": "theorem",
+      "module": "EMFInequalities/RademacherVariables.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_46",
+      "kind": "theorem",
+      "module": "EMFInequalities/RademacherVariables.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.symm_integral_indep",
+      "kind": "theorem",
+      "module": "EMFInequalities/Symmetrization.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.symm_convex_perturb",
+      "kind": "theorem",
+      "module": "EMFInequalities/Symmetrization.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.symm_integrable_sum_rpow",
+      "kind": "theorem",
+      "module": "EMFInequalities/Symmetrization.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.symm_integrable_sumsq_rpow",
+      "kind": "theorem",
+      "module": "EMFInequalities/Symmetrization.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.symm_sign_bound",
+      "kind": "theorem",
+      "module": "EMFInequalities/Symmetrization.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.mzConst",
+      "kind": "def",
+      "module": "EMFInequalities/Symmetrization.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.mzConst_pos",
+      "kind": "theorem",
+      "module": "EMFInequalities/Symmetrization.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_47",
+      "kind": "theorem",
+      "module": "EMFInequalities/Symmetrization.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_44",
+      "kind": "theorem",
+      "module": "EMFInequalities/Symmetrization.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_48",
+      "kind": "theorem",
+      "module": "EMFInequalities/Symmetrization.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.bernstein_exp_le",
+      "kind": "theorem",
+      "module": "EMFInequalities/Bernstein.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.bernstein_upper",
+      "kind": "theorem",
+      "module": "EMFInequalities/Bernstein.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_40",
+      "kind": "theorem",
+      "module": "EMFInequalities/Bernstein.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_41",
+      "kind": "theorem",
+      "module": "EMFInequalities/Bernstein.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.bernstein_exponent",
+      "kind": "theorem",
+      "module": "EMFInequalities/Bernstein.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.bernstein_printed_false",
+      "kind": "theorem",
+      "module": "EMFInequalities/Bernstein.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.maximalTrunc",
+      "kind": "def",
+      "module": "EMFInequalities/Maximal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.maximal_sum_trunc",
+      "kind": "theorem",
+      "module": "EMFInequalities/Maximal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.maximal_block_indep",
+      "kind": "theorem",
+      "module": "EMFInequalities/Maximal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.maximal_trunc_measurable",
+      "kind": "theorem",
+      "module": "EMFInequalities/Maximal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.maximalFirstPassageSet",
+      "kind": "def",
+      "module": "EMFInequalities/Maximal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.maximal_firstPassageSet_measurable",
+      "kind": "theorem",
+      "module": "EMFInequalities/Maximal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.maximalFirstPassage",
+      "kind": "def",
+      "module": "EMFInequalities/Maximal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.maximal_firstPassage_eq",
+      "kind": "theorem",
+      "module": "EMFInequalities/Maximal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.maximal_firstPassage_measurable",
+      "kind": "theorem",
+      "module": "EMFInequalities/Maximal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.maximal_firstPassage_disjoint",
+      "kind": "theorem",
+      "module": "EMFInequalities/Maximal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.maximal_iUnion_firstPassage",
+      "kind": "theorem",
+      "module": "EMFInequalities/Maximal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.maximal_sq_indicator_mono",
+      "kind": "theorem",
+      "module": "EMFInequalities/Maximal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.maximal_sq_sum",
+      "kind": "theorem",
+      "module": "EMFInequalities/Maximal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_51",
+      "kind": "theorem",
+      "module": "EMFInequalities/Maximal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_52",
+      "kind": "theorem",
+      "module": "EMFInequalities/Maximal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.ros_rpow_le",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rosenthal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.ros_integrable_rpow",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rosenthal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rosMoment",
+      "kind": "def",
+      "module": "EMFInequalities/Rosenthal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.ros_moment_two",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rosenthal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.ros_moment_nonneg",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rosenthal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.ros_sq_sum",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rosenthal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.ros_integrable_T",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rosenthal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.ros_step",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rosenthal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.ros_integral_T",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rosenthal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.ros_base",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rosenthal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.ros_interp",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rosenthal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.ros_recursion",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rosenthal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rosConst",
+      "kind": "def",
+      "module": "EMFInequalities/Rosenthal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.rosConst_ge_one",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rosenthal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_50",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rosenthal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.ros_printed_false",
+      "kind": "theorem",
+      "module": "EMFInequalities/Rosenthal.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.wq_sum_moment",
+      "kind": "theorem",
+      "module": "EMFInequalities/WhittleQuadratic.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.wqInd",
+      "kind": "def",
+      "module": "EMFInequalities/WhittleQuadratic.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.wq_pair_avg",
+      "kind": "theorem",
+      "module": "EMFInequalities/WhittleQuadratic.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.wq_decouple",
+      "kind": "theorem",
+      "module": "EMFInequalities/WhittleQuadratic.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.wq_block_indep",
+      "kind": "theorem",
+      "module": "EMFInequalities/WhittleQuadratic.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.wq_integrable_quad",
+      "kind": "theorem",
+      "module": "EMFInequalities/WhittleQuadratic.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.wq_memLp_two",
+      "kind": "theorem",
+      "module": "EMFInequalities/WhittleQuadratic.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.wq_offdiag",
+      "kind": "theorem",
+      "module": "EMFInequalities/WhittleQuadratic.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.wq_radAvg_abs_rpow",
+      "kind": "theorem",
+      "module": "EMFInequalities/WhittleQuadratic.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.wq_lyapunov",
+      "kind": "theorem",
+      "module": "EMFInequalities/WhittleQuadratic.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.whittleQuadConst",
+      "kind": "def",
+      "module": "EMFInequalities/WhittleQuadratic.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_49",
+      "kind": "theorem",
+      "module": "EMFInequalities/WhittleQuadratic.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.wq_printed_exponent_false",
+      "kind": "theorem",
+      "module": "EMFInequalities/WhittleQuadratic.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_61",
+      "kind": "theorem",
+      "module": "EMFInequalities/VonBahrEsseen.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_64",
+      "kind": "theorem",
+      "module": "EMFInequalities/VonBahrEsseen.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.vbePsi",
+      "kind": "def",
+      "module": "EMFInequalities/VonBahrEsseen.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.vbe_core",
+      "kind": "theorem",
+      "module": "EMFInequalities/VonBahrEsseen.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.vbe_pointwise",
+      "kind": "theorem",
+      "module": "EMFInequalities/VonBahrEsseen.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.vbe_step",
+      "kind": "theorem",
+      "module": "EMFInequalities/VonBahrEsseen.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.vbe_sum",
+      "kind": "theorem",
+      "module": "EMFInequalities/VonBahrEsseen.lean"
+    },
+    {
+      "name": "Econometrics.Inequalities.eq_B_42",
+      "kind": "theorem",
+      "module": "EMFInequalities/VonBahrEsseen.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Econometrics.Inequalities.realnum_abs_add_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_2_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_3_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.realnum_sum_rpow_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.vectorsPNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.vectors_vnorm_eq_pnorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_15_frobenius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_15_spectral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_16_frobenius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_16_spectral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.matrices_abs_eigenvalue_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.matrices_sq_quad_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.matrices_eigen_real_form": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_26": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_26_lintegral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.probability_convex_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_27": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_27_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_28": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_28_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.probability_convexOn_abs_rpow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_29": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_30": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.probability_holder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.probability_minkowski": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.probability_lyapunov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.probability_fnorm_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.probability_continuous_fnorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.probability_fnorm_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_31": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_32": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_34": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_35": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_36": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_37": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_38": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_39": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.mcsMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.mcs_integrable_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.mcs_moment_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.mcs_memLp_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.mcs_moment_mulVec_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.mcs_moment_mulVec_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.mcs_moment_sub_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.mcs_moment_sub_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.mcs_moment_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.mcs_moment_row_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.mcs_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_33": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.radSign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rad_sign_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rad_abs_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.radAvg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rad_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.radAvg_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.radAvg_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.radAvg_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.radAvg_const_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.radAvg_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.radAvg_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.radAvg_prod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.radAvg_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_66": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.radAvg_exp_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.radAvg_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.khintchineConst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.khintchineConst_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rad_rpow_le_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rad_abs_rpow_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.radAvg_khintchine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rad_fin_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.radAvg_max_khintchine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rademacher": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rademacher_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rademacher_isProbabilityMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rademacher_singleton_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rademacher_singleton_neg_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rademacher_compl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rademacher_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rademacher_mgf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rademacher_integral_eq_radAvg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rademacher_pi_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_43": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_45": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_45_le_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_46": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.symm_integral_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.symm_convex_perturb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.symm_integrable_sum_rpow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.symm_integrable_sumsq_rpow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.symm_sign_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.mzConst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.mzConst_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_47": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_44": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_48": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.bernstein_exp_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.bernstein_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_40": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_41": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.bernstein_exponent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.bernstein_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.maximalTrunc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.maximal_sum_trunc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.maximal_block_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.maximal_trunc_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.maximalFirstPassageSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.maximal_firstPassageSet_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.maximalFirstPassage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.maximal_firstPassage_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.maximal_firstPassage_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.maximal_firstPassage_disjoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.maximal_iUnion_firstPassage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.maximal_sq_indicator_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.maximal_sq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_51": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_52": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.ros_rpow_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.ros_integrable_rpow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rosMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.ros_moment_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.ros_moment_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.ros_sq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.ros_integrable_T": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.ros_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.ros_integral_T": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.ros_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.ros_interp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.ros_recursion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rosConst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.rosConst_ge_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_50": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.ros_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.wq_sum_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.wqInd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.wq_pair_avg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.wq_decouple": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.wq_block_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.wq_integrable_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.wq_memLp_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.wq_offdiag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.wq_radAvg_abs_rpow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.wq_lyapunov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.whittleQuadConst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_49": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.wq_printed_exponent_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_61": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_64": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.vbePsi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.vbe_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.vbe_pointwise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.vbe_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.vbe_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Inequalities.eq_B_42": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "EMFInequalities/RealNumbers.lean": "fab2f4e22c2e747002a8bb9e79f9812f36708ff14717f8770ca67bc608458a3f",
+    "EMFInequalities/Vectors.lean": "bdd25af9810f1862615657afd55fa8db73b3fd467f2fbddf20a36df2e037ce56",
+    "EMFInequalities/Matrices.lean": "297e257f7710233c58853201df3114f13144ca7580cfc1c7c3917ec497092b6c",
+    "EMFInequalities/Probability.lean": "1962f5a22ef23adf7568b94845b91670cd47a079876129a787ef2c0650ccf788",
+    "EMFInequalities/MatrixCauchySchwarz.lean": "e0af9c3e4f07fc424de043f0a16770ffb439b626cdbe9ce8d6a55359b168d4ef",
+    "EMFInequalities/Rademacher.lean": "4292a7134001a047b226432c13b282d98118e9da47e6ff76672e0f91a0003b07",
+    "EMFInequalities/RademacherVariables.lean": "d46d2ad5802286ed3e435b6fee0ba4fc44277f655ad67b9720cebd81b0a2ee1b",
+    "EMFInequalities/Symmetrization.lean": "48fc5d0d3579940c99a2795b8581f02fb920da2a9869d615ff77061ba32efc72",
+    "EMFInequalities/Bernstein.lean": "57389ae74df9e85d4a344cfbf089c13a2558b916ad1636afa8098984b16a4a3c",
+    "EMFInequalities/Maximal.lean": "2e523d74117cbd75ef14b35dde3f5b2624371208dc653eb5cc5324af527728c6",
+    "EMFInequalities/Rosenthal.lean": "835441b8982923d0eed078dc92e651c195fc246f78351318d07624eb65de0345",
+    "EMFInequalities/WhittleQuadratic.lean": "79559a4f7662bcf7d40128f0b4859eb17f000535160d66815f18ce74c746a7a3",
+    "EMFInequalities/VonBahrEsseen.lean": "f3adfa8caea6c6ab464a31f8ad309372256c46feef799f2960ac9b42ab5f9d9f",
+    "EMFInequalities.lean": "c79ac32db129c44a39417d38204ca408cc5432f34d15c355cb073df48b4779b4",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "0f14197e4babd754cfa83adf66515a23d1d56696ded95962b8a16a2c4b701742",
+    "lake-manifest.json": "015d71974c444214551d07c4073fe503dd1c89aac72a86ba5ff0b532e6fd7b28",
+    "proof-manifest.json": "0f00778274977aa7f0db6ea9c2d64e0b55dca3b7b443bb711dcdde8909ca0806",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "5bc339c84c7fc4a7fae919752e258a536167bb093774b93146ddd0613592173a",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Probability and moment inequalities for econometric asymptotics: Hansen's Appendix B, from Jensen, Hoelder and Minkowski to Bernstein, symmetrisation, Khintchine, Marcinkiewicz-Zygmund, Whittle, Rosenthal and von Bahr-Esseen.",
+  "source": "Shared infrastructure for Fumio Hayashi, Econometrics (Princeton University Press, 2000) and Bruce E. Hansen, Econometrics (Princeton University Press, 2022): F2 Inequalities (Hansen Appendix B)"
+}

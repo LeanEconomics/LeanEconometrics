@@ -12,6 +12,7 @@ jobs:
       matrix:
         project:
           - Foundations/MatrixAlgebra
+          - Foundations/Inequalities
     defaults:
       run:
         working-directory: ${{ matrix.project }}

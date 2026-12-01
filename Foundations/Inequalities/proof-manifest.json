@@ -1,0 +1,35 @@
+{
+  "library": "EMFInequalities",
+  "modules": [
+    "EMFInequalities/RealNumbers.lean",
+    "EMFInequalities/Vectors.lean",
+    "EMFInequalities/Matrices.lean",
+    "EMFInequalities/Probability.lean",
+    "EMFInequalities/MatrixCauchySchwarz.lean",
+    "EMFInequalities/Rademacher.lean",
+    "EMFInequalities/RademacherVariables.lean",
+    "EMFInequalities/Symmetrization.lean",
+    "EMFInequalities/Bernstein.lean",
+    "EMFInequalities/Maximal.lean",
+    "EMFInequalities/Rosenthal.lean",
+    "EMFInequalities/WhittleQuadratic.lean",
+    "EMFInequalities/VonBahrEsseen.lean"
+  ],
+  "theorem_counts": {
+    "EMFInequalities/RealNumbers.lean": 12,
+    "EMFInequalities/Vectors.lean": 7,
+    "EMFInequalities/Matrices.lean": 12,
+    "EMFInequalities/Probability.lean": 28,
+    "EMFInequalities/MatrixCauchySchwarz.lean": 11,
+    "EMFInequalities/Rademacher.lean": 20,
+    "EMFInequalities/RademacherVariables.lean": 13,
+    "EMFInequalities/Symmetrization.lean": 9,
+    "EMFInequalities/Bernstein.lean": 6,
+    "EMFInequalities/Maximal.lean": 12,
+    "EMFInequalities/Rosenthal.lean": 14,
+    "EMFInequalities/WhittleQuadratic.lean": 11,
+    "EMFInequalities/VonBahrEsseen.lean": 7
+  },
+  "scope": "Probability and moment inequalities for econometric asymptotics: Hansen's Appendix B, from Jensen, Hoelder and Minkowski to Bernstein, symmetrisation, Khintchine, Marcinkiewicz-Zygmund, Whittle, Rosenthal and von Bahr-Esseen.",
+  "source": "Shared infrastructure for Fumio Hayashi, Econometrics (Princeton University Press, 2000) and Bruce E. Hansen, Econometrics (Princeton University Press, 2022): F2 Inequalities (Hansen Appendix B)"
+}
