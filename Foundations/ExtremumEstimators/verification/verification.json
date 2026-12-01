@@ -1,0 +1,2692 @@
+{
+  "checked_at_utc": "2026-12-01T12:23:31.666819+00:00",
+  "theorems": 232,
+  "module_theorems": {
+    "EMFExtremumEstimators/Basic.lean": 11,
+    "EMFExtremumEstimators/MeasurableArgmax.lean": 6,
+    "EMFExtremumEstimators/Consistency.lean": 13,
+    "EMFExtremumEstimators/ConvexityLemma.lean": 8,
+    "EMFExtremumEstimators/ConcaveConsistency.lean": 7,
+    "EMFExtremumEstimators/ULLN.lean": 4,
+    "EMFExtremumEstimators/MEstimators.lean": 10,
+    "EMFExtremumEstimators/Identification.lean": 13,
+    "EMFExtremumEstimators/MaximumLikelihood.lean": 9,
+    "EMFExtremumEstimators/GMM.lean": 10,
+    "EMFExtremumEstimators/MeanValue.lean": 8,
+    "EMFExtremumEstimators/AsymptoticNormality.lean": 17,
+    "EMFExtremumEstimators/ConditionalML.lean": 15,
+    "EMFExtremumEstimators/GMMNormality.lean": 10,
+    "EMFExtremumEstimators/Trinity.lean": 16,
+    "EMFExtremumEstimators/Constrained.lean": 17,
+    "EMFExtremumEstimators/Exercises.lean": 14,
+    "EMFExtremumEstimators/Instances.lean": 44
+  },
+  "audited_declarations": 263,
+  "declarations": [
+    {
+      "name": "Econometrics.ExtremumEstimators.IsExtremumEstimator",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.IsMEstimatorMin",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.ext_isMinOn_iff_neg",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.isMEstimatorMin_iff",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mObjective",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mObjective_eq_sampleMean",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mObjective_neg",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.gmmObjective",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.gmmObjective_isMaxOn_iff",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.hansenJ",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.hansenJ_isMinOn_iff",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_1_6",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_1_5",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.condML_eq_jointML",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_1_17",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.ml_invariant",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.marg_measurableSet",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MeasurableArgmax.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.margGood",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/MeasurableArgmax.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.marg_exists",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MeasurableArgmax.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.margNext",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/MeasurableArgmax.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.margIdx",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/MeasurableArgmax.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.marg_measurable_idx",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MeasurableArgmax.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.marg_invariant",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MeasurableArgmax.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.lemma_7_1",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MeasurableArgmax.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.lemma_7_1_min",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MeasurableArgmax.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.UnifTendstoInProb",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Consistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.unif_of_subset_measurable",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Consistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.unif_iff_sup",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Consistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.unif_vec_iff",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Consistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.unif_continuousOn_limit",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Consistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.IsWellSeparatedMax",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Consistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.IsWellSeparatedMin",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Consistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.wellSeparatedMin_iff",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Consistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.wellSeparatedMax_of_compact",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Consistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.wellSeparatedMin_of_compact",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Consistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.theorem_22_1_step1",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Consistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.theorem_22_1",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Consistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.theorem_22_1_max",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Consistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.cons_eventually",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Consistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_1",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Consistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_1_min",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Consistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.cvx_unif_of_finite",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConvexityLemma.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.cvx_exists_good",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConvexityLemma.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.cvx_limit_concaveOn",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConvexityLemma.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.cvxVertex",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/ConvexityLemma.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.cvx_dist_vertex_le",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConvexityLemma.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.cvx_exists_vertex_le",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConvexityLemma.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.cvx_reflect_le",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConvexityLemma.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.convexity_lemma",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConvexityLemma.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.convexity_lemma_convex",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConvexityLemma.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.ccons_det",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConcaveConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.ccons_core",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConcaveConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_2",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConcaveConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_2_min",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConcaveConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_2_6",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConcaveConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.footnote_7_printed_false",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConcaveConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.footnote_7",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConcaveConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.ulln_ae",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ULLN.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.lemma_7_2",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ULLN.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.lemma_7_2_vec",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ULLN.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.theorem_22_2",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ULLN.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mest_continuousOn",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MEstimators.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mest_measurable",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MEstimators.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mest_concaveOn",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MEstimators.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mest_envelope_of_sup",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MEstimators.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_3",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MEstimators.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mest_pointwise",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MEstimators.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_4",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MEstimators.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_4_reparam",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MEstimators.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mest_consistency_min",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MEstimators.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.theorem_22_3",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MEstimators.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.kl_integral_log_le",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Identification.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.IsCondDensity",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Identification.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.kl_lintegral_ratio",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Identification.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_7_1_a",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Identification.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_7_1_b",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Identification.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_7_1_c",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Identification.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_2_12",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Identification.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_2_13",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Identification.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.review_7_2_1",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Identification.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.kl_unconditional",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Identification.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_2_8",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Identification.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_2_9",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Identification.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_2_10",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Identification.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.review_7_2_2",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Identification.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_5",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_6",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.review_7_2_5",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mlbDensity",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mlbLaw",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mlb\u03b8\u2080",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mlb_isProbabilityMeasure",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mlb_density",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mlb_law",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mlb_ne",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mlb_prop_7_5",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mlb_prop_7_6",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.gmm_unif",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMM.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.gmm_core",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMM.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_7",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMM.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_7_exists",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMM.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.review_7_2_8",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMM.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.review_7_2_8_consistency",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMM.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_13_1_consistency",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMM.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.miao_theorem_12_1_1",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMM.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mlb_integral",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMM.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.gmmCoin",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/GMM.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.gmm_instance",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMM.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_3_4",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MeanValue.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.footnote_10",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MeanValue.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mvJac",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/MeanValue.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mv_dist_le",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MeanValue.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_3_5",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MeanValue.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.footnote_11",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MeanValue.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.footnote_11_mat",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MeanValue.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.footnote_11_rows",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MeanValue.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.mv_consistent",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/MeanValue.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.an_tendstoInMeasure_of_eq",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.an_det_eq_zero",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.an_mulVecE_mulVecE",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.an_mulVecE_neg",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.an_neg_mulVecE",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.an_one_mulVecE",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.an_taylor",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.an_limit",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.an_law",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.an_plimMat_const",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.an_sampleJac_eq",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_8_unif",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_8_symm",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.an_unif_mono",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.an_hessian_unif",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_8",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_3_11",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/AsymptoticNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.cml_inv_neg",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConditionalML.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.cml_covMat_transpose",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConditionalML.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_3_12",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConditionalML.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_7_2_deriv",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConditionalML.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.cml_integrable_of_density",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConditionalML.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_7_2_a",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConditionalML.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_7_2_hessian",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConditionalML.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_7_2_b",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConditionalML.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_3_13",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConditionalML.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_9",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConditionalML.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_3_14",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConditionalML.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_3_15",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConditionalML.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_22_3",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConditionalML.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.theorem_22_4",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConditionalML.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_22_5",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/ConditionalML.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_3_28",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMMNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_10_unif",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMMNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_10",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMMNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_3_34",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMMNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_3_36",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMMNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_3_49",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMMNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.review_7_3_6",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMMNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.review_7_3_4",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMMNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.review_7_3_5",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMMNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_13_1",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/GMMNormality.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_isop_mulVecE",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_mulVecE_add",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_mulVecE_sub",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_isop_near",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_mul_near",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_quad",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_inner_smul",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_chisq",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trinQ",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_V",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_qstar",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_limit",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_unif_self",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_4_7",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_4_9",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_jac_plim",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_4_11",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Trinity.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_4_4",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_det_mul_transpose",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_4_15",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_taylor2",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_plim_fromBlocks",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_bordered",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_border_eq",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_proj1",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_proj2",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_11_a",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_inner_mat",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_trinQ_eq",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_T_alg",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_4_25",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.trin_consistent_between",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.eq_7_4_30",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_11",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Constrained.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.hansenLin",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.hansenLin_apply",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.hansen_hasFDerivAt_resid",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_22_2_a",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_22_2_b",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_22_2_center",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_22_3_counterexample",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_22_3",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_22_4",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_22_4_periodic",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_22_1",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_22_1_omega",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_7_3_f",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_7_3_b",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.exercise_7_3_e_LR",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.instP",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.instW",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.instY",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.instM",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.instDm",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.instD2",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst\u0398",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.instA",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.instDa",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.instS",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_isProbabilityMeasure",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_randomSample",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_integral",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_\u03b8\u2080_mem",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_mem",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_ball_sub",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_y",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_hasStrictFDerivAt_m",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_hasFDerivAt_s",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_jac",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_score",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_popJac",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_covMat",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_S_posDef",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_mean",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_L2",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_\u03b8_eq",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_popM",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_bound",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_mest",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_jac_continuous",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_det",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_clt",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_8_instance",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_9_instance",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_jac_neg",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_popJac_neg",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_norm_Dm",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.theorem_22_4_instance",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.instDg",
+      "kind": "def",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_jac_g",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_gmm_pop",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_gmm_cons",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_gmm_L2",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_gmm_popJac",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_10_instance",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_hasStrictFDerivAt_a",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_jac_a",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_rank",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_\u03b8t",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_hu",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_ball_sub'",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.inst_const_cons",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_11_a_instance",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    },
+    {
+      "name": "Econometrics.ExtremumEstimators.prop_7_11_instance",
+      "kind": "theorem",
+      "module": "EMFExtremumEstimators/Instances.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Econometrics.ExtremumEstimators.IsExtremumEstimator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.IsMEstimatorMin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.ext_isMinOn_iff_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.isMEstimatorMin_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mObjective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mObjective_eq_sampleMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mObjective_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.gmmObjective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.gmmObjective_isMaxOn_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.hansenJ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.hansenJ_isMinOn_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_1_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_1_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.condML_eq_jointML": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_1_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.ml_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.marg_measurableSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.margGood": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.marg_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.margNext": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.margIdx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.marg_measurable_idx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.marg_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.lemma_7_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.lemma_7_1_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.UnifTendstoInProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.unif_of_subset_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.unif_iff_sup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.unif_vec_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.unif_continuousOn_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.IsWellSeparatedMax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.IsWellSeparatedMin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.wellSeparatedMin_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.wellSeparatedMax_of_compact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.wellSeparatedMin_of_compact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.theorem_22_1_step1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.theorem_22_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.theorem_22_1_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.cons_eventually": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_1_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.cvx_unif_of_finite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.cvx_exists_good": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.cvx_limit_concaveOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.cvxVertex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.cvx_dist_vertex_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.cvx_exists_vertex_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.cvx_reflect_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.convexity_lemma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.convexity_lemma_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.ccons_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.ccons_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_2_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_2_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.footnote_7_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.footnote_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.ulln_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.lemma_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.lemma_7_2_vec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.theorem_22_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mest_continuousOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mest_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mest_concaveOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mest_envelope_of_sup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mest_pointwise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_4_reparam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mest_consistency_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.theorem_22_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.kl_integral_log_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.IsCondDensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.kl_lintegral_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_7_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_7_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_7_1_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_2_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_2_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.review_7_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.kl_unconditional": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_2_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_2_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_2_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.review_7_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.review_7_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mlbDensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mlbLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mlb\u03b8\u2080": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mlb_isProbabilityMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mlb_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mlb_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mlb_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mlb_prop_7_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mlb_prop_7_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.gmm_unif": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.gmm_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_7_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.review_7_2_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.review_7_2_8_consistency": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_13_1_consistency": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.miao_theorem_12_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mlb_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.gmmCoin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.gmm_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_3_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.footnote_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mvJac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mv_dist_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.footnote_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.footnote_11_mat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.footnote_11_rows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.mv_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.an_tendstoInMeasure_of_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.an_det_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.an_mulVecE_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.an_mulVecE_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.an_neg_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.an_one_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.an_taylor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.an_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.an_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.an_plimMat_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.an_sampleJac_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_8_unif": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_8_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.an_unif_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.an_hessian_unif": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_3_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.cml_inv_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.cml_covMat_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_3_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_7_2_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.cml_integrable_of_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_7_2_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_7_2_hessian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_7_2_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_3_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_3_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_3_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_22_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.theorem_22_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_22_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_3_28": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_10_unif": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_3_34": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_3_36": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_3_49": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.review_7_3_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.review_7_3_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.review_7_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_13_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_isop_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_mulVecE_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_mulVecE_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_isop_near": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_mul_near": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_inner_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_chisq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trinQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_V": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_qstar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_unif_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_4_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_4_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_jac_plim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_4_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_4_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_det_mul_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_4_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_taylor2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_plim_fromBlocks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_bordered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_border_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_proj1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_proj2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_11_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_inner_mat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_trinQ_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_T_alg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_4_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.trin_consistent_between": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.eq_7_4_30": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.hansenLin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.hansenLin_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.hansen_hasFDerivAt_resid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_22_2_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_22_2_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_22_2_center": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_22_3_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_22_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_22_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_22_4_periodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_22_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_22_1_omega": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_7_3_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_7_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.exercise_7_3_e_LR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.instP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.instW": [],
+    "Econometrics.ExtremumEstimators.instY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.instM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.instDm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.instD2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst\u0398": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.instA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.instDa": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.instS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_isProbabilityMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_randomSample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_\u03b8\u2080_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_ball_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_hasStrictFDerivAt_m": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_hasFDerivAt_s": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_jac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_popJac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_covMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_S_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_L2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_\u03b8_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_popM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_mest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_jac_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_8_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_9_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_jac_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_popJac_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_norm_Dm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.theorem_22_4_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.instDg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_jac_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_gmm_pop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_gmm_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_gmm_L2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_gmm_popJac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_10_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_hasStrictFDerivAt_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_jac_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_\u03b8t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_hu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_ball_sub'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.inst_const_cons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_11_a_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ExtremumEstimators.prop_7_11_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "EMFExtremumEstimators/Basic.lean": "fa7d13c627ad4e6a573881b0c2aa1a9428cf3ed0cff2a2f995f3ebc4ac29d596",
+    "EMFExtremumEstimators/MeasurableArgmax.lean": "e6aed0180e020679a0061aa32aa7d1f99249ae5534b55e561fa4c59b1145f8d4",
+    "EMFExtremumEstimators/Consistency.lean": "333dcb7d1e7af4eb3964a600edfc2323c5b8d6c7dadc93e0a5972ca4130c113b",
+    "EMFExtremumEstimators/ConvexityLemma.lean": "514441492da1f7f63aee6f8097467f198b527121ec73c7aa2ab43f3f1eda35a4",
+    "EMFExtremumEstimators/ConcaveConsistency.lean": "488cf2d741ff7c83450d45bebb5bb62bda119f6d58c7c59ba27685c319ac14ac",
+    "EMFExtremumEstimators/ULLN.lean": "e5275d3fc11fe5c61fd38ea08d51434255a160459149676494b9bcb4f6c57a87",
+    "EMFExtremumEstimators/MEstimators.lean": "926e429c0b8c9359ee9544c94bb6d3efcc951898d853646a50be7f8bbf210e88",
+    "EMFExtremumEstimators/Identification.lean": "cba8e06992e993e706ef7a91cd59a6d8dab7fd18d57e7d17a9805d255a329d7a",
+    "EMFExtremumEstimators/MaximumLikelihood.lean": "a9ea0e5e32966958f608de3430bde5f12497dd23cf8277ab9be43c52be9646a4",
+    "EMFExtremumEstimators/GMM.lean": "4bf324e26266d9310aa348826372c3db7c0896692d26054bef5bcb29131d0001",
+    "EMFExtremumEstimators/MeanValue.lean": "0d805873467e049ab2958a93c04717fa56cb76e8410934a237dbbf29cbfa932a",
+    "EMFExtremumEstimators/AsymptoticNormality.lean": "eb9c8f5e288a1a99cf0d4efc7398ce04d0c2984dd949dc977849fa743e9db8a8",
+    "EMFExtremumEstimators/ConditionalML.lean": "ac564bcf3e420e430133dd88899eee291de217ceb08c4912d62fd63c602b6c42",
+    "EMFExtremumEstimators/GMMNormality.lean": "bf6bf847846a8c5098885fbce7187d25a6b8b258d8b627c555c96e32c10728e6",
+    "EMFExtremumEstimators/Trinity.lean": "5669f625aed1d00bec11076f22304e6d7948be7decb68f7f01420b0eff5caa00",
+    "EMFExtremumEstimators/Constrained.lean": "397c6f1ac9ad459977307598361b81dbbcc34544150d1e5d55468c1fcbbdf39e",
+    "EMFExtremumEstimators/Exercises.lean": "703909299ce925cf9dca5418106532afb216cfeeda5acda7157873d0143b4337",
+    "EMFExtremumEstimators/Instances.lean": "4695729b10c6661bedc947b09191b19470f7f1329bb1cfe868a668a70b2c9740",
+    "EMFExtremumEstimators.lean": "1d128d515de35d153e38e516463df8855ab36b965e3a3b8d78bb8bd3e309dc23",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "b612e55a7d44edd465bd2b925a6a4e3c2093f044238cf198946aa77bcbbd017c",
+    "lake-manifest.json": "c754269a624cd033f4c6b105418ccad3e414d2996cfc9a21d5fac5f975239a8b",
+    "proof-manifest.json": "d834d6457057298257f68e748eea3bf49f56b477fe22bd038f58e1deea5a7a0d",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "5673db489667f407db085bdbe2a761f775c07460c6a12167d6082f9b192fc4f1",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Extremum estimators for econometrics: random objectives and measurable maximisers (Lemma 7.1), consistency under uniform convergence (Proposition 7.1, Hansen Theorem 22.1), the convexity lemma and concave consistency (Proposition 7.2), uniform laws of large numbers (Lemma 7.2, Hansen Theorem 22.2), M-estimators, ML and GMM consistency (Propositions 7.3-7.7), row-wise mean value expansions and Amemiya's plim lemma, asymptotic normality of M-estimators, conditional ML and GMM with the information matrix equality and consistent variance estimation (Propositions 7.8-7.10, Hansen Theorem 22.4), the constrained estimator and the Wald/LM/LR trinity with its common chi-squared limit (Proposition 7.11), and Hansen's Exercises 22.1-22.4.",
+  "source": "Shared infrastructure for Fumio Hayashi, Econometrics (Princeton University Press, 2000) and Bruce E. Hansen, Econometrics (Princeton University Press, 2022): F6 ExtremumEstimators"
+}

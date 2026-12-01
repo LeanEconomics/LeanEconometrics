@@ -16,6 +16,7 @@ jobs:
           - Foundations/SamplingDistributions
           - Foundations/Asymptotics
           - Foundations/ErgodicStationary
+          - Foundations/ExtremumEstimators
     defaults:
       run:
         working-directory: ${{ matrix.project }}
