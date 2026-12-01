@@ -19,6 +19,7 @@ jobs:
           - Foundations/ExtremumEstimators
           - Hayashi/FiniteSampleOLS
           - Hayashi/LargeSampleTheory
+          - Hayashi/SingleEquationGMM
     defaults:
       run:
         working-directory: ${{ matrix.project }}

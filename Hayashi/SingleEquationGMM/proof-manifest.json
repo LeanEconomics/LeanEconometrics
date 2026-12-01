@@ -1,0 +1,43 @@
+{
+  "library": "HAYSingleEquationGMM",
+  "modules": [
+    "HAYSingleEquationGMM/Setup.lean",
+    "HAYSingleEquationGMM/GMMAlgebra.lean",
+    "HAYSingleEquationGMM/Asymptotics.lean",
+    "HAYSingleEquationGMM/EstimatingS.lean",
+    "HAYSingleEquationGMM/Testing.lean",
+    "HAYSingleEquationGMM/Efficiency.lean",
+    "HAYSingleEquationGMM/JTest.lean",
+    "HAYSingleEquationGMM/Transform.lean",
+    "HAYSingleEquationGMM/CTest.lean",
+    "HAYSingleEquationGMM/LRTest.lean",
+    "HAYSingleEquationGMM/Homoskedasticity.lean",
+    "HAYSingleEquationGMM/Hausman.lean",
+    "HAYSingleEquationGMM/Instance.lean",
+    "HAYSingleEquationGMM/TwoSLS.lean",
+    "HAYSingleEquationGMM/Identification.lean",
+    "HAYSingleEquationGMM/Examples.lean",
+    "HAYSingleEquationGMM/WeakIV.lean"
+  ],
+  "theorem_counts": {
+    "HAYSingleEquationGMM/Setup.lean": 20,
+    "HAYSingleEquationGMM/GMMAlgebra.lean": 15,
+    "HAYSingleEquationGMM/Asymptotics.lean": 16,
+    "HAYSingleEquationGMM/EstimatingS.lean": 13,
+    "HAYSingleEquationGMM/Testing.lean": 13,
+    "HAYSingleEquationGMM/Efficiency.lean": 18,
+    "HAYSingleEquationGMM/JTest.lean": 16,
+    "HAYSingleEquationGMM/Transform.lean": 13,
+    "HAYSingleEquationGMM/CTest.lean": 12,
+    "HAYSingleEquationGMM/LRTest.lean": 14,
+    "HAYSingleEquationGMM/Homoskedasticity.lean": 25,
+    "HAYSingleEquationGMM/Hausman.lean": 7,
+    "HAYSingleEquationGMM/Instance.lean": 26,
+    "HAYSingleEquationGMM/TwoSLS.lean": 17,
+    "HAYSingleEquationGMM/Identification.lean": 16,
+    "HAYSingleEquationGMM/Examples.lean": 25,
+    "HAYSingleEquationGMM/WeakIV.lean": 18
+  },
+  "scope": "Hayashi Chapter 3: endogeneity, identification, linear single-equation GMM, efficient GMM, Hansen's J and C tests, and 2SLS and IV under conditional homoskedasticity.",
+  "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 3"
+}

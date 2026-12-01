@@ -1,0 +1,3734 @@
+{
+  "checked_at_utc": "2026-12-01T17:23:54.482873+00:00",
+  "theorems": 284,
+  "module_theorems": {
+    "HAYSingleEquationGMM/Setup.lean": 20,
+    "HAYSingleEquationGMM/GMMAlgebra.lean": 15,
+    "HAYSingleEquationGMM/Asymptotics.lean": 16,
+    "HAYSingleEquationGMM/EstimatingS.lean": 13,
+    "HAYSingleEquationGMM/Testing.lean": 13,
+    "HAYSingleEquationGMM/Efficiency.lean": 18,
+    "HAYSingleEquationGMM/JTest.lean": 16,
+    "HAYSingleEquationGMM/Transform.lean": 13,
+    "HAYSingleEquationGMM/CTest.lean": 12,
+    "HAYSingleEquationGMM/LRTest.lean": 14,
+    "HAYSingleEquationGMM/Homoskedasticity.lean": 25,
+    "HAYSingleEquationGMM/Hausman.lean": 7,
+    "HAYSingleEquationGMM/Instance.lean": 26,
+    "HAYSingleEquationGMM/TwoSLS.lean": 17,
+    "HAYSingleEquationGMM/Identification.lean": 16,
+    "HAYSingleEquationGMM/Examples.lean": 25,
+    "HAYSingleEquationGMM/WeakIV.lean": 18
+  },
+  "audited_declarations": 367,
+  "declarations": [
+    {
+      "name": "Hayashi.SingleEquationGMM.gmmG",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.sxz",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gbarG",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gnG",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gmmCoef",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gmmEst",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.jStat",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gmmJ",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.sigmaXZ",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.sigmaXY",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.smatG",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.sandwich",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.GMMAssumptions",
+      "kind": "structure",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.GMMAssumptions.mk",
+      "kind": "constructor",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.GMMAssumptions.meas_y",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.GMMAssumptions.meas_z",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.GMMAssumptions.meas_x",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.GMMAssumptions.stationary",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.GMMAssumptions.ergodic",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.GMMAssumptions.xz_int",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.GMMAssumptions.g_int",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.GMMAssumptions.orthogonality",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.GMMAssumptions.rank",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.Assumption35",
+      "kind": "structure",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.Assumption35.mk",
+      "kind": "constructor",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.Assumption35.mds",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.Assumption35.g_sq",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.Assumption35.S_nonsing",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.Assumption36",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.Assumption37",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_sxz_apply",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_4_2",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_4_9",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_sqrt_smul_gbar",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_measurable_sxz",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_measurable_g",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_measurable_gbar",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_measurable_gmmCoef",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_measurable_gmmEst",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_erg_comp",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_ergmean",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_plim_sxz'",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_plim_sxz",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_measurable_gmap",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_erg_g",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_integral_g",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_plim_gbar",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_clt",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_smat_posDef",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gset_smat_transpose",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Setup.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.galg_inner_eq",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/GMMAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.galg_gmmCoef_ofLp",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/GMMAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.galg_M_mul",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/GMMAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_4_7",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/GMMAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.galg_foc_unique",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/GMMAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.galg_foc_resid",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/GMMAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.galg_quad_decomp",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/GMMAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.galg_jStat_decomp",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/GMMAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_4_8",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/GMMAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.galg_argmin_unique",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/GMMAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_4_4",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/GMMAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.galg_just_identified_J",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/GMMAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_4_11",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/GMMAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.galg_coef_sub",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/GMMAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.galg_gmmEst_sub",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/GMMAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gasy_plim_sub",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gasy_plimMat_transpose",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gasy_plimMat_const",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gasy_plim_Q",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gasy_plim_M",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gasy_M_mul_sub",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_4_5",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gasy_QW_posDef",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gasy_plim_remainder",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_1_a",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gasy_MSM",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_5_3",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_1_b",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_1_c",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_5_2",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_5_3",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_5_4",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_5_5",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_5_6",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gestS_integrable_z\u03b5",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_2",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.sHatG",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gestS_entry",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gestS_measurable_gcoord",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_2_a",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_2_b",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_2_c",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_2_d",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_4",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gestS_measurable",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.tStat",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Testing.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.waldLin",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Testing.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.waldNLin",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Testing.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gtest_coord_clt",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Testing.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gtest_t",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Testing.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gtest_wald",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Testing.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gtest_wald_nl",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Testing.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gtest_t_consistent",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Testing.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gtest_sandwich_posDef",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Testing.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_3_a",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Testing.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gtest_measurable_sandwich",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Testing.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_3_b",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Testing.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_3_c",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Testing.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gtest_gmm_t_consistent",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Testing.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_5_20",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Testing.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gtest_mu_antitone",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Testing.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_1",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_5_11",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gEff_sandwich_inv",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_5",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gEff_exists_C",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.annG",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_3_a",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_3_b",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gEff_mid_posDef",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_3",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.footnote_11_suff",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.footnote_11_nec",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_4",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_5_13",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_5_14",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_5_15",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_5_16",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gEff_two_step",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_5_4",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.bMat",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.jHansen",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.jtest_bMat_mul",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.jtest_resid",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_5_a",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_6_2",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_5_b",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.jtest_quad",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.jtest_limit_law",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_6_1",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_5_c",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_5_d",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.nHat",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.jtest_J_approx",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.jtest_law",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_6_1",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_6",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_6",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_6_2",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/JTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.xTrans",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Transform.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.trans_sxz",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Transform.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.trans_sxy",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Transform.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.trans_g",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Transform.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.trans_gbar",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Transform.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.trans_sigmaXZ",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Transform.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.trans_smat",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Transform.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.trans_mds",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Transform.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_3_8",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Transform.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.trans_assumption35",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Transform.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.trans_assumption36",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Transform.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.trans_gmmCoef",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Transform.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_5_8_a",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Transform.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_5_8_b",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Transform.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.dMat",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/CTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.mdMat",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/CTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.cStat",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/CTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ctest_algebra",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/CTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ctest_N_eq",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/CTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_7",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/CTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_6_3",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/CTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ctest_J_eq",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/CTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_7_a",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/CTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_7_c",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/CTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ctest_quad_idem",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/CTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ctest_inner_conj",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/CTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_7_d",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/CTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ctest_bMat_zero",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/CTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_6_4",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/CTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.rCoef",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.lrStat",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.lrt_basic",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_8_a",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_8_b",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_8_c",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.lrGMM",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_8_c",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.lrt_measurable",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_8_b_linear",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_8_a_linear",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_7_3",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.lrt_jStat_comp",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.lrt_variable_addition",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_7_1",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.lrt_sHat_symm",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_7_2",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/LRTest.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.tsls",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.sig2",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.sHomG",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.sargan",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.homo3_integral_sq",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_8_1",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.homo3_sigmaXX_det",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.homo3_gmmCoef_smul",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_8_3",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_8_4",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_8_9",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.homo3_sigmaXX_posSemidef",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.homo3_plim_sxx",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_9_a",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_9_a_efficient",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.avarTsls",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_9_b",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.homo3_measurable",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_9_c_t",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_9_c_wald",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.homo3_gmmJ_eq",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.homo3_sargan_eq",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.prop_3_9_d",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_8_2",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_8_11",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_8_1",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_8_2",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_8_4_homo",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_8_5",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_8_4_just",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.aMat",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.stackE",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.mMat",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.haus_MSM",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.haus_stack_mulVecE",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_9_a",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_9_b",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_9_c",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_9_c_law",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_8_18",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginstMu",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginstP",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_isProb_mu",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_isProb",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_sample",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_int_pow",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginstMono",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_int_mono",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_integral_mono",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_moments",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_memLp_mono",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_m0",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_m1",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_m2",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginstY",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginstZ",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginstX",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginstX1",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_err",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginstW",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_measurable_W",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_erg",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_E",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_meas",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_sigmaXZ_00",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_sigmaXZ_10",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_g",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_g_sq",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_gg",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_smat",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_indep",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_over",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginstF",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_over_subset",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ginst_just",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Instance.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.tsls_gmmCoef_scale",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_8_3'",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.tsls_gmmCoef_gls",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_8_3",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_5_7",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_5_6",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_8_12",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.tsls_two_regressions",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.tsls_predetermined",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.tsls_second_stage_resid",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_8_14",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.tsls_ols",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_5_5",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_8_6",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_8_21",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.tsls_ginv_invariant",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_4_1",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/TwoSLS.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ident_unique_iff",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Identification.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_3_4",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Identification.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.ident_identified_iff",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Identification.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_3_5",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Identification.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_3_5",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Identification.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_3_6",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Identification.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_3_7",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Identification.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_3_7_example",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Identification.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_3_1",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Identification.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_3_1_supply",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Identification.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_3_2",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Identification.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_3_3",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Identification.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_3_4_pih",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Identification.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_3_9",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Identification.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_5_1",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Identification.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_4_3",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Identification.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.endog_cov_lin",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.endog_cov_lin2",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_1_3",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_1_4",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_1_6",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_1_7",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_1_8",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.endog_cov_lin'",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_1_3",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_1_1",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_1_1_instance",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_1_2",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_1_11",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_2_2",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_2_8",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_2_9",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_2_1",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_2_12",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_2_14",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_2_2",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_2_3",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_1_4",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_9_3",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.eq_3_9_7",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.review_3_9_2",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/Examples.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.gW",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.smatW",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.WeakIVAssumptions",
+      "kind": "structure",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.WeakIVAssumptions.mk",
+      "kind": "constructor",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.WeakIVAssumptions.meas_x",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.WeakIVAssumptions.meas_e",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.WeakIVAssumptions.meas_v",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.WeakIVAssumptions.stationary",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.WeakIVAssumptions.ergodic",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.WeakIVAssumptions.mds",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.WeakIVAssumptions.g_sq",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.WeakIVAssumptions.S_posDef",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.WeakIVAssumptions.x_sq",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.WeakIVAssumptions.x_var",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.WeakIVAssumptions.pos",
+      "kind": "projection",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.sxzB",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.sxyB",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.deltaB",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.sxzW",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.deltaW",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.weak_integral_g",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.weak_ergmean",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.weak_g_apply",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.weak_plims",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_10_a",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_10_b",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.weak_marginal_null",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.weak_alg",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_10_c",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.weakU",
+      "kind": "def",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.weak_U_apply",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.weak_U_measurable",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.weak_U_conv",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_10_d",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.weak_delta_measurable",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_10_e",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_10_f",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.exercise_3_10_e_printed",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    },
+    {
+      "name": "Hayashi.SingleEquationGMM.weak_instance",
+      "kind": "theorem",
+      "module": "HAYSingleEquationGMM/WeakIV.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hayashi.SingleEquationGMM.gmmG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.sxz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gbarG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gnG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gmmCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gmmEst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.jStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gmmJ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.sigmaXZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.sigmaXY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.smatG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.GMMAssumptions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.GMMAssumptions.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.GMMAssumptions.meas_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.GMMAssumptions.meas_z": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.GMMAssumptions.meas_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.GMMAssumptions.stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.GMMAssumptions.ergodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.GMMAssumptions.xz_int": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.GMMAssumptions.g_int": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.GMMAssumptions.orthogonality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.GMMAssumptions.rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.Assumption35": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.Assumption35.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.Assumption35.mds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.Assumption35.g_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.Assumption35.S_nonsing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.Assumption36": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.Assumption37": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_sxz_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_4_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_4_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_sqrt_smul_gbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_measurable_sxz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_measurable_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_measurable_gbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_measurable_gmmCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_measurable_gmmEst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_erg_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_ergmean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_plim_sxz'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_plim_sxz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_measurable_gmap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_erg_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_integral_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_plim_gbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_smat_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gset_smat_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.galg_inner_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.galg_gmmCoef_ofLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.galg_M_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_4_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.galg_foc_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.galg_foc_resid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.galg_quad_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.galg_jStat_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_4_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.galg_argmin_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_4_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.galg_just_identified_J": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_4_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.galg_coef_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.galg_gmmEst_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gasy_plim_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gasy_plimMat_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gasy_plimMat_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gasy_plim_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gasy_plim_M": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gasy_M_mul_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gasy_QW_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gasy_plim_remainder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gasy_MSM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_5_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_1_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_5_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_5_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_5_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_5_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_5_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gestS_integrable_z\u03b5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.sHatG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gestS_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gestS_measurable_gcoord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_2_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_2_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_2_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_2_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gestS_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.tStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.waldLin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.waldNLin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gtest_coord_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gtest_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gtest_wald": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gtest_wald_nl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gtest_t_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gtest_sandwich_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gtest_measurable_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_3_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gtest_gmm_t_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_5_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gtest_mu_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_5_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gEff_sandwich_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gEff_exists_C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.annG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gEff_mid_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.footnote_11_suff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.footnote_11_nec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_5_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_5_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_5_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_5_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gEff_two_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_5_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.bMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.jHansen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.jtest_bMat_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.jtest_resid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_5_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_6_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_5_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.jtest_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.jtest_limit_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_6_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_5_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_5_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.nHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.jtest_J_approx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.jtest_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_6_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_6_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.xTrans": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.trans_sxz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.trans_sxy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.trans_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.trans_gbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.trans_sigmaXZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.trans_smat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.trans_mds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_3_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.trans_assumption35": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.trans_assumption36": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.trans_gmmCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_5_8_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_5_8_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.dMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.mdMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.cStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ctest_algebra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ctest_N_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_6_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ctest_J_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_7_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_7_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ctest_quad_idem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ctest_inner_conj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_7_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ctest_bMat_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_6_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.rCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.lrStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.lrt_basic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_8_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_8_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_8_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.lrGMM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_8_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.lrt_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_8_b_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_8_a_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_7_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.lrt_jStat_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.lrt_variable_addition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_7_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.lrt_sHat_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.tsls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.sig2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.sHomG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.sargan": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.homo3_integral_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_8_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.homo3_sigmaXX_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.homo3_gmmCoef_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_8_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_8_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_8_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.homo3_sigmaXX_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.homo3_plim_sxx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_9_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_9_a_efficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.avarTsls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_9_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.homo3_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_9_c_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_9_c_wald": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.homo3_gmmJ_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.homo3_sargan_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.prop_3_9_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_8_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_8_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_8_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_8_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_8_4_homo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_8_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_8_4_just": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.aMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.stackE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.mMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.haus_MSM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.haus_stack_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_9_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_9_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_9_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_9_c_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_8_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginstMu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginstP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_isProb_mu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_isProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_sample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_int_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginstMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_int_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_integral_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_memLp_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_m0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_m1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_m2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginstY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginstZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginstX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginstX1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_err": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginstW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_measurable_W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_erg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_E": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_meas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_sigmaXZ_00": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_sigmaXZ_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_g_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_gg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_smat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginstF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_over_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ginst_just": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.tsls_gmmCoef_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_8_3'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.tsls_gmmCoef_gls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_8_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_5_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_5_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_8_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.tsls_two_regressions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.tsls_predetermined": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.tsls_second_stage_resid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_8_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.tsls_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_5_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_8_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_8_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.tsls_ginv_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_4_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ident_unique_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_3_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.ident_identified_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_3_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_3_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_3_7_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_3_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_3_1_supply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_3_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_3_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_3_4_pih": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_3_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_5_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_4_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.endog_cov_lin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.endog_cov_lin2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_1_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_1_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_1_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_1_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_1_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.endog_cov_lin'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_1_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_1_1_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_1_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_1_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_2_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_2_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_2_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_2_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_1_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_9_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.eq_3_9_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.review_3_9_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.gW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.smatW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.WeakIVAssumptions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.WeakIVAssumptions.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.WeakIVAssumptions.meas_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.WeakIVAssumptions.meas_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.WeakIVAssumptions.meas_v": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.WeakIVAssumptions.stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.WeakIVAssumptions.ergodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.WeakIVAssumptions.mds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.WeakIVAssumptions.g_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.WeakIVAssumptions.S_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.WeakIVAssumptions.x_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.WeakIVAssumptions.x_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.WeakIVAssumptions.pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.sxzB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.sxyB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.deltaB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.sxzW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.deltaW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.weak_integral_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.weak_ergmean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.weak_g_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.weak_plims": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_10_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_10_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.weak_marginal_null": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.weak_alg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_10_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.weakU": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.weak_U_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.weak_U_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.weak_U_conv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_10_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.weak_delta_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_10_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_10_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.exercise_3_10_e_printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SingleEquationGMM.weak_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HAYSingleEquationGMM/Setup.lean": "bb1e19bce99f73e3638fdf0acf7a1b7d9e201cf75930c332779a547fe90b96de",
+    "HAYSingleEquationGMM/GMMAlgebra.lean": "ec89def6e0483158f51a9619fc47b0611cc635567cf8ed324c5ac8f87bf231cd",
+    "HAYSingleEquationGMM/Asymptotics.lean": "c12701ff91f91249f956b6c85717df4d0957d79f49b4f5e8719c86d12cc76d5e",
+    "HAYSingleEquationGMM/EstimatingS.lean": "7ea36e991ae76222acb3432b24ed2fe56917bab8e7c9a4dccefc910c2f015c7e",
+    "HAYSingleEquationGMM/Testing.lean": "360111d9ceedc7d1c134095dffa9596c0b3b1f990c55c99bfa789ca35f1aba65",
+    "HAYSingleEquationGMM/Efficiency.lean": "ead5243b3526843eadb39c8f6a28edacbb00305d8481c5185e2baeb1c515bd89",
+    "HAYSingleEquationGMM/JTest.lean": "fcbd164908c596f52b6c7bb70e644293915745c14db8409ec38f1d1549c46bf2",
+    "HAYSingleEquationGMM/Transform.lean": "4cc231d1f2230796cc85455e6d05d37034d007461d11b29100a5fc789faaafdc",
+    "HAYSingleEquationGMM/CTest.lean": "ff321d2c434991328dc10b17f37e7846f2afe0c951640947bd7046edcfb34616",
+    "HAYSingleEquationGMM/LRTest.lean": "9ec2fe290b4812f38f46667d9a159c89687cb3667ddca39de8a10b2c091bd743",
+    "HAYSingleEquationGMM/Homoskedasticity.lean": "f8c8077d8926b1b6bee23846f7777e5ea5b2092fab748a5bdc20cc1738385b0f",
+    "HAYSingleEquationGMM/Hausman.lean": "0dcfbb064fb71cb9422ae09e17a722af1272ad93afc6c34b95d0a499f2bf8962",
+    "HAYSingleEquationGMM/Instance.lean": "0ffcb1ae5b57dae09f37949746ab760178713c3a010aa0974d519b5d517da986",
+    "HAYSingleEquationGMM/TwoSLS.lean": "2b44451c955693a502a2d7ad9f938bfdc07c92972b863e0cc55b8f2cc77f20f1",
+    "HAYSingleEquationGMM/Identification.lean": "14aad0bc1e60bfa334d7c9efbbd4eb04704756fe436ddbd4dafa8c263ca4d778",
+    "HAYSingleEquationGMM/Examples.lean": "055a76395855235bb70eb1066c7fb9c425420433a1a3d762c15073c18b2a1559",
+    "HAYSingleEquationGMM/WeakIV.lean": "6e107a2e3415d77fcdb14982eab2fc7c2f0c35ca6d1798a56a821c9e10e67e54",
+    "HAYSingleEquationGMM.lean": "c9113cb27591e529e75632940230c16857e79b4c8ef35f8a3b31174685844298",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "9e57ade9adbe848e1780e3382f0f105a69ae64b447539870c2dcc393c86b29f6",
+    "lake-manifest.json": "50c9688e930b7c33f715ba75ff2fb8dd403f5cc8b353ba2325a7571b5af092d4",
+    "proof-manifest.json": "e3d23b7a009ad03dc94abdae17231995601746f1dd79c94112d996e43e1a33e0",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "dee34c0f5806b02891445d33ae21fe6f7e8a84f6adadd13478ce71000ca17b88",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hayashi Chapter 3: endogeneity, identification, linear single-equation GMM, efficient GMM, Hansen's J and C tests, and 2SLS and IV under conditional homoskedasticity.",
+  "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 3"
+}
