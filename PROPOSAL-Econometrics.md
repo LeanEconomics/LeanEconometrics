@@ -96,7 +96,7 @@ They found **about 150 printed errors**, about 135 of them in Hansen. About 15 a
 **Target.** The new repository `LeanEconomics/LeanEconometrics`, cloned to
 `~/Dropbox/Matlab_Codes/MyProjects/LeanEconomicsProject/LeanEconometrics` (only `LICENSE` so far).
 
-Status: decisions settled by the user 2026-12-01 ("Yes, as proposed": every §4 item as proposed); Phase 0 scaffold done 2026-12-01; Projects done: F1, F2, F3, F4, F5, F6, HAY1.
+Status: decisions settled by the user 2026-12-01 ("Yes, as proposed": every §4 item as proposed); Phase 0 scaffold done 2026-12-01; Projects done: F1, F2, F3, F4, F5, F6, HAY1, HAY2.
 
 ---
 

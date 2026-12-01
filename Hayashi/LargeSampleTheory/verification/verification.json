@@ -1,0 +1,4097 @@
+{
+  "checked_at_utc": "2026-12-01T15:51:08.390567+00:00",
+  "theorems": 307,
+  "module_theorems": {
+    "HAYLargeSampleTheory/Setup.lean": 32,
+    "HAYLargeSampleTheory/Instance.lean": 9,
+    "HAYLargeSampleTheory/OLSAsymptotics.lean": 16,
+    "HAYLargeSampleTheory/Testing.lean": 16,
+    "HAYLargeSampleTheory/EstimatingS.lean": 6,
+    "HAYLargeSampleTheory/Homoskedasticity.lean": 24,
+    "HAYLargeSampleTheory/WhiteTest.lean": 4,
+    "HAYLargeSampleTheory/Projection.lean": 8,
+    "HAYLargeSampleTheory/Example24.lean": 15,
+    "HAYLargeSampleTheory/SerialCorrelation.lean": 20,
+    "HAYLargeSampleTheory/SerialVector.lean": 14,
+    "HAYLargeSampleTheory/ModifiedQ.lean": 58,
+    "HAYLargeSampleTheory/RationalExpectations.lean": 8,
+    "HAYLargeSampleTheory/TimeRegressions.lean": 22,
+    "HAYLargeSampleTheory/Exercises.lean": 4,
+    "HAYLargeSampleTheory/ExercisesB.lean": 21,
+    "HAYLargeSampleTheory/ReviewQuestions.lean": 8,
+    "HAYLargeSampleTheory/WLS.lean": 9,
+    "HAYLargeSampleTheory/ReviewQuestionsB.lean": 13
+  },
+  "audited_declarations": 403,
+  "declarations": [
+    {
+      "name": "Hayashi.LargeSampleTheory.olsErr",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.olsG",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.sxx",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.sxy",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.olsB",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.gbar",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.sigmaXX",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.smat",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.avar",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.avarHat",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.OLSAssumptions",
+      "kind": "structure",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.OLSAssumptions.mk",
+      "kind": "constructor",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.OLSAssumptions.meas_y",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.OLSAssumptions.meas_x",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.OLSAssumptions.stationary",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.OLSAssumptions.ergodic",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.OLSAssumptions.x_sq",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.OLSAssumptions.g_int",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.OLSAssumptions.predetermined",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.OLSAssumptions.rank",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.Assumption25",
+      "kind": "structure",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.Assumption25.mk",
+      "kind": "constructor",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.Assumption25.mds",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.Assumption25.g_sq",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.Assumption25.S_nonsing",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.Assumption26",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.Assumption27",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_sxx_apply",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_sxy_eq",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_b_sub_beta",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_3_7",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_measurable_inv",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_continuous_mulVecE",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_measurable_mulVecE",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_measurable_matMul",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_measurable_sxx",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_measurable_err",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_measurable_g",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_measurable_gbar",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_measurable_sxy",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_measurable_olsB",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_plim_sum",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_plim_prod",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_plim_mulVecE",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_plim_det",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_prob_det_eq_zero",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_tendstoInMeasure_of_ne_zero",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_plim_inv_mul_sub",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_erg_comp'",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_erg_comp",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_plim_sxx'",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_plim_sxx",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_integral_g",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_g_eq_comp",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_measurable_gmap",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_erg_g'",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_plim_gbar'",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_plim_gbar",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.setup_tendstoInDistribution_congr",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Setup.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.inst_mdsVec_of_iid",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Instance.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.instP",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Instance.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.instY",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Instance.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.instX",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Instance.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.inst_isProbabilityMeasure",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Instance.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.inst_randomSample",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Instance.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.inst_err",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Instance.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.inst_x_apply",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Instance.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.inst_integral_coord",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Instance.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.inst_integral_sq",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Instance.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.inst_memLp_coord",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Instance.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.inst_assumptions",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Instance.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ols_mulVecE_smul",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ols_sqrt_smul_gbar",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ols_sigmaXX_transpose",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_1_a",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ols_asymp_normal",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_1_b",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_1_c",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_3_9",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_3_10",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ols_sxx_mulVecE",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ols_quad_sxx",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ols_inner_gbar",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ols_resid_sq_mean",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ols_review_2_3_5",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.olsS2L",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ols_tendsto_n_div",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_2",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/OLSAsymptotics.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.test_inner_gaussian",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.test_avar_posDef",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.test_wald_core",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.tRobust",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.waldStat",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.test_measurable_avarHat",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_3_b",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.test_div_sqrt",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.test_single_quad",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.test_coord_clt",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_3_a",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.test_t_consistent",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_4_4",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.waldNL",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_4_7",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_3_c",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.test_review_2_4_1",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.test_review_2_4_2",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.test_review_2_4_3",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Testing.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.sHat",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.estS_entry",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.estS_ergmean",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.estS_measurable_gcoord",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_4",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_5_4",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_5_1'",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/EstimatingS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.example_2_6",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.dataX",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.dataY",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.homo_inv_smul",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.homo_inv_mul_mul_inv",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.homo_XtX",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.homo_Xty",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.homo_olsCoef_eq",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.homo_olsResid_eq",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.homo_olsS2_eq",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.sHom",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_6_2",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_6_3",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.homo_wald_eq_F",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.homo_integral_sq",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_6_4",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.homo_rank_of_S",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.homo_inv_smul_inv",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_6_5",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_5_a",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.homo_measurable_s2",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.homo_plim_sHom",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_5_b",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_5_c_t",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.homo_measurable_sHom",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_5_c_F",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.homo_review_2_6_1",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Homoskedasticity.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_7_1",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/WhiteTest.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_7_2",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/WhiteTest.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.whiteM",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/WhiteTest.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.example_2_7",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/WhiteTest.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_7_1",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/WhiteTest.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_9_1",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Projection.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_7",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Projection.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.proj_memLp_inner",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Projection.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_8",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Projection.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_9_6",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Projection.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.proj_ols_consistent",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Projection.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_8",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Projection.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_9_3",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Projection.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ex24P",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ex24Z",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ex24_prob",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ex24_integral",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ex24_cos_int",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ex24_cos_mean",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ex24_mean",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ex24_cross",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ex24_measurable",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ex24_memLp",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.example_2_4_whiteNoise",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ex24_double",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.example_2_4_not_stationary",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ex24_ne_zero",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_2_2",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_9_2",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_9_2_example",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Example24.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.gammaHat",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.rhoHat",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.SerialHyp",
+      "kind": "structure",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.SerialHyp.mk",
+      "kind": "constructor",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.SerialHyp.mds",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.SerialHyp.stationary",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.SerialHyp.ergodic",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.SerialHyp.homosk",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.SerialHyp.pos",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.serial_integral_mul_condExp",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.serial_measurable",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.serial_memLp",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.serial_integral_sq",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.serial_sq_mul_sq",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.serial_memLp_mul",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_9_a",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_9_b",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.serial_erg_g",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.serial_negligible",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_9_c",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.serial_measurable_gamma",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.serial_plim_gamma0",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_9_d",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_10_4",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.serial_tendsto_ratio",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_10_5",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_10_2",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_10_3",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.serial_instance",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialCorrelation.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.servecFiltration",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.servecG",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.gammaVec",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.rhoVec",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.servec_mds",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.servec_measurable",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.servec_erg",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.servec_memLp",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.servec_cross",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.servec_cov",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.servec_clt",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.servec_sum_split",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.servec_measurable_gammaVec",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_9_gamma",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.servec_rho_eq",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_9_rho",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_10_4_p",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_10_5_p",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/SerialVector.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ModQHyp",
+      "kind": "structure",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ModQHyp.mk",
+      "kind": "constructor",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ModQHyp.x_adapted",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ModQHyp.err_adapted",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ModQHyp.mds",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ModQHyp.homosk",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ModQHyp.pos",
+      "kind": "projection",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_mul_condExp",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_err_memLp",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_serialHyp",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_x_memLp",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modqW",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_integral_shift",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modqMu",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modqPhi",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_mu_shift",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_sigma_shift",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_assumption25",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modqG",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modqV",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_mds",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_measurable",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_erg",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_memLp",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_cov",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_clt",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_clt_trunc",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_plim_lag",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modqRes",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.gammaResVec",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.rhoResVec",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modqC",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modqD",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_C_apply",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_inner",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_res_eq",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_resid_prod",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_orth",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_plim_C",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_plim_D",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modqA",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_AVA",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_B_apply",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_gamma_tilde",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_sqrt_d",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_measurable_C",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_measurable_gammaRes",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modqWn",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modqCm",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modqBn",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modqE",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_plim_Bn",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_measurable_Bn",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_clt_B",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_plim_E",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_plim_T2",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_plim_d",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_isOpOne_d",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_plim_T3",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_decomp",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_10_gamma",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_plim_gamma0",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_psd",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_psd_one",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_10_rho",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modqMuHat",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modqPhiHat",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_muHat_eq",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_plim_muHat",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_10_19",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_measurable_phiHat",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_measurable_rhoRes",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_10_20",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_phi_singular",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.meanZ",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.meanX",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.gammaMean",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.rhoMeanVec",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_mean_err",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_mean_res",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_mean_hyp",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_mean_phi",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_9_rho_mean",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_10_4_mean",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_instance",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.lagY",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.lagX",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.lagF",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.modq_phi_singular_instance",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ModifiedQ.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.remhEta",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/RationalExpectations.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_11_1",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/RationalExpectations.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.remh_eta_mds",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/RationalExpectations.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_11_2",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/RationalExpectations.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_11_3",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/RationalExpectations.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_11_6",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/RationalExpectations.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_11_7",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/RationalExpectations.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.remh_implication_1",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/RationalExpectations.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_11_2",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/RationalExpectations.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.timeX",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.timeU",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.timeQ",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_U_mul_w",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_XtX",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_Xte",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_det_Q",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.timeY",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_y_eq",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_det_U",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_det_XtX",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_12_7",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_Q_posDef",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.timeB",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.timeScaled",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_plim_Qinv",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_measurable_scaled",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.prop_2_11",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_review_2_12_2",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_ssr",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_tendsto_n_div",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_review_2_12_1",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_U_pos",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_U_inv",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_t_eq",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_continuous_ols",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_measurable_t",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.time_t_clt",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/TimeRegressions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_3",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_10_c",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exMA2",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ex_integral_mul_coord",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_10_c_printed_false",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.ma2",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exb_cross",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exb_ma2_mean",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exb_ma2_cross",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exb_ma2_memLp",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_10_a",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exb_sum_shift",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exb_ma2_sum",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_10_d",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_10_d_avar",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exb_nonneg_of_plim",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exb_psd_of_plim",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exb_XtWX",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_7",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_7_S",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exb_sxx_transpose",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_5_identity",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_5_event",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exb_measurable_ssr",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exb_measurable_stat",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exb_ssr_eq_F",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_5",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_1_5",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_3_1",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_8_1",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_3_2_b",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_3_3",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_6_2",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_2_4_mds",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_2_4_not_stationary",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.alphaTilde",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/WLS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.alphaHat",
+      "kind": "def",
+      "module": "HAYLargeSampleTheory/WLS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.wls_mulVecE_sub",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/WLS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_6_b",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/WLS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.wls_ergmean",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/WLS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.wls_coord",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/WLS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.wls_plim_szz",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/WLS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_6_d",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/WLS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_6_c",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/WLS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_6_a",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/WLS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.exercise_2_6",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/WLS.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_3_2",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_3_3",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_4_6",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.eq_2_4_wald_local",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.rqb_integral_inner",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_9_4_a",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_9_4_b",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.rqb_div_sqrt",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_12_2_t",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.rqb_dataX_fromCols",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.rqb_nR2_eq",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.rqb_measurable_rsq",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.LargeSampleTheory.review_2_6_5",
+      "kind": "theorem",
+      "module": "HAYLargeSampleTheory/ReviewQuestionsB.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hayashi.LargeSampleTheory.olsErr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.olsG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.sxx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.sxy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.olsB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.gbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.sigmaXX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.smat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.avar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.avarHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.OLSAssumptions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.OLSAssumptions.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.OLSAssumptions.meas_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.OLSAssumptions.meas_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.OLSAssumptions.stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.OLSAssumptions.ergodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.OLSAssumptions.x_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.OLSAssumptions.g_int": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.OLSAssumptions.predetermined": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.OLSAssumptions.rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.Assumption25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.Assumption25.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.Assumption25.mds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.Assumption25.g_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.Assumption25.S_nonsing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.Assumption26": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.Assumption27": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_sxx_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_sxy_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_b_sub_beta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_3_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_measurable_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_continuous_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_measurable_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_measurable_matMul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_measurable_sxx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_measurable_err": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_measurable_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_measurable_gbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_measurable_sxy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_measurable_olsB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_plim_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_plim_prod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_plim_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_plim_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_prob_det_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_tendstoInMeasure_of_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_plim_inv_mul_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_erg_comp'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_erg_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_plim_sxx'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_plim_sxx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_integral_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_g_eq_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_measurable_gmap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_erg_g'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_plim_gbar'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_plim_gbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.setup_tendstoInDistribution_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.inst_mdsVec_of_iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.instP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.instY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.instX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.inst_isProbabilityMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.inst_randomSample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.inst_err": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.inst_x_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.inst_integral_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.inst_integral_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.inst_memLp_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.inst_assumptions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ols_mulVecE_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ols_sqrt_smul_gbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ols_sigmaXX_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ols_asymp_normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_1_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_3_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_3_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ols_sxx_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ols_quad_sxx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ols_inner_gbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ols_resid_sq_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ols_review_2_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.olsS2L": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ols_tendsto_n_div": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.test_inner_gaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.test_avar_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.test_wald_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.tRobust": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.waldStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.test_measurable_avarHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.test_div_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.test_single_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.test_coord_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.test_t_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_4_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.waldNL": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_4_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_3_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.test_review_2_4_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.test_review_2_4_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.test_review_2_4_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.sHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.estS_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.estS_ergmean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.estS_measurable_gcoord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_5_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_5_1'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.example_2_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.dataX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.dataY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.homo_inv_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.homo_inv_mul_mul_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.homo_XtX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.homo_Xty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.homo_olsCoef_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.homo_olsResid_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.homo_olsS2_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.sHom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_6_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_6_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.homo_wald_eq_F": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.homo_integral_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_6_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.homo_rank_of_S": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.homo_inv_smul_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_6_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_5_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.homo_measurable_s2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.homo_plim_sHom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_5_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_5_c_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.homo_measurable_sHom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_5_c_F": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.homo_review_2_6_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_7_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.whiteM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.example_2_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_7_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_9_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.proj_memLp_inner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_9_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.proj_ols_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_9_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ex24P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ex24Z": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ex24_prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ex24_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ex24_cos_int": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ex24_cos_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ex24_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ex24_cross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ex24_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ex24_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.example_2_4_whiteNoise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ex24_double": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.example_2_4_not_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ex24_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_9_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_9_2_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.gammaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.rhoHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.SerialHyp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.SerialHyp.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.SerialHyp.mds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.SerialHyp.stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.SerialHyp.ergodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.SerialHyp.homosk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.SerialHyp.pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.serial_integral_mul_condExp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.serial_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.serial_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.serial_integral_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.serial_sq_mul_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.serial_memLp_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_9_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_9_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.serial_erg_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.serial_negligible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_9_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.serial_measurable_gamma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.serial_plim_gamma0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_9_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_10_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.serial_tendsto_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_10_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_10_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_10_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.serial_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.servecFiltration": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.servecG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.gammaVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.rhoVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.servec_mds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.servec_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.servec_erg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.servec_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.servec_cross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.servec_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.servec_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.servec_sum_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.servec_measurable_gammaVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_9_gamma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.servec_rho_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_9_rho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_10_4_p": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_10_5_p": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ModQHyp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ModQHyp.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ModQHyp.x_adapted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ModQHyp.err_adapted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ModQHyp.mds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ModQHyp.homosk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ModQHyp.pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_mul_condExp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_err_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_serialHyp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_x_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modqW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_integral_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modqMu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modqPhi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_mu_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_sigma_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_assumption25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modqG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modqV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_mds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_erg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_clt_trunc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_plim_lag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modqRes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.gammaResVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.rhoResVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modqC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modqD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_C_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_inner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_res_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_resid_prod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_plim_C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_plim_D": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modqA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_AVA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_B_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_gamma_tilde": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_sqrt_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_measurable_C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_measurable_gammaRes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modqWn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modqCm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modqBn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modqE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_plim_Bn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_measurable_Bn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_clt_B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_plim_E": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_plim_T2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_plim_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_isOpOne_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_plim_T3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_10_gamma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_plim_gamma0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_psd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_psd_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_10_rho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modqMuHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modqPhiHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_muHat_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_plim_muHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_10_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_measurable_phiHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_measurable_rhoRes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_10_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_phi_singular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.meanZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.meanX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.gammaMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.rhoMeanVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_mean_err": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_mean_res": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_mean_hyp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_mean_phi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_9_rho_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_10_4_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.lagY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.lagX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.lagF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.modq_phi_singular_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.remhEta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_11_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.remh_eta_mds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_11_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_11_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_11_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_11_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.remh_implication_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_11_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.timeX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.timeU": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.timeQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_U_mul_w": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_XtX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_Xte": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_det_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.timeY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_y_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_det_U": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_det_XtX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_12_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_Q_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.timeB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.timeScaled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_plim_Qinv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_measurable_scaled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.prop_2_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_review_2_12_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_ssr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_tendsto_n_div": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_review_2_12_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_U_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_U_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_t_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_continuous_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_measurable_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.time_t_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_10_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exMA2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ex_integral_mul_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_10_c_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.ma2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exb_cross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exb_ma2_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exb_ma2_cross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exb_ma2_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_10_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exb_sum_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exb_ma2_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_10_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_10_d_avar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exb_nonneg_of_plim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exb_psd_of_plim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exb_XtWX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_7_S": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exb_sxx_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_5_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_5_event": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exb_measurable_ssr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exb_measurable_stat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exb_ssr_eq_F": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_1_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_3_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_8_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_3_2_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_3_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_6_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_2_4_mds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_2_4_not_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.alphaTilde": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.alphaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.wls_mulVecE_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_6_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.wls_ergmean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.wls_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.wls_plim_szz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_6_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_6_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_6_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.exercise_2_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_3_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_3_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_4_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.eq_2_4_wald_local": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.rqb_integral_inner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_9_4_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_9_4_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.rqb_div_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_12_2_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.rqb_dataX_fromCols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.rqb_nR2_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.rqb_measurable_rsq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.LargeSampleTheory.review_2_6_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HAYLargeSampleTheory/Setup.lean": "cc2122f46d9726d75b547d50f9a31c59100e700da77af383be23fa11a2dc39f4",
+    "HAYLargeSampleTheory/Instance.lean": "1835b1b9fd69a685e62f88f609efdb2f6cc454abfa86df298d435a1071fe9e13",
+    "HAYLargeSampleTheory/OLSAsymptotics.lean": "8c3c7341b817ef71a2e4d310d3464edc96a6680269a59739935ccc66ad235d90",
+    "HAYLargeSampleTheory/Testing.lean": "9ada4401ba0df2035403ebca7e2ef3ed93d600faa44f722ccf2739a737bab289",
+    "HAYLargeSampleTheory/EstimatingS.lean": "dc3c0b23f7c16196abd6ed4c143137b2d46ab8b8e89390f8a755dd656b31bdf2",
+    "HAYLargeSampleTheory/Homoskedasticity.lean": "b2cfb1bc5e662168b8f09b512e7c5efd4b870c68dfb92a84b6ccc320be78ac74",
+    "HAYLargeSampleTheory/WhiteTest.lean": "20e2f636e3a42763d819123a93d1977dc2e56195ca3b1caf1d8e234905e0153e",
+    "HAYLargeSampleTheory/Projection.lean": "d2bcefe458227369464f1d90d2c39be036abe5af4380ff898236db9a593459ef",
+    "HAYLargeSampleTheory/Example24.lean": "56f0431418625259b1b6ec9c2c43747eb206fb62a356126fcd5f04471187d258",
+    "HAYLargeSampleTheory/SerialCorrelation.lean": "8ad62c624a5acabc65c7f31f636963b767707d742eca03b3bb6cb14c904d5605",
+    "HAYLargeSampleTheory/SerialVector.lean": "a616df526ae64476f72100c782e2691fcce3aa46be5f487a885d26bd290d1858",
+    "HAYLargeSampleTheory/ModifiedQ.lean": "b414c3e2714df8d127e6d9dd7e65febf2fe79e788652248d865c4c1623f0944c",
+    "HAYLargeSampleTheory/RationalExpectations.lean": "d7e6c98da605749cc45a4fd0274cade4d04d447d8f5dce71260e34d3865e0cbd",
+    "HAYLargeSampleTheory/TimeRegressions.lean": "2c611d5e90074d884c7d4dd974f1acac61f3d4f181ae88d13d212d20d7526e4a",
+    "HAYLargeSampleTheory/Exercises.lean": "ecd232d85f6639db59476209157deccbc50a4b9d9f5ea563613dd8ddbf7114d1",
+    "HAYLargeSampleTheory/ExercisesB.lean": "148e0b69b0d2c2c7b8a8c7841de98dbf972e41e752f0b08e968d0f41b3b065f9",
+    "HAYLargeSampleTheory/ReviewQuestions.lean": "0795d4342a81decd770f1f9dc8b60a5e6e25fee5574a0aef2a264a59eb23395c",
+    "HAYLargeSampleTheory/WLS.lean": "14fa42fc7b693475a2967fba2ba76660e5c9b2af089c0795ca42a73f7517a507",
+    "HAYLargeSampleTheory/ReviewQuestionsB.lean": "fcb722b7ce28b736101edd4242736b139544c62e0ad02dc5cdca1a0366d0c94b",
+    "HAYLargeSampleTheory.lean": "2e46068e7b08801cd39fde76c398a67f058025cc68131a0ba4b2cb0990212aba",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "c0d15e4f7777740374ecf0a96dc60d9fb04273afcb6172f8d9b46ff1ba597018",
+    "lake-manifest.json": "ba7aeb7e205950d2fd259a457bbc7dc088b0c12d2e8f7c124789e00624b3449d",
+    "proof-manifest.json": "9a2f97479caa7eeebaf4ac7140c17ef3c5aad7f7b1c51f181107f53a5fd7eb15",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "140224e1c46ae06bdf491759ea59315afaea6bc8d7dca38ce6f46c61821c1891",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hayashi Chapter 2: large-sample theory for OLS with ergodic stationary data, robust inference, conditional homoskedasticity, White's test, least-squares projection, serial-correlation tests and time regressions.",
+  "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 2"
+}
