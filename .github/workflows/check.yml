@@ -17,6 +17,7 @@ jobs:
           - Foundations/Asymptotics
           - Foundations/ErgodicStationary
           - Foundations/ExtremumEstimators
+          - Hayashi/FiniteSampleOLS
     defaults:
       run:
         working-directory: ${{ matrix.project }}

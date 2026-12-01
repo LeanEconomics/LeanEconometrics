@@ -28,6 +28,7 @@ pinned revision (see [PROVENANCE.md](PROVENANCE.md)).
 
 | Project | Chapter | Checked results | Start here |
 | --- | --- | --- | --- |
+| [Hayashi/FiniteSampleOLS](Hayashi/FiniteSampleOLS/README.md) | 1 Finite-Sample Properties of OLS | 238 theorems: the classical linear regression model; the algebra of least squares in general index types (normal equations, P and M, SSR, R², leverage and the leave-one-out formula (1.2.19), partitioned regression and Frisch–Waugh–Lovell, restricted least squares); Propositions 1.1–1.7 (unbiasedness, variance, Gauss–Markov, Cov(b, e) = 0, E s² = σ², exact t and F laws, OLS = ML); the Cramér–Rao bound, which the book states without proof, and b best unbiased among regular unbiased estimators; F as a monotone transform of the LR statistic; GLS and WLS; the Nerlove cost-function duality; Analytical Exercises 1–7 and the review questions; Analytical Exercise 7(b) refuted for nonlinear unbiased estimators and corrected | [Chapter overview](Hayashi/FiniteSampleOLS/README.md) |
 
 ## Hansen
 

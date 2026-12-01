@@ -1,0 +1,2852 @@
+{
+  "checked_at_utc": "2026-12-01T13:32:59.206245+00:00",
+  "theorems": 238,
+  "module_theorems": {
+    "HAYFiniteSampleOLS/Algebra.lean": 44,
+    "HAYFiniteSampleOLS/Partitioned.lean": 15,
+    "HAYFiniteSampleOLS/Restricted.lean": 17,
+    "HAYFiniteSampleOLS/Moments.lean": 38,
+    "HAYFiniteSampleOLS/NormalTheory.lean": 20,
+    "HAYFiniteSampleOLS/MaximumLikelihood.lean": 17,
+    "HAYFiniteSampleOLS/CramerRao.lean": 23,
+    "HAYFiniteSampleOLS/Conditioning.lean": 11,
+    "HAYFiniteSampleOLS/CostFunction.lean": 14,
+    "HAYFiniteSampleOLS/Exercises.lean": 21,
+    "HAYFiniteSampleOLS/ReviewQuestions.lean": 18
+  },
+  "audited_declarations": 280,
+  "declarations": [
+    {
+      "name": "Hayashi.FiniteSampleOLS.ssr",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.olsCoef",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.olsResid",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fitted",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.olsS2",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.sampleMean",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rsqUc",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.tss",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rsq",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.leverage",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_dot_mulVec",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_quad_gram",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_2_2",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_2_3_grad",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_ssr_add_subtract",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_2_3",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_2_3'",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_normal_eq_unique",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_normal_eq_unique'",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_2_1",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_mulVec_eq_zero",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_dot_self_eq_zero",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_ols_unique_min",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_gram_det_ne_zero_iff",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_fitted_sq",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_gram_posDef_iff",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_2_6",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_2_5'",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_fitted_eq_proj",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_resid_eq_ann",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_resid_eq_ann_err",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_2_12",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_2_14",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_fitted_dot_resid",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_2_15",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_dot_self_nonneg",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_2_16",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_rsqUc_proj",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_sum_resid_eq_zero",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_2_17",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_rsq_bounds",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_tss_eq",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_one_sub_rsq",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_rsq_le_rsqUc",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_rsq_neg_example",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_ols_smul",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_ols_add_mulVec",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_ols_mul_right",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_rsq_units",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_2_20",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_2_21",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_leave_one_out",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.alg_sum_ne",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_2_19",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Algebra.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.oneCol",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.centering",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fwl_oneCol_gram",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fwl_ols_oneCol",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fwl_centering_props",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fwl_transpose_mulVec",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fwl_gram_det_ne_zero",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fwl",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fwl_normal_equations",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fwl_tilde_transpose",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fwl_coef_y",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fwl_ssr_diff",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fwl_ssr_tilde_on_X1",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fwl_ssr_tilde_on_X",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fwl_demeaned",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fwl_demeaned_normal_equations",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fwl_counterexample",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Partitioned.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rlsLambda",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rlsCoef",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fWald",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.fSSR",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.tRatio",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_4_3",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rls_W_transpose",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rls_foc",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rls_foc_unique",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rls_ssr_decomp",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rls_min",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rls_eq_of_min",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rls_ssr_diff",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_4_9_eq_1_4_11",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rls_W_det_ne_zero",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rls_F_eq_t_sq",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rls_example_1_5",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rls_eq_substitution",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rls_sum_sq_const",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rlsSlopeR",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rls_slopeR_inj",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rls_constant_only",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rls_F_rsq",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Restricted.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.meanVec",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.crossCov",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.varMat",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.ErrorMoments",
+      "kind": "structure",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.ErrorMoments.mk",
+      "kind": "constructor",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.ErrorMoments.memLp",
+      "kind": "projection",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.ErrorMoments.mean_zero",
+      "kind": "projection",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.ErrorMoments.var_eq",
+      "kind": "projection",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.ErrorMoments.\u03c32_pos",
+      "kind": "projection",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.ErrorMoments.posDef",
+      "kind": "projection",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.moments_meanVec_affine",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.moments_crossCov_affine",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.moments_varMat_affine",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.moments_ols_affine",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.prop_1_1_a",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.moments_A_At",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.prop_1_1_b",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.moments_gm_matrix",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.moments_unbiased_CX",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.prop_1_1_c",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_3_1",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.prop_1_1_d",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.moments_second",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.moments_quadForm",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.prop_1_2",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_3_5",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.moments_gaussian",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.glsCoef",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.gls_det_ne_zero",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_6_4",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.prop_1_7_a",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.gls_AVAt",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.prop_1_7_b",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.prop_1_7_c",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.gls_scale",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_6_2",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_6_5",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.gls_transformed_errors",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_6_1",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_6_2",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_6_3",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.gls_wls",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.gls_cov_linear_zero",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.gls_cov_ols_zero",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.moments_varMat_add",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.gls_hint_variance_reduction",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.glsTwoPoint",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.gls_twoPoint_integral",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.gls_ex7b_printed_false",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.gls_ex7c",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Moments.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.normal_cov_psd",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.normal_linear",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_4_2",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.normal_var_pos",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_4_3",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.normal_q_chiSq",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.normal_indep",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.normal_s2_eq",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.prop_1_3",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.normal_t_size",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_4_6",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.normal_inv_smul",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.prop_1_4",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.normal_F_size",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_4_4",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_4_7",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.pValueT",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.normal_pvalue_iff",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_4_7",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_4_5",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.normal_pvalueF_iff",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/NormalTheory.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.logLik",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.concLogLik",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.ml_conc_max",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.ml_logLik_eq",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_5_6",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.prop_1_5",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_5_7",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_5_8",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_5_3",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_5_13a",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_5_13b",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_5_14a",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_5_14b",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_5_14c",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_5_5",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_5_17",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_5_19",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.ml_F_strictMono",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_5_2_sep",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/MaximumLikelihood.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cr_varMat_posSemidef",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cramer_rao_cov",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_5_1",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cramer_rao",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.crClamp",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cr_clamp_props",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cr_twoPoint_memLp",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cr_instance",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cr_instance_apply",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cr_errorMoments",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cr_E_dot_dot",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cr_odd_integral",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cr_chisq_moments",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.scoreBeta",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.scoreGamma",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cr_W_chiSq",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_5_15",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_5_4",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_5_16",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cr_info_beta",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.prop_1_6",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cr_ols_regular",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cr_prop_1_6_instance",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cr_sigma2_bound",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cr_sigma2_instance",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cr_s2_not_attained",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CramerRao.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_1_8",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Conditioning.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_1_9",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Conditioning.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cond_cov_zero",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Conditioning.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cond_ar1",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Conditioning.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_1_3",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Conditioning.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_1_6",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Conditioning.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cond_unbiased",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Conditioning.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_3_2",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Conditioning.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cond_instance",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Conditioning.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_3_4_a",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Conditioning.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_3_4_b",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Conditioning.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.costMu",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.costFn",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cost_min_le",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cost_min_attained",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_7_2",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_7_5_homog",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cost_homog_iff",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_7_3",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_7_4",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.costR",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.costH",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.costH'",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cost_W",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cost_XH",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_7_6",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_7_5",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_7_4'",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_7_2",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.cost_printed_values",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/CostFunction.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_1",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_2",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_3_a",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_3_b",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_4_a",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_4_b",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_4_b_inverse",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_4_c",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_4_d",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_4_e",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_4_f",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_5_a",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_5_b",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_5_c",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_6_a",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_6_b",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_7_a",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_7_b",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_7_b_hint",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_7_b_printed_false",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.exercise_1_7_c",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_1_1",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.rqSimpleX",
+      "kind": "def",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_1_5",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_2_1",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_2_2",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_2_3",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_2_4",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_2_5",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_2_6",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_2_7",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_2_8",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_2_9",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_3_2",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_3_3",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_3_6",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_3_7",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_4_1",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_7_1",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_7_7",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hayashi.FiniteSampleOLS.ssr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.olsCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.olsResid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fitted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.olsS2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.sampleMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rsqUc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.tss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rsq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.leverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_dot_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_quad_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_2_3_grad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_ssr_add_subtract": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_2_3'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_normal_eq_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_normal_eq_unique'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_mulVec_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_dot_self_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_ols_unique_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_gram_det_ne_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_fitted_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_gram_posDef_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_2_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_2_5'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_fitted_eq_proj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_resid_eq_ann": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_resid_eq_ann_err": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_2_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_2_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_fitted_dot_resid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_2_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_dot_self_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_2_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_rsqUc_proj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_sum_resid_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_2_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_rsq_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_tss_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_one_sub_rsq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_rsq_le_rsqUc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_rsq_neg_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_ols_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_ols_add_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_ols_mul_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_rsq_units": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_2_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_2_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_leave_one_out": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.alg_sum_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_2_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.oneCol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.centering": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fwl_oneCol_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fwl_ols_oneCol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fwl_centering_props": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fwl_transpose_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fwl_gram_det_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fwl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fwl_normal_equations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fwl_tilde_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fwl_coef_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fwl_ssr_diff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fwl_ssr_tilde_on_X1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fwl_ssr_tilde_on_X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fwl_demeaned": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fwl_demeaned_normal_equations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fwl_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rlsLambda": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rlsCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fWald": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.fSSR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.tRatio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_4_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rls_W_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rls_foc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rls_foc_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rls_ssr_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rls_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rls_eq_of_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rls_ssr_diff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_4_9_eq_1_4_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rls_W_det_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rls_F_eq_t_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rls_example_1_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rls_eq_substitution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rls_sum_sq_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rlsSlopeR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rls_slopeR_inj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rls_constant_only": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rls_F_rsq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.meanVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.crossCov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.varMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.ErrorMoments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.ErrorMoments.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.ErrorMoments.memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.ErrorMoments.mean_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.ErrorMoments.var_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.ErrorMoments.\u03c32_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.ErrorMoments.posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.moments_meanVec_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.moments_crossCov_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.moments_varMat_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.moments_ols_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.prop_1_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.moments_A_At": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.prop_1_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.moments_gm_matrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.moments_unbiased_CX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.prop_1_1_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_3_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.prop_1_1_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.moments_second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.moments_quadForm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.prop_1_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.moments_gaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.glsCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.gls_det_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_6_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.prop_1_7_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.gls_AVAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.prop_1_7_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.prop_1_7_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.gls_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_6_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_6_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.gls_transformed_errors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_6_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_6_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_6_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.gls_wls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.gls_cov_linear_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.gls_cov_ols_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.moments_varMat_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.gls_hint_variance_reduction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.glsTwoPoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.gls_twoPoint_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.gls_ex7b_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.gls_ex7c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.normal_cov_psd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.normal_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_4_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.normal_var_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_4_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.normal_q_chiSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.normal_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.normal_s2_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.prop_1_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.normal_t_size": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_4_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.normal_inv_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.prop_1_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.normal_F_size": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_4_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_4_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.pValueT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.normal_pvalue_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_4_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.normal_pvalueF_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.logLik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.concLogLik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.ml_conc_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.ml_logLik_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_5_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.prop_1_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_5_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_5_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_5_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_5_13a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_5_13b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_5_14a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_5_14b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_5_14c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_5_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_5_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_5_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.ml_F_strictMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_5_2_sep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cr_varMat_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cramer_rao_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_5_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cramer_rao": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.crClamp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cr_clamp_props": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cr_twoPoint_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cr_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cr_instance_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cr_errorMoments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cr_E_dot_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cr_odd_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cr_chisq_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.scoreBeta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.scoreGamma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cr_W_chiSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_5_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_5_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_5_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cr_info_beta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.prop_1_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cr_ols_regular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cr_prop_1_6_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cr_sigma2_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cr_sigma2_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cr_s2_not_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_1_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_1_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cond_cov_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cond_ar1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_1_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_1_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cond_unbiased": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_3_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cond_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_3_4_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_3_4_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.costMu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.costFn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cost_min_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cost_min_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_7_5_homog": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cost_homog_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_7_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_7_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.costR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.costH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.costH'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cost_W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cost_XH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_7_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_7_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_7_4'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.cost_printed_values": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_4_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_4_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_4_b_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_4_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_4_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_4_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_4_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_5_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_5_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_5_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_6_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_6_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_7_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_7_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_7_b_hint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_7_b_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.exercise_1_7_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.rqSimpleX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_1_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_2_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_2_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_2_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_2_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_2_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_3_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_3_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_3_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_3_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_4_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_7_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_7_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HAYFiniteSampleOLS/Algebra.lean": "c0478731c29c0ee8efb6b421f454e6c5195b6595046255492e4a79aa7d0b6ac3",
+    "HAYFiniteSampleOLS/Partitioned.lean": "fd983661c8403d5adf5af74dd2da7f1c4de0c3983e3194969fb8cd122872bcd0",
+    "HAYFiniteSampleOLS/Restricted.lean": "cbaa39a0d6246c0fdc4a8f023c3578165e8fa658b906f2c208c382f2aa6fa8e4",
+    "HAYFiniteSampleOLS/Moments.lean": "af63ad3e06e9d243ab4b4f754ef55e3082df91c567291b037555ef80e80f3009",
+    "HAYFiniteSampleOLS/NormalTheory.lean": "754a8c51baa28485f652f7f7651d69afc75dd6e0be155037518ac04ce186d170",
+    "HAYFiniteSampleOLS/MaximumLikelihood.lean": "e62f711138a4a8902257c5059b5034cf0d5c74cafefaf9b1b944171eee9d13a5",
+    "HAYFiniteSampleOLS/CramerRao.lean": "bd87257b49f645f98a77d9dff492d2a55a0eefce53d1fa61fc45283069a1b0fd",
+    "HAYFiniteSampleOLS/Conditioning.lean": "4b3c73d63f44e5438fb1bb26084de75369dc45087611d6f8d581d5663d93b562",
+    "HAYFiniteSampleOLS/CostFunction.lean": "932cb5b469db7e8f2553b9be613eba6326c687a499e5396b489a925ade66a9c0",
+    "HAYFiniteSampleOLS/Exercises.lean": "dc396764bfb556477c70177e91414e6c46f15b539eb35e7706f6503fb0c92686",
+    "HAYFiniteSampleOLS/ReviewQuestions.lean": "4e1accded154e708ce58b4480268ca83f356ef2f7f1fb34f1733bd1e75aadfc5",
+    "HAYFiniteSampleOLS.lean": "12532356e2f18f2c07cd44fcfa40bb6e42aec5e26b8e3cea960336cc7643a5ca",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "5a10ff0b83e2e12f926b94d63a58de3b661904357c4ded1e36a6df3cd8913bf1",
+    "lake-manifest.json": "164ea2e60545d63da64c665087342bb237dcebf6fd5cc150e50c1b5108fbecce",
+    "proof-manifest.json": "e698ef2a969b5ee9c26aa36a8551f7962be91c9f43d737edbc53d5481570473d",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "d65feef6405f0185bb13abc2dbe1ac80149633ae3b7400eb0350f0003701e70a",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hayashi Chapter 1: the classical linear regression model, the algebra of least squares, finite-sample properties of OLS, exact t and F tests under normality, maximum likelihood and the Cramer-Rao bound, and generalised least squares.",
+  "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 1"
+}
