@@ -1,0 +1,2130 @@
+{
+  "checked_at_utc": "2026-12-01T07:34:49.406034+00:00",
+  "theorems": 184,
+  "module_theorems": {
+    "EMFAsymptotics/RandomSample.lean": 7,
+    "EMFAsymptotics/Modes.lean": 20,
+    "EMFAsymptotics/LLN.lean": 10,
+    "EMFAsymptotics/CLT.lean": 8,
+    "EMFAsymptotics/ContinuousMapping.lean": 17,
+    "EMFAsymptotics/StochasticOrder.lean": 20,
+    "EMFAsymptotics/Slutsky.lean": 18,
+    "EMFAsymptotics/DeltaMethod.lean": 9,
+    "EMFAsymptotics/Moments.lean": 17,
+    "EMFAsymptotics/Lindeberg.lean": 8,
+    "EMFAsymptotics/LindebergVector.lean": 11,
+    "EMFAsymptotics/HeterogeneousCLT.lean": 10,
+    "EMFAsymptotics/MaxBound.lean": 8,
+    "EMFAsymptotics/CDF.lean": 9,
+    "EMFAsymptotics/FixedRegressors.lean": 12
+  },
+  "audited_declarations": 207,
+  "declarations": [
+    {
+      "name": "Econometrics.Asymptotics.IsSampleFrom",
+      "kind": "def",
+      "module": "EMFAsymptotics/RandomSample.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.RandomSample",
+      "kind": "structure",
+      "module": "EMFAsymptotics/RandomSample.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.RandomSample.mk",
+      "kind": "constructor",
+      "module": "EMFAsymptotics/RandomSample.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.RandomSample.measurable",
+      "kind": "projection",
+      "module": "EMFAsymptotics/RandomSample.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.RandomSample.indep",
+      "kind": "projection",
+      "module": "EMFAsymptotics/RandomSample.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.RandomSample.identDistrib",
+      "kind": "projection",
+      "module": "EMFAsymptotics/RandomSample.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.RandomSample.isSampleFrom",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/RandomSample.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.RandomSample.pairwise_indep",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/RandomSample.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.RandomSample.comp",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/RandomSample.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.RandomSample.map_eq",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/RandomSample.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.randomSample_coord",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/RandomSample.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.randomSample_exists",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/RandomSample.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.sampleMean",
+      "kind": "def",
+      "module": "EMFAsymptotics/RandomSample.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.randomSample_measurable_sampleMean",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/RandomSample.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_tendstoInMeasure_iff_gt",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_tendstoInMeasure_iff_prob_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_tendstoInMeasure_iff_sub",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_tendstoInMeasure_comp_lipschitz",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_tendstoInMeasure_pi_iff",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_tendstoInMeasure_euclidean_iff",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_tendstoInMeasure_matrix_iff",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_ae_tendsto_euclidean_iff",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lemma_2_2_b",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_tendstoInMeasure_of_eLpNorm",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lemma_2_2_a",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.TendstoMS",
+      "kind": "def",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_integral_norm_sq_euclidean",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_tendstoMS_iff_norm_sq",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_tendstoInMeasure_iff_norm_sq_gt",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_tendstoInMeasure_of_tendsto_const",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_tendstoInDistribution_of_tendstoInMeasure",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_tendstoInMeasure_of_tendstoInDistribution_const",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lemma_2_2_c",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_mean_sq_eq_variance_add",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.modes_chebychev_wlln",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Modes.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lln_slln",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LLN.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lln_aestronglyMeasurable_sampleMean",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LLN.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_1",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LLN.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_2",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LLN.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lln_Lp",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LLN.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.IsConsistent",
+      "kind": "def",
+      "module": "EMFAsymptotics/LLN.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.sampleMeanMat",
+      "kind": "def",
+      "module": "EMFAsymptotics/LLN.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lln_sampleMeanMat_apply",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LLN.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lln_matrix",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LLN.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lln_memLp_two_coord",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LLN.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lln_cross_moment",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LLN.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lln_second_moment",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LLN.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.covMat",
+      "kind": "def",
+      "module": "EMFAsymptotics/CLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.clt_integral_euclidean_apply",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.clt_covMat_quad",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.clt_covMat_posSemidef",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.clt_tendstoInDistribution_congr_law",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.clt_multivariate_conv_dist",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.clt_sqrt_mul_inv",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_3",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_3_hasLaw",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_6",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lemma_2_3_a",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cmt_plim_prod",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_6_pair",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cmt_plim_add",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cmt_plim_mul",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cmt_plim_div",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.PlimMat",
+      "kind": "def",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cmt_plimMat_iff",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cmt_plimMat_comp",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cmt_plimMat_comp\u2082",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cmt_plimMat_mul",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cmt_plimMat_mulVec",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cmt_continuousAt_matrix_inv",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cmt_plimMat_inv",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lemma_2_3_b",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cmt_closure_preimage_subset",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_7",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/ContinuousMapping.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.IsOpOne",
+      "kind": "def",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.IsOp",
+      "kind": "def",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.Isop",
+      "kind": "def",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_isop_one_iff",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_isOpOne_iff_limsup",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.IsOpOne.exists_pos",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_isOpOne_of_isop",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_isop_add",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_isOpOne_add",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_isOpOne_add_isop",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_isop_of_norm_le_mul",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_isop_smul_isOpOne",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_isop_mul_isOpOne",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_isop_mul",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_isOpOne_smul",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_isOpOne_mul",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_isop_of_isOp",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_isOpOne_of_tendstoInDistribution",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_tendstoInMeasure_of_sqrt_tendstoInDistribution",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_rpow_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.stochorder_markov",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_11",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_11_o",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/StochasticOrder.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.mulVecE",
+      "kind": "def",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.slutsky_mulVecE_apply",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.slutsky_continuous_mulVecE",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.slutsky_mulVecE_sub",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.slutsky_norm_le_sum_abs_euclidean",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.slutsky_norm_mulVecE_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.slutsky_isop_finset_sum",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.slutsky_isop_mulVecE",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lemma_2_4_a",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.eq_2_1_7",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lemma_2_4_b",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.eq_2_1_8",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lemma_2_4_c",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.slutsky_inner_mulVecE",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.slutsky_map_multivariateGaussian_mulVecE",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.slutsky_tendstoInDistribution_id_of_hasLaw",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lemma_2_4_c_gaussian",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.slutsky_quadForm",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lemma_2_4_d",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Slutsky.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.delta_remainder_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/DeltaMethod.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_8",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/DeltaMethod.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_8_gaussian",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/DeltaMethod.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lemma_2_5",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/DeltaMethod.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lemma_2_5_mvt_false",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/DeltaMethod.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.delta_method_real",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/DeltaMethod.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_9",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/DeltaMethod.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_10",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/DeltaMethod.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.IsAsymptoticallyNormal",
+      "kind": "def",
+      "module": "EMFAsymptotics/DeltaMethod.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.delta_isAsymptoticallyNormal_of_tendstoInDistribution",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/DeltaMethod.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.moments_exists_trunc",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.moments_lintegral_norm_le_liminf",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_12",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.AsympUI",
+      "kind": "def",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.moments_indicator_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_13",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.AsympUI.eventually_lintegral_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.AsympUI.integrable",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.moments_clamp_err",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.moments_exists_clamp",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_14_real",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_14",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lemma_2_1",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.moments_cut",
+      "kind": "def",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.moments_cex",
+      "kind": "def",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.moments_cex_integral",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.moments_cex_tendstoInMeasure",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.moments_cex_tendstoInDistribution",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lemma_2_1_printed_false",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.moments_exercise_2_1",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Moments.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindeberg_norm_exp_remainder_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Lindeberg.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindeberg_norm_prod_sub_prod_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Lindeberg.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindeberg_abs_one_sub_sub_exp_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Lindeberg.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindeberg_remainder_le_split",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Lindeberg.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindeberg_norm_charFun_sub_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Lindeberg.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindeberg_variance_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Lindeberg.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindeberg_prod_bound",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Lindeberg.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindeberg_clt",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/Lindeberg.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindv_inner_eq_sum",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LindebergVector.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindv_integral_inner_sq",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LindebergVector.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindv_indicator_inner_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LindebergVector.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindv_integrable_indicator",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LindebergVector.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindeberg_clt_vector_quad",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LindebergVector.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindv_posSemidef_of_tendsto",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LindebergVector.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindv_sum_integral_inner_sq",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LindebergVector.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindeberg_clt_vector",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LindebergVector.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindv_indicator_le_rpow",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LindebergVector.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lindv_lindeberg_of_lyapunov",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LindebergVector.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lyapunov_clt_vector",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/LindebergVector.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.lambdaMin",
+      "kind": "def",
+      "module": "EMFAsymptotics/HeterogeneousCLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.hclt_norm_sq_eq_dotProduct",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/HeterogeneousCLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.hclt_lambdaMin_pos",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/HeterogeneousCLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.hclt_lambdaMin_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/HeterogeneousCLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.hclt_invSqrt_props",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/HeterogeneousCLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.hclt_lambdaMin_mul_norm_sq_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/HeterogeneousCLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.hclt_mulVecE_sum",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/HeterogeneousCLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.hclt_integral_mulVecE_eq_zero",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/HeterogeneousCLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_4",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/HeterogeneousCLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.hclt_lyapunov_sum_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/HeterogeneousCLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_5",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/HeterogeneousCLT.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.maxNorm",
+      "kind": "def",
+      "module": "EMFAsymptotics/MaxBound.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.maxbound_norm_le_maxNorm",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/MaxBound.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.maxbound_exists_le_of_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/MaxBound.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.maxbound_measure_lt_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/MaxBound.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.maxbound_tendsto_measure_lt",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/MaxBound.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_15",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/MaxBound.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.maxbound_asympUI_of_identDistrib",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/MaxBound.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.theorem_6_15_randomSample",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/MaxBound.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.maxbound_isop",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/MaxBound.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cdf_measure_singleton_eq_zero",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CDF.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cdf_tendsto_of_tendsto",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CDF.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cdf_dense_continuousAt",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CDF.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cdf_isTight_of_tendsto",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CDF.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cdf_tendsto_iff",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CDF.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cdf_map_eq",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CDF.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cdf_tendstoInDistribution_iff",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CDF.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cdf_tendsto_of_tendsto_euclidean",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CDF.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.cdf_tendsto_of_tendstoInDistribution_euclidean",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/CDF.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.fixreg_quad_vecMulVec",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/FixedRegressors.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.fixreg_sum_diag_vecMulVec",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/FixedRegressors.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.fixreg_tail_tendsto",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/FixedRegressors.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.fixreg_indicator_smul_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/FixedRegressors.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.fixreg_weighted_clt",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/FixedRegressors.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.fixreg_max_norm_le",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/FixedRegressors.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.fixreg_sqrt_n_gbar",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/FixedRegressors.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.trendWeight",
+      "kind": "def",
+      "module": "EMFAsymptotics/FixedRegressors.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.fixreg_sum_succ",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/FixedRegressors.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.fixreg_sum_succ_sq",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/FixedRegressors.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.eq_2_12_9",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/FixedRegressors.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.eq_2_12_10",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/FixedRegressors.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.eq_2_12_11",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/FixedRegressors.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Econometrics.Asymptotics.IsSampleFrom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.RandomSample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.RandomSample.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.RandomSample.measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.RandomSample.indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.RandomSample.identDistrib": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.RandomSample.isSampleFrom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.RandomSample.pairwise_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.RandomSample.comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.RandomSample.map_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.randomSample_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.randomSample_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.sampleMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.randomSample_measurable_sampleMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_tendstoInMeasure_iff_gt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_tendstoInMeasure_iff_prob_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_tendstoInMeasure_iff_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_tendstoInMeasure_comp_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_tendstoInMeasure_pi_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_tendstoInMeasure_euclidean_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_tendstoInMeasure_matrix_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_ae_tendsto_euclidean_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lemma_2_2_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_tendstoInMeasure_of_eLpNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lemma_2_2_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.TendstoMS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_integral_norm_sq_euclidean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_tendstoMS_iff_norm_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_tendstoInMeasure_iff_norm_sq_gt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_tendstoInMeasure_of_tendsto_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_tendstoInDistribution_of_tendstoInMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_tendstoInMeasure_of_tendstoInDistribution_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lemma_2_2_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_mean_sq_eq_variance_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.modes_chebychev_wlln": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lln_slln": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lln_aestronglyMeasurable_sampleMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lln_Lp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.IsConsistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.sampleMeanMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lln_sampleMeanMat_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lln_matrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lln_memLp_two_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lln_cross_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lln_second_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.covMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.clt_integral_euclidean_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.clt_covMat_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.clt_covMat_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.clt_tendstoInDistribution_congr_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.clt_multivariate_conv_dist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.clt_sqrt_mul_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_3_hasLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lemma_2_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cmt_plim_prod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_6_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cmt_plim_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cmt_plim_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cmt_plim_div": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.PlimMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cmt_plimMat_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cmt_plimMat_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cmt_plimMat_comp\u2082": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cmt_plimMat_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cmt_plimMat_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cmt_continuousAt_matrix_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cmt_plimMat_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lemma_2_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cmt_closure_preimage_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.IsOpOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.IsOp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.Isop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_isop_one_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_isOpOne_iff_limsup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.IsOpOne.exists_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_isOpOne_of_isop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_isop_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_isOpOne_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_isOpOne_add_isop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_isop_of_norm_le_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_isop_smul_isOpOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_isop_mul_isOpOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_isop_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_isOpOne_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_isOpOne_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_isop_of_isOp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_isOpOne_of_tendstoInDistribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_tendstoInMeasure_of_sqrt_tendstoInDistribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_rpow_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.stochorder_markov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_11_o": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.slutsky_mulVecE_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.slutsky_continuous_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.slutsky_mulVecE_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.slutsky_norm_le_sum_abs_euclidean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.slutsky_norm_mulVecE_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.slutsky_isop_finset_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.slutsky_isop_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lemma_2_4_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.eq_2_1_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lemma_2_4_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.eq_2_1_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lemma_2_4_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.slutsky_inner_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.slutsky_map_multivariateGaussian_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.slutsky_tendstoInDistribution_id_of_hasLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lemma_2_4_c_gaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.slutsky_quadForm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lemma_2_4_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.delta_remainder_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_8_gaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lemma_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lemma_2_5_mvt_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.delta_method_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.IsAsymptoticallyNormal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.delta_isAsymptoticallyNormal_of_tendstoInDistribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.moments_exists_trunc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.moments_lintegral_norm_le_liminf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.AsympUI": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.moments_indicator_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.AsympUI.eventually_lintegral_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.AsympUI.integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.moments_clamp_err": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.moments_exists_clamp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_14_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lemma_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.moments_cut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.moments_cex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.moments_cex_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.moments_cex_tendstoInMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.moments_cex_tendstoInDistribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lemma_2_1_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.moments_exercise_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindeberg_norm_exp_remainder_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindeberg_norm_prod_sub_prod_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindeberg_abs_one_sub_sub_exp_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindeberg_remainder_le_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindeberg_norm_charFun_sub_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindeberg_variance_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindeberg_prod_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindeberg_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindv_inner_eq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindv_integral_inner_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindv_indicator_inner_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindv_integrable_indicator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindeberg_clt_vector_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindv_posSemidef_of_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindv_sum_integral_inner_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindeberg_clt_vector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindv_indicator_le_rpow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lindv_lindeberg_of_lyapunov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lyapunov_clt_vector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.lambdaMin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.hclt_norm_sq_eq_dotProduct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.hclt_lambdaMin_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.hclt_lambdaMin_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.hclt_invSqrt_props": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.hclt_lambdaMin_mul_norm_sq_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.hclt_mulVecE_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.hclt_integral_mulVecE_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.hclt_lyapunov_sum_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.maxNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.maxbound_norm_le_maxNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.maxbound_exists_le_of_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.maxbound_measure_lt_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.maxbound_tendsto_measure_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.maxbound_asympUI_of_identDistrib": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.theorem_6_15_randomSample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.maxbound_isop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cdf_measure_singleton_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cdf_tendsto_of_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cdf_dense_continuousAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cdf_isTight_of_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cdf_tendsto_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cdf_map_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cdf_tendstoInDistribution_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cdf_tendsto_of_tendsto_euclidean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.cdf_tendsto_of_tendstoInDistribution_euclidean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.fixreg_quad_vecMulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.fixreg_sum_diag_vecMulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.fixreg_tail_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.fixreg_indicator_smul_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.fixreg_weighted_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.fixreg_max_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.fixreg_sqrt_n_gbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.trendWeight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.fixreg_sum_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.fixreg_sum_succ_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.eq_2_12_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.eq_2_12_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.eq_2_12_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "EMFAsymptotics/RandomSample.lean": "bbcafef22870923e9da529eb15034cebb0d042cbf05992711860c6456c6a1ccf",
+    "EMFAsymptotics/Modes.lean": "703dddd7cfd2d5a302a63429ff8779c0ec214e5a792b6ca0fe58f76a937342b9",
+    "EMFAsymptotics/LLN.lean": "171c49e86fbf17b0e8707e9967aa1d1f3b45bd05845928e1e485b975ca96d3d7",
+    "EMFAsymptotics/CLT.lean": "19956517b677f4cff40a57fc256a96ba6aef7bfd746933d209677271bdc9a5d8",
+    "EMFAsymptotics/ContinuousMapping.lean": "9eeda6540ebfe8b4bab714fe21bcf81743baeccf100696018b60a6336c304a25",
+    "EMFAsymptotics/StochasticOrder.lean": "6503543fde852fe8c00fad221a5d8b15f316b7fabc86a84a48f4985513e002da",
+    "EMFAsymptotics/Slutsky.lean": "23a085653cd928f0d48e10160dc67a06d5014bb613263433a694420b08aea872",
+    "EMFAsymptotics/DeltaMethod.lean": "f15025112076fbd87bad8c55ffed8edc97549272c4164c93ba5c2ce780a4230c",
+    "EMFAsymptotics/Moments.lean": "95a7b10661a91e1d168edc5e714077ec019b84aab3954862c91d0363f124d6dd",
+    "EMFAsymptotics/Lindeberg.lean": "69df1683533a1604c795cc0f154da1543e00b6dd57a49d1b4c3a9cc9331c895c",
+    "EMFAsymptotics/LindebergVector.lean": "9ed8d5a8cbc2bcd4a6b5fbe8b89856759804948506e20bb16d42f477df3f1631",
+    "EMFAsymptotics/HeterogeneousCLT.lean": "0b33b6b1bbd724f35d6e98830ad6abb2ccd0774cb57da13d39da937d401d3f4c",
+    "EMFAsymptotics/MaxBound.lean": "0a696873685de9ec1459fa399bdb1fcf1967ccf90610c3f973350fe67af0adee",
+    "EMFAsymptotics/CDF.lean": "1b32ff2b7d3d6ee4a5342386668db16247c35de9e42953c632acb90fcdb9de06",
+    "EMFAsymptotics/FixedRegressors.lean": "d3a3acbe628d370fda0d5390458f6ce1634ae3aeb8eb456594112523d8d9a91b",
+    "EMFAsymptotics.lean": "f07ec64a90e0480c0dacacce02a0e86941b1784059db1f20af55cd67346f71c1",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "1b22c4bd34f055f04608f29cd8bc0d8b5d1b02b526a46af3eb53272378d81a45",
+    "lake-manifest.json": "f6ef6a69e8f03be61dfa5e1f4b58a64f88b2d79c127fe1938737967b0d7552c9",
+    "proof-manifest.json": "ed838da532cf835333ba6a47e102f49e254997d83c947dfe911f834a1166427d",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "40f6d3b918c6e8cbb492330b1368a52dde7830bce4c09d83f59c93c8bea2ceaa",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Large-sample theory for econometrics: iid random samples, modes of convergence for vectors and matrices, laws of large numbers, the iid and the Lindeberg-Feller (triangular-array, multivariate, Lyapunov) central limit theorems with Hansen's Theorems 6.4-6.5, weighted sums with fixed regressors and the time regression, the cdf characterisation of convergence in distribution, continuous mapping and Slutsky with random matrices, o_p and O_p, the delta method, uniform integrability with convergence of moments, and the maximum bound of Theorem 6.15.",
+  "source": "Shared infrastructure for Fumio Hayashi, Econometrics (Princeton University Press, 2000) and Bruce E. Hansen, Econometrics (Princeton University Press, 2022): F4 Asymptotics"
+}
