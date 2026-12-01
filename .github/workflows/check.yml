@@ -13,6 +13,7 @@ jobs:
         project:
           - Foundations/MatrixAlgebra
           - Foundations/Inequalities
+          - Foundations/SamplingDistributions
     defaults:
       run:
         working-directory: ${{ matrix.project }}
