@@ -20,6 +20,7 @@ jobs:
           - Hayashi/FiniteSampleOLS
           - Hayashi/LargeSampleTheory
           - Hayashi/SingleEquationGMM
+          - Hayashi/MultipleEquationGMM
     defaults:
       run:
         working-directory: ${{ matrix.project }}

@@ -1,0 +1,39 @@
+{
+  "library": "HAYMultipleEquationGMM",
+  "modules": [
+    "HAYMultipleEquationGMM/LinearGMM.lean",
+    "HAYMultipleEquationGMM/Setup.lean",
+    "HAYMultipleEquationGMM/Asymptotics.lean",
+    "HAYMultipleEquationGMM/SingleVsMultiple.lean",
+    "HAYMultipleEquationGMM/FIVE.lean",
+    "HAYMultipleEquationGMM/ThreeSLS.lean",
+    "HAYMultipleEquationGMM/SUR.lean",
+    "HAYMultipleEquationGMM/CommonCoefficients.lean",
+    "HAYMultipleEquationGMM/PooledOLS.lean",
+    "HAYMultipleEquationGMM/Beautify.lean",
+    "HAYMultipleEquationGMM/FactorDemand.lean",
+    "HAYMultipleEquationGMM/Instance.lean",
+    "HAYMultipleEquationGMM/Exercises.lean",
+    "HAYMultipleEquationGMM/ReviewQuestions.lean",
+    "HAYMultipleEquationGMM/ExercisesB.lean"
+  ],
+  "theorem_counts": {
+    "HAYMultipleEquationGMM/LinearGMM.lean": 28,
+    "HAYMultipleEquationGMM/Setup.lean": 32,
+    "HAYMultipleEquationGMM/Asymptotics.lean": 22,
+    "HAYMultipleEquationGMM/SingleVsMultiple.lean": 15,
+    "HAYMultipleEquationGMM/FIVE.lean": 15,
+    "HAYMultipleEquationGMM/ThreeSLS.lean": 31,
+    "HAYMultipleEquationGMM/SUR.lean": 15,
+    "HAYMultipleEquationGMM/CommonCoefficients.lean": 16,
+    "HAYMultipleEquationGMM/PooledOLS.lean": 14,
+    "HAYMultipleEquationGMM/Beautify.lean": 21,
+    "HAYMultipleEquationGMM/FactorDemand.lean": 31,
+    "HAYMultipleEquationGMM/Instance.lean": 18,
+    "HAYMultipleEquationGMM/Exercises.lean": 43,
+    "HAYMultipleEquationGMM/ReviewQuestions.lean": 17,
+    "HAYMultipleEquationGMM/ExercisesB.lean": 21
+  },
+  "scope": "Hayashi Chapter 4: multiple-equation GMM, its relation to equation-by-equation estimation, FIVE, 3SLS, SUR and multivariate regression, and common coefficients including random effects.",
+  "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 4"
+}
