@@ -1,0 +1,5315 @@
+{
+  "checked_at_utc": "2026-12-01T10:41:36.411443+00:00",
+  "theorems": 462,
+  "module_theorems": {
+    "EMFErgodicStationary/Stationary.lean": 28,
+    "EMFErgodicStationary/CovarianceStationary.lean": 14,
+    "EMFErgodicStationary/Ergodic.lean": 23,
+    "EMFErgodicStationary/ErgodicTheorem.lean": 21,
+    "EMFErgodicStationary/VarianceOfMean.lean": 7,
+    "EMFErgodicStationary/MDS.lean": 28,
+    "EMFErgodicStationary/MDSCLT.lean": 6,
+    "EMFErgodicStationary/Filters.lean": 35,
+    "EMFErgodicStationary/LinearProcess.lean": 42,
+    "EMFErgodicStationary/AlmostSure.lean": 12,
+    "EMFErgodicStationary/ARMA.lean": 30,
+    "EMFErgodicStationary/SampleMean.lean": 10,
+    "EMFErgodicStationary/LinearCLT.lean": 10,
+    "EMFErgodicStationary/Projection.lean": 9,
+    "EMFErgodicStationary/Revisions.lean": 31,
+    "EMFErgodicStationary/Gordin.lean": 28,
+    "EMFErgodicStationary/GordinAR1.lean": 10,
+    "EMFErgodicStationary/VectorGordin.lean": 10,
+    "EMFErgodicStationary/VectorLinear.lean": 18,
+    "EMFErgodicStationary/HACKernels.lean": 24,
+    "EMFErgodicStationary/NeweyWest.lean": 13,
+    "EMFErgodicStationary/SampleAutocov.lean": 23,
+    "EMFErgodicStationary/HACConsistency.lean": 20,
+    "EMFErgodicStationary/HACIid.lean": 2,
+    "EMFErgodicStationary/VARHAC.lean": 8
+  },
+  "audited_declarations": 527,
+  "declarations": [
+    {
+      "name": "Econometrics.ErgodicStationary.procPath",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.tshift",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.procPath_apply",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.tshift_apply",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.tshift_procPath",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.tshift_eq_shift",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.procLaw",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.measurable_procPath",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.measurable_tshift",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.isProbabilityMeasure_procLaw",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.procLaw_eq_pathLaw",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.IsStrictlyStationary",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.stat_map_restrict",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.isStrictlyStationary_iff_map_tshift",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.measurePreserving_tshift",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.isStrictlyStationary_tshift_coord",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.isStrictlyStationary_iff_isStationary",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.stat_identDistrib",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.stat_map_pair",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.stat_factor",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.stat_comp",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.stat_comp_future",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.pastPath",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_2",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_1",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.stat_randomSample",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.stat_const",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.stat_example_2_3",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.stat_neg_one_pow_mul",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.stat_not_id",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.stat_not_neg_one_pow",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.stat_not_cos",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.stat_cos_two_pi_mul",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Stationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.IsCovStationary",
+      "kind": "def",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.autocov",
+      "kind": "def",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.autocorr",
+      "kind": "def",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.crossCov",
+      "kind": "def",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.IsCovStationaryVec",
+      "kind": "def",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.autocovMat",
+      "kind": "def",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.IsWhiteNoise",
+      "kind": "def",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.covstat_crossCov_swap",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.covstat_crossCov_eq",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_2_2_1",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.covstat_crossCov_lead",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_2_2_2",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.covstat_autocorr_neg",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.covstat_autocorr_zero",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.covstat_toeplitz",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.covstat_covariance_comp",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.covstat_of_stationary",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.covstat_measurable_coord",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.covstat_vec_of_stationary",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.covstat_whiteNoise_of_iid",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.covstat_const_autocov",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/CovarianceStationary.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.IsErgodicProc",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_preimage_tshift_of_one",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_iff_shift_one",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_iff_isErgodicProcess",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_iff_ergodic",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_factor",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_5",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_comp",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_comp_future",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_comp_window",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_preimage_tshift_int",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_restrict_comm",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.stat_restrict",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_restrict",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_4",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_randomSample",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_not_const",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.IsHayashiErgodic",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_abs_measureReal_sub_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_abs_sub_inter_preimage_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_of_isHayashiErgodic",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergCexMeasure",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_cex_isProbabilityMeasure",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_cex_integral",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergCexProc",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_cex_shift",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.erg_hayashi_strictly_stronger",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Ergodic.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_iterate_tshift",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_herg",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_path",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_path_L1",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_ae",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_tendstoInMeasure",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_L1",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_comp",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_sampleMean_apply",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_vec_ae",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_norm_le_sum",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_9",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_second_moment",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_lag_moment",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_tendsto_trunc",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_autocov_comp",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_autocov",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_autocorr",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_autocovMat",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.ergthm_indicator_comp",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_8",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ErgodicTheorem.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varmean_double_sum",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VarianceOfMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_14_8",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VarianceOfMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varmean_sq_avg_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VarianceOfMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varmean_tendsto_sq_zero",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VarianceOfMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varmean_tendsto_sq",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VarianceOfMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varmean_two_abs_mul_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VarianceOfMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_7",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VarianceOfMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.IsMDS",
+      "kind": "def",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.IsMDSVec",
+      "kind": "def",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.pastFiltration",
+      "kind": "def",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_measurable_pastFiltration",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_measurable_pastFiltration_lt",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.IsHomoskedasticMDS",
+      "kind": "def",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_integral_eq_zero",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_of_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_own_past",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_10",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_covariance_eq_zero",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_vec_uncorrelated",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_mul_predictable",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_sq_sub_condExp",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_of_indep_mul",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_condExp_sq_indep_mul",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_of_iid",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_homoskedastic_of_iid",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mdsNextFiltration",
+      "kind": "def",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_review_2_2_7",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_arch_condExp",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_arch_condExp_sq",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_arch_second_moment",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_arch_instance",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_partialSum_martingale",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_of_martingale",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_review_2_2_3",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_review_2_2_8",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.randomWalk",
+      "kind": "def",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_randomWalk_martingale",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_randomWalk_variance",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_randomWalk_not_stationary",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_whiteNoise",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mds_stationary_of_iid",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDS.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mdsclt_comb",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDSCLT.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mdsclt_scalar",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDSCLT.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mdsclt_covMat_eq",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDSCLT.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_11",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDSCLT.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mdsclt_billingsley",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDSCLT.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.mdsclt_review_2_2_9",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/MDSCLT.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filtConv",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filtOne",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filtInv",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_coeff_mul",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_mk_conv",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_mk_one",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_conv_comm",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_conv_assoc",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_summable_conv",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_tsum_conv",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_1_14",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_1_15a",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_mk_inv",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_inv_unique",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_1_15b",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_one_sub_mul_geom",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arLag",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arPoly",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.IsStableAR",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_arPoly_coeff",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_arPoly_eval",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_arPoly_natDegree",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_1_16",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_1_17",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_conv_ar1_geom",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_1_20",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_inv_one_sub_lag",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_1_18'",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_coeff_prod_geom_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_prod_X_sub_C",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_inv_coeff_bound",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_exists_lam",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_pow_mul_lt_geom",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.exercise_6_4_c",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_24",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_3",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.maLag",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_conv_geom_bound",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_arma_geom",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_arma_bound",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_ar1_geom",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filt_ar1_b_neg",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Filters.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linFilt",
+      "kind": "def",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_summable",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_norm_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_inner_left",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_inner_right",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_inner",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_tsum_antidiagonal",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_1_13",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_inner_eq_integral",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_norm_sq_eq_integral",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.l2One",
+      "kind": "def",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_integral_eq_inner_one",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.centLift",
+      "kind": "def",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_centLift_ae",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_gram",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_centLift_inner_one",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_norm_centLift",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_cov_const_add",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_coe_partial",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_tendsto_sq",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_tendsto_sq_add",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.filterProc",
+      "kind": "def",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_filterProc_memLp",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_summable_centLift",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_linFilt_inner_one",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_cov_filt",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.exercise_6_3_b",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_2_a",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_cov_eq_autocov",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.exercise_6_3_a",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_abs_tsum_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_2_b",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.maInf",
+      "kind": "def",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_tsum_shift",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_wn_inner",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_wn_centLift",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_wn_var_nonneg",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_wn_summable_sq",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_ma_core",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_1_a",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_1_b",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_ma_sq_summable",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_summable_shift_prod",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_1_c",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.linproc_sq_summable_not_abs",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_1_2",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.exercise_6_1",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearProcess.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.asFilt",
+      "kind": "def",
+      "module": "EMFErgodicStationary/AlmostSure.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.as_asFilt_eq_past",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/AlmostSure.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.as_measurable_ennreal_tsum",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/AlmostSure.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.as_measurable_tsum",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/AlmostSure.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.as_measurable_coeff",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/AlmostSure.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_3",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/AlmostSure.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_6",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/AlmostSure.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.as_iid_int",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/AlmostSure.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.as_ae_eq_of_ms",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/AlmostSure.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_1_d",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/AlmostSure.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.as_gaussian_iid",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/AlmostSure.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.as_gaussian_whiteNoise",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/AlmostSure.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.as_sq_summable_cex",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/AlmostSure.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_linFilt_eq_sum",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_summable_of_finite",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_linFilt_one",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_conv_one_left",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_arLag_zero",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_maLag_zero",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_maLag_zero_eq",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_sum_Icc",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_phi_one_ne_zero",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.armaCoeff",
+      "kind": "def",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_conv_arLag_coeff",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_conv_inv_arLag",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_summable_coeff",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_coe_sum",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_arLag_sum",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.IsARMASolution",
+      "kind": "def",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_mean_of_solution",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_coeff_ar",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_5_a",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_5_b",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_5_c",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_4_a",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_4_b",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_4_c",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_solution_congr",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_as_linear",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_25",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_23",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_stable_ar1",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_21",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.arma_ar1_iid",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_2_5",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/ARMA.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_5_2",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.exercise_6_9_a",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.smean_integral",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_8_a",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.smean_abel",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.exercise_6_10_a",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_8_b",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.smean_lrv_int",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.smean_tendsto_lrv",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.smean_lrv_spec",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleMean.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.lclt_weighted_tendsto",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearCLT.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.lclt_lrv_identity",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearCLT.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.lclt_count_tri",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearCLT.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.lclt_inner_ZZ",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearCLT.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.lclt_inner_ZV",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearCLT.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.lclt_remainder_norm_sq",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearCLT.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.lclt_remainder_tendsto",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearCLT.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.review_6_5_2",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearCLT.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.lclt_mds_const_mul",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearCLT.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_9",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/LinearCLT.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.pastSpan",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Projection.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.proj_complete",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Projection.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.projErr",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Projection.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.proj_pastSpan_mono",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Projection.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.proj_mem_pastSpan",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Projection.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.proj_err_orth",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Projection.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.proj_err_mem",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Projection.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.proj_err_uncorr",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Projection.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.proj_err_norm_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Projection.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.proj_err_orth_of",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Projection.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_16",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Projection.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.revOp",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordinMD",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_apply",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_proj_proj_of_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_proj_of_mem",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_proj_proj_of_ge",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_mem",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_proj_rev_of_lt",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_of_mem_lt",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_rev_self",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_rev_of_ne",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_inner_symm",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_inner_rev_of_ne",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_inner_left",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_inner_proj_of_lt",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_norm_sq_sum_range",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_norm_sq_sum_up",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_telescope",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_tendsto_telescope",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_inner_hasSum",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_inner_le2",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_inner_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_summable_bound2",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_summable_bound",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_md_summable",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_norm_md_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_rev_md_self",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_rev_md_ne",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_md_mem",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_proj_md_of_lt",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_proj_md",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_approx_bound",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.rev_approx_tendsto",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Revisions.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordinInfo",
+      "kind": "abbrev",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_measurable_past",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_info_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_past_drop",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_info_mono",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_measurable_info",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_past_tshift",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_identDistrib",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_setIntegral_eq",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_condExp_rep",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_identDistrib_past",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordinSub",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_sub_mono",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_sub_hasOrth",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_proj_ae",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_rev_ae",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_norm_eq_of_rep",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_proj_rep",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_rev_rep",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_setup",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_one_mem",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_inner_one_eq_zero",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_integral_eq_zero",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_autocov_eq_inner",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_autocov_summable",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_md_rep",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordinFiltration",
+      "kind": "def",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_clt",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.prop_6_10",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_telescope",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gordin_of_mds",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/Gordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gar_info_le_iSup",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/GordinAR1.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gar_indep_past",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/GordinAR1.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gar_measurable_info",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/GordinAR1.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gar_info_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/GordinAR1.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gar_basic",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/GordinAR1.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gar_split",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/GordinAR1.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_5_4",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/GordinAR1.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_5_5",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/GordinAR1.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gar_gordin",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/GordinAR1.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gar_clt",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/GordinAR1.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gv_condExp_comb",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorGordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gv_sq_bound",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorGordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gv_scalar",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorGordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gv_coord",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorGordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_5_8",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorGordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_5_6",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorGordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_6_2",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorGordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_6_1",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorGordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gv_of_coords",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorGordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.gv_iid",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorGordin.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.vecFilt",
+      "kind": "def",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.vlin_wn_inner",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.vlin_summable_shift_mul",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.vlin_inner_vecFilt",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.vlin_inner_vecFilt_gen",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.vlin_summable_autocov",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.IsVecWhiteNoise",
+      "kind": "def",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.vwnLift",
+      "kind": "def",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.vmaInf",
+      "kind": "def",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.vlin_vwn_gram",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.vlin_vwn_inner_one",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.vlin_vecFilt_inner_one",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_3_4",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.vlin_vwn_instance",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.vlin_prop_6_8_a",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.vlin_prop_6_8_b",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varCompanion",
+      "kind": "def",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varPsi",
+      "kind": "def",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.var_pow_col",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.var_psi_zero",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.var_psi_succ",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.var_psi_summable",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.var_stationary",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.var_stable_zero",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VectorLinear.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacTrunc",
+      "kind": "def",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacBartlett",
+      "kind": "def",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacQS",
+      "kind": "def",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_6_7",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_6_9",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacEst",
+      "kind": "def",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_count_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_sum_le_of_support",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_trunc_props",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_bartlett_props",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_qs_eq",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_sin_sub_mul_cos",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_qs_sub_one",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_qs_tendsto",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_qs_neg",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_qs_abs_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_sum_inv_one_add_sq",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_qs_props",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_qs_five_fourths",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_qs_zero_gt_one",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_sampleAutocov_eq_zero",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_hac_eq_of_support",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_6_4",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_14_49",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_6_8",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_14_50",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hack_sum_Ioo_int",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacGammaInt",
+      "kind": "def",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_6_5",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACKernels.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.nw_double_sum_lag",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/NeweyWest.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.nw_window_count",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/NeweyWest.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.nw_quad_window",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/NeweyWest.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.nw_quad_vecMulVec",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/NeweyWest.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.nw_quad_sampleAutocov",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/NeweyWest.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.nw_quad_transpose",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/NeweyWest.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.nw_quad_hac",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/NeweyWest.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.nw_bartlett_mul",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/NeweyWest.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.nw_quad_repr",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/NeweyWest.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.nw_posSemidef",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/NeweyWest.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.nw_posSemidef_hansen",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/NeweyWest.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.nw_trunc_not_posSemidef",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/NeweyWest.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.nw_hansen_omega_one",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/NeweyWest.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_apply",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.saL1",
+      "kind": "def",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.saMatL1",
+      "kind": "def",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_saL1_nonneg",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_saMatL1_nonneg",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_abs_le_saL1",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_abs_mulVec_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_prod_bound",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_sum_shift_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_sum_Ico_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_resid_bound",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_isOpOne_of_tendsto",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_saL1_tendsto",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_add_sq_tendsto",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_integrable_saMatL1_sq",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_integrable_saL1_sq",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_infeasible_ae",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_measurable_sampleAutocov",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.saResid",
+      "kind": "def",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_resid_op",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_6_3_consistent",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_plimMat_sum",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_6_6_4_consistent",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.eq_14_49_consistent",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.sa_resid_regression",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_33",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/SampleAutocov.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.haccComb",
+      "kind": "def",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacc_hac_apply",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacc_comb_add3",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacc_comb_abs_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacc_comb_sq_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacc_tendsto_det",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacc_tendsto_of_abs_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacc_const_mul",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacc_bias_tendsto",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.haccU",
+      "kind": "def",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacc_tilde_eq",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacc_u_covstat",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacc_tilde_integral",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacc_var_sum_le",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacc_tilde_var",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacc_tilde_memLp",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacLRV",
+      "kind": "def",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hac_consistent",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hac_consistent_trunc",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hac_consistent_bartlett",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hac_consistent_qs",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.theorem_14_34",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hacc_rate_instance",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACConsistency.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.haci_instance",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACIid.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.hac_consistent_iid",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/HACIid.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varhacBIC",
+      "kind": "def",
+      "module": "EMFErgodicStationary/VARHAC.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varhacPhi",
+      "kind": "def",
+      "module": "EMFErgodicStationary/VARHAC.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varhac_phi_eq_zero",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VARHAC.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varhacOmega",
+      "kind": "def",
+      "module": "EMFErgodicStationary/VARHAC.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varhacS",
+      "kind": "def",
+      "module": "EMFErgodicStationary/VARHAC.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varhac_omega_posSemidef",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VARHAC.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varhac_posSemidef",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VARHAC.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varhac_est_posSemidef",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VARHAC.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varhac_tsum_split",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VARHAC.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varhac_psi_summable",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VARHAC.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varhac_psi_sum_mul",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VARHAC.lean"
+    },
+    {
+      "name": "Econometrics.ErgodicStationary.varhac_lrv",
+      "kind": "theorem",
+      "module": "EMFErgodicStationary/VARHAC.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Econometrics.ErgodicStationary.procPath": [],
+    "Econometrics.ErgodicStationary.tshift": [],
+    "Econometrics.ErgodicStationary.procPath_apply": [],
+    "Econometrics.ErgodicStationary.tshift_apply": [],
+    "Econometrics.ErgodicStationary.tshift_procPath": [],
+    "Econometrics.ErgodicStationary.tshift_eq_shift": [],
+    "Econometrics.ErgodicStationary.procLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.measurable_procPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.measurable_tshift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.isProbabilityMeasure_procLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.procLaw_eq_pathLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.IsStrictlyStationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.stat_map_restrict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.isStrictlyStationary_iff_map_tshift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.measurePreserving_tshift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.isStrictlyStationary_tshift_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.isStrictlyStationary_iff_isStationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.stat_identDistrib": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.stat_map_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.stat_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.stat_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.stat_comp_future": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.pastPath": [],
+    "Econometrics.ErgodicStationary.theorem_14_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.stat_randomSample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.stat_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.stat_example_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.stat_neg_one_pow_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.stat_not_id": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.stat_not_neg_one_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.stat_not_cos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.stat_cos_two_pi_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.IsCovStationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.autocov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.autocorr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.crossCov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.IsCovStationaryVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.autocovMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.IsWhiteNoise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.covstat_crossCov_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.covstat_crossCov_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_2_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.covstat_crossCov_lead": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_2_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.covstat_autocorr_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.covstat_autocorr_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.covstat_toeplitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.covstat_covariance_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.covstat_of_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.covstat_measurable_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.covstat_vec_of_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.covstat_whiteNoise_of_iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.covstat_const_autocov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.IsErgodicProc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_preimage_tshift_of_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_iff_shift_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_iff_isErgodicProcess": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_iff_ergodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_comp_future": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_comp_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_preimage_tshift_int": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_restrict_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.stat_restrict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_restrict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_randomSample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_not_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.IsHayashiErgodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_abs_measureReal_sub_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_abs_sub_inter_preimage_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_of_isHayashiErgodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergCexMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_cex_isProbabilityMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_cex_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergCexProc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_cex_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.erg_hayashi_strictly_stronger": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_iterate_tshift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_herg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_path_L1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_tendstoInMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_L1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_sampleMean_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_vec_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_norm_le_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_second_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_lag_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_tendsto_trunc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_autocov_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_autocov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_autocorr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_autocovMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.ergthm_indicator_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varmean_double_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_14_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varmean_sq_avg_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varmean_tendsto_sq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varmean_tendsto_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varmean_two_abs_mul_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.IsMDS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.IsMDSVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.pastFiltration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_measurable_pastFiltration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_measurable_pastFiltration_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.IsHomoskedasticMDS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_integral_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_of_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_own_past": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_covariance_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_vec_uncorrelated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_mul_predictable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_sq_sub_condExp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_of_indep_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_condExp_sq_indep_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_of_iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_homoskedastic_of_iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mdsNextFiltration": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_review_2_2_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_arch_condExp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_arch_condExp_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_arch_second_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_arch_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_partialSum_martingale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_of_martingale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_review_2_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_review_2_2_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.randomWalk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_randomWalk_martingale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_randomWalk_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_randomWalk_not_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_whiteNoise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mds_stationary_of_iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mdsclt_comb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mdsclt_scalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mdsclt_covMat_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mdsclt_billingsley": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.mdsclt_review_2_2_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filtConv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filtOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filtInv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_coeff_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_mk_conv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_mk_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_conv_comm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_conv_assoc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_summable_conv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_tsum_conv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_1_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_1_15a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_mk_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_inv_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_1_15b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_one_sub_mul_geom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arLag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arPoly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.IsStableAR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_arPoly_coeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_arPoly_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_arPoly_natDegree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_1_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_1_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_conv_ar1_geom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_1_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_inv_one_sub_lag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_1_18'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_coeff_prod_geom_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_prod_X_sub_C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_inv_coeff_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_exists_lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_pow_mul_lt_geom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.exercise_6_4_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.maLag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_conv_geom_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_arma_geom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_arma_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_ar1_geom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filt_ar1_b_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linFilt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_inner_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_inner_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_inner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_tsum_antidiagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_1_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_inner_eq_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_norm_sq_eq_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.l2One": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_integral_eq_inner_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.centLift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_centLift_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_centLift_inner_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_norm_centLift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_cov_const_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_coe_partial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_tendsto_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_tendsto_sq_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.filterProc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_filterProc_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_summable_centLift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_linFilt_inner_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_cov_filt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.exercise_6_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_2_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_cov_eq_autocov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.exercise_6_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_abs_tsum_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_2_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.maInf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_tsum_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_wn_inner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_wn_centLift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_wn_var_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_wn_summable_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_ma_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_ma_sq_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_summable_shift_prod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_1_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.linproc_sq_summable_not_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_1_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.exercise_6_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.asFilt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.as_asFilt_eq_past": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.as_measurable_ennreal_tsum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.as_measurable_tsum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.as_measurable_coeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.as_iid_int": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.as_ae_eq_of_ms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_1_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.as_gaussian_iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.as_gaussian_whiteNoise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.as_sq_summable_cex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_linFilt_eq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_summable_of_finite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_linFilt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_conv_one_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_arLag_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_maLag_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_maLag_zero_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_sum_Icc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_phi_one_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.armaCoeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_conv_arLag_coeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_conv_inv_arLag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_summable_coeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_coe_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_arLag_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.IsARMASolution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_mean_of_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_coeff_ar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_5_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_5_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_5_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_4_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_4_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_4_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_solution_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_as_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_stable_ar1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.arma_ar1_iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_5_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.exercise_6_9_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.smean_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_8_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.smean_abel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.exercise_6_10_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_8_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.smean_lrv_int": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.smean_tendsto_lrv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.smean_lrv_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.lclt_weighted_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.lclt_lrv_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.lclt_count_tri": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.lclt_inner_ZZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.lclt_inner_ZV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.lclt_remainder_norm_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.lclt_remainder_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.review_6_5_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.lclt_mds_const_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.pastSpan": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.proj_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.projErr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.proj_pastSpan_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.proj_mem_pastSpan": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.proj_err_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.proj_err_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.proj_err_uncorr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.proj_err_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.proj_err_orth_of": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.revOp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordinMD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_proj_proj_of_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_proj_of_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_proj_proj_of_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_proj_rev_of_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_of_mem_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_rev_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_rev_of_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_inner_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_inner_rev_of_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_inner_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_inner_proj_of_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_norm_sq_sum_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_norm_sq_sum_up": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_telescope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_tendsto_telescope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_inner_hasSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_inner_le2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_inner_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_summable_bound2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_summable_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_md_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_norm_md_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_rev_md_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_rev_md_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_md_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_proj_md_of_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_proj_md": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_approx_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.rev_approx_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordinInfo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_measurable_past": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_info_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_past_drop": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_info_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_measurable_info": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_past_tshift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_identDistrib": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_setIntegral_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_condExp_rep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_identDistrib_past": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordinSub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_sub_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_sub_hasOrth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_proj_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_rev_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_norm_eq_of_rep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_proj_rep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_rev_rep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_setup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_one_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_inner_one_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_integral_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_autocov_eq_inner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_autocov_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_md_rep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordinFiltration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.prop_6_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_telescope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gordin_of_mds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gar_info_le_iSup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gar_indep_past": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gar_measurable_info": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gar_info_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gar_basic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gar_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_5_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_5_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gar_gordin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gar_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gv_condExp_comb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gv_sq_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gv_scalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gv_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_5_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_5_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_6_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_6_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gv_of_coords": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.gv_iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.vecFilt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.vlin_wn_inner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.vlin_summable_shift_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.vlin_inner_vecFilt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.vlin_inner_vecFilt_gen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.vlin_summable_autocov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.IsVecWhiteNoise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.vwnLift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.vmaInf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.vlin_vwn_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.vlin_vwn_inner_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.vlin_vecFilt_inner_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_3_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.vlin_vwn_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.vlin_prop_6_8_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.vlin_prop_6_8_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varCompanion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varPsi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.var_pow_col": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.var_psi_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.var_psi_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.var_psi_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.var_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.var_stable_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacTrunc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacBartlett": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacQS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_6_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_6_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacEst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_count_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_sum_le_of_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_trunc_props": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_bartlett_props": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_qs_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_sin_sub_mul_cos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_qs_sub_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_qs_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_qs_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_qs_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_sum_inv_one_add_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_qs_props": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_qs_five_fourths": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_qs_zero_gt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_sampleAutocov_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_hac_eq_of_support": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_6_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_14_49": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_6_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_14_50": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hack_sum_Ioo_int": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacGammaInt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_6_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.nw_double_sum_lag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.nw_window_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.nw_quad_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.nw_quad_vecMulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.nw_quad_sampleAutocov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.nw_quad_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.nw_quad_hac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.nw_bartlett_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.nw_quad_repr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.nw_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.nw_posSemidef_hansen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.nw_trunc_not_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.nw_hansen_omega_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.saL1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.saMatL1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_saL1_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_saMatL1_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_abs_le_saL1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_abs_mulVec_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_prod_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_sum_shift_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_sum_Ico_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_resid_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_isOpOne_of_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_saL1_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_add_sq_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_integrable_saMatL1_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_integrable_saL1_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_infeasible_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_measurable_sampleAutocov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.saResid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_resid_op": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_6_3_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_plimMat_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_6_6_4_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.eq_14_49_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.sa_resid_regression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_33": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.haccComb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacc_hac_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacc_comb_add3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacc_comb_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacc_comb_sq_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacc_tendsto_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacc_tendsto_of_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacc_const_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacc_bias_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.haccU": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacc_tilde_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacc_u_covstat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacc_tilde_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacc_var_sum_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacc_tilde_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacc_tilde_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacLRV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hac_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hac_consistent_trunc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hac_consistent_bartlett": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hac_consistent_qs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.theorem_14_34": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hacc_rate_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.haci_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.hac_consistent_iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varhacBIC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varhacPhi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varhac_phi_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varhacOmega": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varhacS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varhac_omega_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varhac_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varhac_est_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varhac_tsum_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varhac_psi_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varhac_psi_sum_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.ErgodicStationary.varhac_lrv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "EMFErgodicStationary/Stationary.lean": "e22b4da2d9acf43d9b6831ed927df8feff3b13c31a0c78cc9c88e7f9ceac8298",
+    "EMFErgodicStationary/CovarianceStationary.lean": "121c65600b5353be3fa389c76a05517559ba7cd620663e312dc9eb2062c5cf3f",
+    "EMFErgodicStationary/Ergodic.lean": "148249f27470b681f4cbc4d091a0a81ea4a87101e63326d0e4b7f1603728d0e4",
+    "EMFErgodicStationary/ErgodicTheorem.lean": "cefcd399a5e2148c353a4b8b3a8a1749a48db4fd42eee1ee9733af6efbcc365b",
+    "EMFErgodicStationary/VarianceOfMean.lean": "09bee2201f0f2021ba3a18fd627082d294de91eac67d73029c4887baa0cf231a",
+    "EMFErgodicStationary/MDS.lean": "4d92850e0f46565a40e0d29b3c373b3aeca0edd24cb103f2c9c003c09b47d22e",
+    "EMFErgodicStationary/MDSCLT.lean": "85e3ed5502c6564e89850df5a90ecb519a835ea695fcaac4687f131e65db8299",
+    "EMFErgodicStationary/Filters.lean": "0a3656067119019c674d3647133818d802d3629aaf5410d85c8a8a0c9df0ff54",
+    "EMFErgodicStationary/LinearProcess.lean": "d05cce58ce03e9cd43a0d5308ab80c543361c886328626ff3677e47dd93b72bf",
+    "EMFErgodicStationary/AlmostSure.lean": "c76d1b2ea1d6969d8fe806659f0eb43969d9dd2cc46723b4ac4337a09793a5bf",
+    "EMFErgodicStationary/ARMA.lean": "3dd880556256d771a66a0b4636beea37d3ecdfcf56ecea758850b49408b920a6",
+    "EMFErgodicStationary/SampleMean.lean": "3289701eb06a12d341ed1181351a2afc730b1e51b69c4af742e9700c48516745",
+    "EMFErgodicStationary/LinearCLT.lean": "47f9132538595e733d76d0221eacfd742f49b5af93ffbb591ce2c9d32bfc4f91",
+    "EMFErgodicStationary/Projection.lean": "9a61ae77840ec08a37464f4abbefe5f7b718292b2909ab4635c1abf39976042c",
+    "EMFErgodicStationary/Revisions.lean": "2223d218f4f119a9e9786c0f895487d52721bcd1e9eb73f7d143d7a5132a4241",
+    "EMFErgodicStationary/Gordin.lean": "3191889d4de293207a62180756108eaa77cff307e836b763c1de404adf585437",
+    "EMFErgodicStationary/GordinAR1.lean": "85dfe7081d2caa8cb22e1393fcfbe35a68573ae69eff45c813a042cbfd333845",
+    "EMFErgodicStationary/VectorGordin.lean": "da128a33c2be369998c97482e3fc89d5967a9946f45c6acd29aa4655671830d9",
+    "EMFErgodicStationary/VectorLinear.lean": "61b2688b8a893a8dcd659fdf0d7a6b8345af72c78184509b2307448280f6efc4",
+    "EMFErgodicStationary/HACKernels.lean": "5767be4393e8664fe97d59270dddc38d6d35c5792f419b7cb4c4d08e3252436c",
+    "EMFErgodicStationary/NeweyWest.lean": "d6124282074669882beca7f297a858c2a6f6358ea851f4457614845a621411f7",
+    "EMFErgodicStationary/SampleAutocov.lean": "a7dd4fc930121d631abab3082a8b92174adc629528d703f9c18b133ca555fdd2",
+    "EMFErgodicStationary/HACConsistency.lean": "95201d7e6b128f70b2f0d1f6c24b89d0987043b5fd6fd26884cb99ffcbc1ad9e",
+    "EMFErgodicStationary/HACIid.lean": "efb2a2e3381cd529a9787b8ceb28ebdb6ac65754ff89cbd76ee597e552a11944",
+    "EMFErgodicStationary/VARHAC.lean": "1bbf6698ff8d2f96b25327b07fec78c48aa76a5ac079ed546e54f1233f8e53c8",
+    "EMFErgodicStationary.lean": "a2102be4bcda4e6e452b38782f9d013c7b6934650be4f48d317cddf58d038fa9",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "0aba9a30440a2dc84b7b5eca81f3f15a91bc9c444512b0cab06656f8bd98f4c0",
+    "lake-manifest.json": "578fc55e43e13b763438423887a6b447709d51cc53027e0c11a0677a16dae8d8",
+    "proof-manifest.json": "38f350ecbee579b79a3e1fd39304d68e8c23f10697194851c89bdccdf04c70aa",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "e692f4f28a6398f267f6bd004974902a09829293999efe5aaedcfe9a4724461f",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Stationary and ergodic time series for econometrics: strict and covariance stationarity, ergodicity, the ergodic theorem, martingale difference sequences and Billingsley's CLT; lag filters and their inverses, linear processes in mean square and almost surely, AR and ARMA processes, sample means and long-run variances, the CLT for linear processes, projection on the infinite past; Gordin's condition and Gordin's CLT (scalar and vector), vector MA(infinity) processes and VAR(p) in companion form; estimation of the long-run variance: sample autocovariances with estimated residuals, truncated, Bartlett and quadratic spectral kernel estimators, positive semidefiniteness of Newey-West, consistency of kernel (HAC) estimators with growing bandwidth, and the VARHAC estimator.",
+  "source": "Shared infrastructure for Fumio Hayashi, Econometrics (Princeton University Press, 2000) and Bruce E. Hansen, Econometrics (Princeton University Press, 2022): F5 ErgodicStationary"
+}

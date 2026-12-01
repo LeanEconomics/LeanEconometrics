@@ -15,6 +15,7 @@ jobs:
           - Foundations/Inequalities
           - Foundations/SamplingDistributions
           - Foundations/Asymptotics
+          - Foundations/ErgodicStationary
     defaults:
       run:
         working-directory: ${{ matrix.project }}
