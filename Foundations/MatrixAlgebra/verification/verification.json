@@ -1,0 +1,3148 @@
+{
+  "checked_at_utc": "2026-12-01T03:54:26.316984+00:00",
+  "theorems": 288,
+  "module_theorems": {
+    "EMFMatrixAlgebra/Basic.lean": 22,
+    "EMFMatrixAlgebra/Partitioned.lean": 21,
+    "EMFMatrixAlgebra/Determinant.lean": 17,
+    "EMFMatrixAlgebra/Eigen.lean": 19,
+    "EMFMatrixAlgebra/Idempotent.lean": 34,
+    "EMFMatrixAlgebra/MoorePenrose.lean": 20,
+    "EMFMatrixAlgebra/Loewner.lean": 23,
+    "EMFMatrixAlgebra/Rayleigh.lean": 19,
+    "EMFMatrixAlgebra/GenEigen.lean": 20,
+    "EMFMatrixAlgebra/MinMax.lean": 25,
+    "EMFMatrixAlgebra/Norms.lean": 24,
+    "EMFMatrixAlgebra/Decompositions.lean": 7,
+    "EMFMatrixAlgebra/LinearSystems.lean": 8,
+    "EMFMatrixAlgebra/Calculus.lean": 12,
+    "EMFMatrixAlgebra/Kronecker.lean": 17
+  },
+  "audited_declarations": 309,
+  "declarations": [
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_add_comm_assoc",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_dotProduct_comm",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_mul_apply",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_mul_assoc_distrib",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_mul_eq_sum_vecMulVec",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_mul_one_one_mul",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_trace_rules",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eq_A_1",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_trace_mul_eq_sum",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_det_ne_zero_iff",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_rank_eq_card_iff",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_inverse_unique",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_inv_transpose_mul",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_inv_add",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_inv_sub_inv_add",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_woodbury",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_det_add_smul_vecMulVec",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_inv_add_smul_vecMulVec",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_sherman_morrison",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eq_A_2",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_orthonormal_square",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.basic_orthonormal_rank",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Basic.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_fromBlocks_mul",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_fromCols_mul_fromRows",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_push_12",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_push_21",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_inv_two_forms",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eq_A_3",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_inv_alt_11",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_inv_alt_22",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_inv_alt_12",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_inv_alt_21",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_inv_block_22",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_bordered_inv",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.partBlock",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.partVec",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_block_mul",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_mulVec_block",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_block_blockDiagonal_self",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_block_blockDiagonal_ne",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_blockDiagonal_mulVec",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_blockDiagonal_mul",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_block_diag_mul_diag",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_blockDiagonal_inv",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.part_stacked_transpose_mul",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.determ_leibniz",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.determ_two",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.determCofactor",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.determ_laplace",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.determ_cofactor_eq_adjugate",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_1_1",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_1_2",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_1_3",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_1_4",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_1_5",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_1_6",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_1_7",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_1_8",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_1_9",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_1_10",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_1_11",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_1_12",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_1_12_printed_false",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Determinant.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eigen_det_eq_zero_iff",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eigenC",
+      "kind": "abbrev",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_2_1",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_2_2",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_2_3",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_2_4",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_2_5",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_2_6",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eigenH",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eigen_H_orthonormal",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eigen_mulVec_col",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_3",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eigen_HtAH",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eigen_quadForm",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eigen_dotProduct_self",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eigenIdx",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eigen_eigenvalues_eigenIdx",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eigenVec",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eigen_eigenVec_mulVec",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eigen_col_dotProduct",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eigen_eigenVec_dotProduct",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eigen_eigenVec_quad",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eigen_roots_real",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Eigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_example",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_scalar",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_one_sub",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_eigenvalues",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_rank_eq_trace",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eq_A_4",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_posSemidef",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eq_A_5",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eq_A_6",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eq_A_5_printed_false",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eq_A_6_printed_false",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.projMat",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.annMat",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_gram_det_ne_zero_iff",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_projMat_transpose",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_projMat_isHermitian",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_projMat_mul_self",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_projMat_idempotent",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_annMat_transpose",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_annMat_isHermitian",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_annMat_idempotent",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_annMat_mul_self",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_transpose_mul_annMat",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_projMat_mul_annMat",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_trace_projMat",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_trace_annMat",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_rank_projMat",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_rank_annMat",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_projMat_annMat_eigenvalues",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_projMat_annMat_posSemidef",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_fitted_residual",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_sum_of_squares",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_projMat_mulVec_eq_self_iff",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_annMat_mulVec_eq_self_iff",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_projMat_mul_right",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.idem_fwl_inv_block",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Idempotent.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.IsMoorePenrose",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.IsGenInverse",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_unique",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.symPinv",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_mul_inv_mul",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_inv_mul_inv",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_of_decomp",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_4_7",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_symPinv_diag_rank",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_symPinv_transpose",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_gram_isHermitian",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.pinv",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_pinv_isMoorePenrose",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_eq_pinv",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_of_det_ne_zero",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_block_example",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_idempotent",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_vecMulVec",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_isGenInverse",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_quadForm_invariant_general",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_quadForm_invariant",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_hausman_reflexive",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_hausman_printed_false",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.mp_hausman_quadForm",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MoorePenrose.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_isHermitian_iff",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_rank_eq_card_iff_injective",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_4_1",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_4_2",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_4_3",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_4_4",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_4_5",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_inv_spectral",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_4_6",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.psdSqrt",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_sqrt_transpose",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_sqrt_mul_self",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_sqrt_posSemidef",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_det_sqrt",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_sqrt_det_ne_zero",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_le_iff",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_congr",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_trace_mono",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_posDef_add",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_inv_antitone",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_inv_le_iff",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_det_mono",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_sandwich",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.loewner_ols_gls",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Loewner.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_dot_self_pos",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_quad_bounds",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_eigenvalues_le",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_rayleigh_max",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_rayleigh_min",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_card_filter_lt",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_weighted_sum_le",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_weighted_sum_ge",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_diag_le_one",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_trace_weights",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_quad_entry",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_eigvec_matrix",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_filter_lt_eq_map",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extremaShift",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_extremaShift_val",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_filter_ge_eq_map",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_kyFan_bounds",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_kyFan_max",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_kyFan_min",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.extrema_kyFan_ratio",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Rayleigh.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.geneig_det_iff",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.geneig_normalised",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.geneig_one_sub",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.genC",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.geneig_sqrt_facts",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.geneig_genC_isHermitian",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.genEig",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.genVecMat",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.geneig_reduction",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.geneig_det_factor",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.geneig_det_eq_zero_iff",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.geneig_roots_real",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.geneig_real_printed_false",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_5_det",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_5",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_5_vec",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_5_printed_false",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.geneig_change_vars",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.geneig_rayleigh_max",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.geneig_rayleigh_min",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.geneig_rayleigh_printed_false",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.geneig_kyFan_max",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.geneig_change_vars_det",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/GenEigen.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_exists_kernel",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_quad_le",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_quad_ge",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_card_le",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_quad_transport",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_card_filter_equiv",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_card_filter_ge",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_poincare",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_det_eq_prod\u2080",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_det_one_sub",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_entry",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_eigvec_diag",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_det_max",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_det_min",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_one_sub_congr",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_one_sub_diagonal",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_det_one_sub_max",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_det_one_sub_min",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_gen_transfer",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_genC_posDef",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_gen_det",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_det_one_sub_printed_false",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_gen_kyFan_min",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_gen_det_one_sub",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.minmax_gen_det_one_sub_printed_false",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/MinMax.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.vnorm",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_vnorm_eq",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_vnorm_sq",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_vnorm_norm_axioms",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_scalar_case",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_vec_dot",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.fnorm",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_fnorm_eq",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eq_A_16",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_fnorm_vecMulVec",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eq_A_17",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.snorm",
+      "kind": "def",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_snorm_def",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_snorm_of_card",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_gram_quad",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_snorm_induced",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_snorm_consistent",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_snorm_add_le",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_snorm_mul_le",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_gram_eigen",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eq_A_18",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.eq_A_19",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_snorm_vecMulVec",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_singular_values",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_singular_values_transpose",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_singular_values_psd",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.norms_snorm_symmetric",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Norms.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.decomp_eigendecomposition",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Decompositions.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.decomp_sqrt",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Decompositions.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.decomp_cholesky",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Decompositions.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.decomp_cholesky_three",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Decompositions.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.decomp_cholesky_three_unique",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Decompositions.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.decomp_qr",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Decompositions.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.decomp_jordan_printed_false",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Decompositions.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.linsys_unique",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/LinearSystems.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.linsys_row_ops",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/LinearSystems.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.linsys_gauss_jordan_zero_pivot",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/LinearSystems.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.linsys_back_substitution",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/LinearSystems.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.linsys_forward_substitution",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/LinearSystems.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.linsys_qr",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/LinearSystems.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.linsys_cholesky",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/LinearSystems.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.linsys_inverse_methods",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/LinearSystems.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.calc_hasDerivAt_quadratic",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Calculus.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_6_1",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Calculus.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_6_2",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Calculus.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_6_3",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Calculus.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_6_4",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Calculus.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_6_5",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Calculus.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.calc_det_add_single",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Calculus.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_6_6",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Calculus.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_6_6_printed_false",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Calculus.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.calc_logdet_posDef",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Calculus.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.calc_logdet_sub_trace_le",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Calculus.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.calc_logdet_trace_max",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Calculus.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_7_1",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_7_2",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_7_3",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_7_4",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_7_5",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_7_6",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_7_7",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_7_8",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_7_9",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.theorem_A_7_10",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.kron_defs",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.kron_block",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.kron_one_transpose_mulVec",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.kron_sandwich",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.kron_gls_identical_regressors",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.kron_comm",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    },
+    {
+      "name": "Econometrics.MatrixAlgebra.kron_one_mulVec_vec",
+      "kind": "theorem",
+      "module": "EMFMatrixAlgebra/Kronecker.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Econometrics.MatrixAlgebra.basic_add_comm_assoc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_dotProduct_comm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_mul_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_mul_assoc_distrib": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_mul_eq_sum_vecMulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_mul_one_one_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_trace_rules": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eq_A_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_trace_mul_eq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_det_ne_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_rank_eq_card_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_inverse_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_inv_transpose_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_inv_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_inv_sub_inv_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_woodbury": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_det_add_smul_vecMulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_inv_add_smul_vecMulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_sherman_morrison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eq_A_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_orthonormal_square": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.basic_orthonormal_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_fromBlocks_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_fromCols_mul_fromRows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_push_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_push_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_inv_two_forms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eq_A_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_inv_alt_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_inv_alt_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_inv_alt_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_inv_alt_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_inv_block_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_bordered_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.partBlock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.partVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_block_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_mulVec_block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_block_blockDiagonal_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_block_blockDiagonal_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_blockDiagonal_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_blockDiagonal_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_block_diag_mul_diag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_blockDiagonal_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.part_stacked_transpose_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.determ_leibniz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.determ_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.determCofactor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.determ_laplace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.determ_cofactor_eq_adjugate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_1_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_1_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_1_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_1_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_1_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_1_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_1_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_1_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_1_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_1_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_1_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_1_12_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eigen_det_eq_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eigenC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_2_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_2_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eigenH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eigen_H_orthonormal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eigen_mulVec_col": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eigen_HtAH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eigen_quadForm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eigen_dotProduct_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eigenIdx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eigen_eigenvalues_eigenIdx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eigenVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eigen_eigenVec_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eigen_col_dotProduct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eigen_eigenVec_dotProduct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eigen_eigenVec_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eigen_roots_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_scalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_one_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_eigenvalues": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_rank_eq_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eq_A_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eq_A_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eq_A_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eq_A_5_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eq_A_6_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.projMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.annMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_gram_det_ne_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_projMat_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_projMat_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_projMat_mul_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_projMat_idempotent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_annMat_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_annMat_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_annMat_idempotent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_annMat_mul_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_transpose_mul_annMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_projMat_mul_annMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_trace_projMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_trace_annMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_rank_projMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_rank_annMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_projMat_annMat_eigenvalues": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_projMat_annMat_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_fitted_residual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_sum_of_squares": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_projMat_mulVec_eq_self_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_annMat_mulVec_eq_self_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_projMat_mul_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.idem_fwl_inv_block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.IsMoorePenrose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.IsGenInverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.symPinv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_mul_inv_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_inv_mul_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_of_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_4_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_symPinv_diag_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_symPinv_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_gram_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.pinv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_pinv_isMoorePenrose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_eq_pinv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_of_det_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_block_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_idempotent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_vecMulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_isGenInverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_quadForm_invariant_general": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_quadForm_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_hausman_reflexive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_hausman_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.mp_hausman_quadForm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_isHermitian_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_rank_eq_card_iff_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_4_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_4_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_4_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_4_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_inv_spectral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_4_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.psdSqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_sqrt_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_sqrt_mul_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_sqrt_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_det_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_sqrt_det_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_le_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_trace_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_posDef_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_inv_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_inv_le_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_det_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.loewner_ols_gls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_dot_self_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_quad_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_eigenvalues_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_rayleigh_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_rayleigh_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_card_filter_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_weighted_sum_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_weighted_sum_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_diag_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_trace_weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_quad_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_eigvec_matrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_filter_lt_eq_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extremaShift": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_extremaShift_val": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_filter_ge_eq_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_kyFan_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_kyFan_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_kyFan_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.extrema_kyFan_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.geneig_det_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.geneig_normalised": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.geneig_one_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.genC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.geneig_sqrt_facts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.geneig_genC_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.genEig": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.genVecMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.geneig_reduction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.geneig_det_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.geneig_det_eq_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.geneig_roots_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.geneig_real_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_5_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_5_vec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_5_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.geneig_change_vars": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.geneig_rayleigh_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.geneig_rayleigh_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.geneig_rayleigh_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.geneig_kyFan_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.geneig_change_vars_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_exists_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_quad_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_quad_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_card_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_quad_transport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_card_filter_equiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_card_filter_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_poincare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_det_eq_prod\u2080": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_det_one_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_eigvec_diag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_det_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_det_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_one_sub_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_one_sub_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_det_one_sub_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_det_one_sub_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_gen_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_genC_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_gen_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_det_one_sub_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_gen_kyFan_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_gen_det_one_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.minmax_gen_det_one_sub_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.vnorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_vnorm_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_vnorm_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_vnorm_norm_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_scalar_case": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_vec_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.fnorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_fnorm_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eq_A_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_fnorm_vecMulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eq_A_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.snorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_snorm_def": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_snorm_of_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_gram_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_snorm_induced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_snorm_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_snorm_add_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_snorm_mul_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_gram_eigen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eq_A_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.eq_A_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_snorm_vecMulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_singular_values": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_singular_values_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_singular_values_psd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.norms_snorm_symmetric": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.decomp_eigendecomposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.decomp_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.decomp_cholesky": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.decomp_cholesky_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.decomp_cholesky_three_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.decomp_qr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.decomp_jordan_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.linsys_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.linsys_row_ops": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.linsys_gauss_jordan_zero_pivot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.linsys_back_substitution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.linsys_forward_substitution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.linsys_qr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.linsys_cholesky": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.linsys_inverse_methods": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.calc_hasDerivAt_quadratic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_6_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_6_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_6_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_6_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_6_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.calc_det_add_single": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_6_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_6_6_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.calc_logdet_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.calc_logdet_sub_trace_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.calc_logdet_trace_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_7_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_7_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_7_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_7_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_7_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_7_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_7_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_7_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.theorem_A_7_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.kron_defs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.kron_block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.kron_one_transpose_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.kron_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.kron_gls_identical_regressors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.kron_comm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.MatrixAlgebra.kron_one_mulVec_vec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "EMFMatrixAlgebra/Basic.lean": "c2ded8dfbaabb79fe0833d145b0d4fcb3dcba0eef2a13ef7e61cac7d31c4b4f9",
+    "EMFMatrixAlgebra/Partitioned.lean": "e8bcc2187a0e955a7b742cbdabc39cd7b9f9a93623439860241a004926cb3e70",
+    "EMFMatrixAlgebra/Determinant.lean": "0f8b3433b9b1a68ae134b1e92cad432e14ca0eebebbf77225843a6d2b969efd6",
+    "EMFMatrixAlgebra/Eigen.lean": "443a07868e69923375d62fc50c33ad0c58c96b97093a0a3d415425dd3431b3fc",
+    "EMFMatrixAlgebra/Idempotent.lean": "e20327eac220e142c91f2583abd4b59f3c53ea628413ab0528906ee9513a8d4d",
+    "EMFMatrixAlgebra/MoorePenrose.lean": "2373ef84be6eeafe619bdff7cbfd0c56c0929da342051c750877b6b1e2c2fc7f",
+    "EMFMatrixAlgebra/Loewner.lean": "796ed4902184cc04ed89fac80409b16e43922523e71a66ec1d0ffe34fc691246",
+    "EMFMatrixAlgebra/Rayleigh.lean": "3c2986fe36e9b9782a28e514d66727806d4cdc634ebf9cb7a86d4685af5d714e",
+    "EMFMatrixAlgebra/GenEigen.lean": "a442b7be6c5fbd0a006502685d993398301e459515ea173a037986ae516150b8",
+    "EMFMatrixAlgebra/MinMax.lean": "a53852a295e474cead66a9ddbcfff3a7ad2e5eb082b36505cf05d331adfad270",
+    "EMFMatrixAlgebra/Norms.lean": "b83b77f4a53744e680e7cf46a3e7f600efce990f3d9520fe7e690e1923eb8945",
+    "EMFMatrixAlgebra/Decompositions.lean": "54ab5bff2a806ebd99d40f1885482ff4f0f633944fae0429db9d61af91ff51d1",
+    "EMFMatrixAlgebra/LinearSystems.lean": "6e2bb51940b022b9e6eea2d234e64d387717f01528d68bfb5416eb111b7f57e1",
+    "EMFMatrixAlgebra/Calculus.lean": "69f7af18d25ec9a428d35cc49c014295138dc4f1b3f61e3a246713ef40e46775",
+    "EMFMatrixAlgebra/Kronecker.lean": "05ae122085d3a15a868e1aa390104f005da7c527df277de59257cff011963a0f",
+    "EMFMatrixAlgebra.lean": "ed2d70229ab8b9de952e1596163c590bcfc2403d0db3c295e0287de191d48da0",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "22c8782a69bb528935ebeba4532735f4a1277f378b0136813023b982f17b9eab",
+    "lake-manifest.json": "9ba339ae0a1baaf7dbc8e323db9435a17c0585af6c39764dd169a036c2f4082a",
+    "proof-manifest.json": "da6cea5c96ad84a2edc023684280150b101d1ae9dbe171a181d86c5b40b3b6c4",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "f384147aef940daa99f6143f1e8d2620df127674afffc5863e5ea443ca6d35bf",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Matrix algebra for econometrics: partitioned matrices and Kronecker products, projections and annihilators, idempotents, generalised and Moore-Penrose inverses, the Loewner order, eigenvalue extremal characterisations, and matrix calculus.",
+  "source": "Shared infrastructure for Fumio Hayashi, Econometrics (Princeton University Press, 2000) and Bruce E. Hansen, Econometrics (Princeton University Press, 2022): F1 MatrixAlgebra (Hansen Appendix A, the content of Hayashi Appendix A, and the matrix facts both books use)"
+}

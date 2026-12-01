@@ -1,0 +1,39 @@
+{
+  "library": "EMFMatrixAlgebra",
+  "modules": [
+    "EMFMatrixAlgebra/Basic.lean",
+    "EMFMatrixAlgebra/Partitioned.lean",
+    "EMFMatrixAlgebra/Determinant.lean",
+    "EMFMatrixAlgebra/Eigen.lean",
+    "EMFMatrixAlgebra/Idempotent.lean",
+    "EMFMatrixAlgebra/MoorePenrose.lean",
+    "EMFMatrixAlgebra/Loewner.lean",
+    "EMFMatrixAlgebra/Rayleigh.lean",
+    "EMFMatrixAlgebra/GenEigen.lean",
+    "EMFMatrixAlgebra/MinMax.lean",
+    "EMFMatrixAlgebra/Norms.lean",
+    "EMFMatrixAlgebra/Decompositions.lean",
+    "EMFMatrixAlgebra/LinearSystems.lean",
+    "EMFMatrixAlgebra/Calculus.lean",
+    "EMFMatrixAlgebra/Kronecker.lean"
+  ],
+  "theorem_counts": {
+    "EMFMatrixAlgebra/Basic.lean": 22,
+    "EMFMatrixAlgebra/Partitioned.lean": 21,
+    "EMFMatrixAlgebra/Determinant.lean": 17,
+    "EMFMatrixAlgebra/Eigen.lean": 19,
+    "EMFMatrixAlgebra/Idempotent.lean": 34,
+    "EMFMatrixAlgebra/MoorePenrose.lean": 20,
+    "EMFMatrixAlgebra/Loewner.lean": 23,
+    "EMFMatrixAlgebra/Rayleigh.lean": 19,
+    "EMFMatrixAlgebra/GenEigen.lean": 20,
+    "EMFMatrixAlgebra/MinMax.lean": 25,
+    "EMFMatrixAlgebra/Norms.lean": 24,
+    "EMFMatrixAlgebra/Decompositions.lean": 7,
+    "EMFMatrixAlgebra/LinearSystems.lean": 8,
+    "EMFMatrixAlgebra/Calculus.lean": 12,
+    "EMFMatrixAlgebra/Kronecker.lean": 17
+  },
+  "scope": "Matrix algebra for econometrics: partitioned matrices and Kronecker products, projections and annihilators, idempotents, generalised and Moore-Penrose inverses, the Loewner order, eigenvalue extremal characterisations, and matrix calculus.",
+  "source": "Shared infrastructure for Fumio Hayashi, Econometrics (Princeton University Press, 2000) and Bruce E. Hansen, Econometrics (Princeton University Press, 2022): F1 MatrixAlgebra (Hansen Appendix A, the content of Hayashi Appendix A, and the matrix facts both books use)"
+}

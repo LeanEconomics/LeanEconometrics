@@ -17,6 +17,7 @@ pinned revision (see [PROVENANCE.md](PROVENANCE.md)).
 
 | Project | Content | Checked results | Start here |
 | --- | --- | --- | --- |
+| [Foundations/MatrixAlgebra](Foundations/MatrixAlgebra/README.md) | F1 Matrix algebra: Hansen App. A, Hayashi App. A | 288 theorems: Hansen's Appendix A in full (partitioned inverses, Woodbury, determinants, eigenvalues, idempotents, Rayleigh–Ky Fan–Poincaré extrema, generalised eigenvalues, Cholesky/QR, norms, matrix calculus) and Hayashi's partitioned-matrix and Kronecker formulas reconstructed from their uses; the projection and annihilator of a data matrix with trace, rank and eigenvalue facts; the Moore–Penrose and generalised inverses with quadratic-form invariance; the Loewner order with inverse and determinant monotonicity and the efficient-weight sandwich inequality; `log det` gradient and the maximum of `log det A − tr(AB)`; twelve printed errors corrected with counterexamples (cofactor transpose, `log det` derivative, generalised eigenvalues real only for `B > 0`, Jordan form, Hansen p. 236 Moore–Penrose step) | [Project overview](Foundations/MatrixAlgebra/README.md) |
 
 ## Hayashi
 
