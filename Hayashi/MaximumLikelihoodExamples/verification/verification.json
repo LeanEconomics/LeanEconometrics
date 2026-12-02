@@ -1,0 +1,2358 @@
+{
+  "checked_at_utc": "2026-12-02T07:33:44.365705+00:00",
+  "theorems": 183,
+  "module_theorems": {
+    "HAYMaximumLikelihoodExamples/Logit.lean": 51,
+    "HAYMaximumLikelihoodExamples/Truncated.lean": 26,
+    "HAYMaximumLikelihoodExamples/Tobit.lean": 13,
+    "HAYMaximumLikelihoodExamples/MultivariateRegression.lean": 19,
+    "HAYMaximumLikelihoodExamples/FIML.lean": 22,
+    "HAYMaximumLikelihoodExamples/LIML.lean": 9,
+    "HAYMaximumLikelihoodExamples/SerialML.lean": 11,
+    "HAYMaximumLikelihoodExamples/Exercises.lean": 16,
+    "HAYMaximumLikelihoodExamples/ReviewQuestions.lean": 16
+  },
+  "audited_declarations": 231,
+  "declarations": [
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logitDensity",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logitM",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logitSp",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_1_1",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_1_2",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_1_3",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_1_4",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_1_5",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_one_sub",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_log_sigmoid",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_log_one_sub",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_m_eq",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_hasDerivAt_sp",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_1_6",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_var_bounds",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_sp_convexOn",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_concave",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_pos",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_density",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_measurable",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_1_9",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_1_10",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_sp_le",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_le_sp",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_1_11",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_abs_m_le",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_integrable",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_consistent",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logitL",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logitL_apply",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logitL_single",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logitDm",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logitD2",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_score",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_jac",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_1_7",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_1_8",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_hessian_nsd",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_hess_le",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mle_lintegral_count",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mle_lintegral_bool",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mle_integral_bool",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logitInfo",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_abs_resid_le",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_1_12",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_sum",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_moments",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.footnote_2",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logitDom",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_dom",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_jac_continuous",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_jac_measurable",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_score_measurable",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_popJac",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_normal",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_1_13",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_coin_cond",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_consistent_instance",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.logit_normal_instance",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Logit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_2_2",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_2_3_4",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_2_5",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_2_6_7",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_2_8",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_2_9",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_2_10",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.truncDens",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_2_11",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.truncLogF",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_2_12",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.trunc_snoc_dot",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.truncU",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.truncE",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.truncK",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.trunc_u_dot",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.trunc_e_dot",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.trunc_k_dot",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.truncLogFt",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_2_14",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.trunc_logFt_vec",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.truncS",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.trunc_hasDerivAt_tail",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_2_15",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.truncH",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_2_16",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.trunc_hess_blocks",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.trunc_quad",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.trunc_hess_not_nsd",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.trunc_ident_pointwise",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.trunc_ident",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.truncG1",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.truncG2",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.trunc_score_eq_g",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.trunc_score_mean",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.truncTauFlat",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.truncJ",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_2_18",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Truncated.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_3_3",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_3_5",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.tobitDens",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_3_7",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_3_6",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.tobit_log_pdf",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.tobitLogF",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_3_8",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_3_9",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.tobitLogFt",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_3_10",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.tobit_concave",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.tobit_hasDerivAt_logcdf",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.tobitS",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_3_11",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.tobitH",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_3_12",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.tobit_quad",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Tobit.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_4_5",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mvrOmegaHat",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mvr_resid_row",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_4_10",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mvrDens",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mvrLogF",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_4_6_7",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mvrQ",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_4_9",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_4_11",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mvr_eq_one_of_logdet_trace",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mvr_logdet_trace",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mvr_det_add_le",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mvr_det_add_strict",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mvr_det_add_strict_needs_posDef",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mvrPiHat",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mvr_normal_eq",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mvr_omegaHat_decomp",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mvr_omegaHat_psd",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_4_12_step1",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_4_13",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_4_14",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mvr_ml_eq_ols",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.mvr_ml_eq_ols_instance",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/MultivariateRegression.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_5_9_11",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.fiml_predetermined",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_5_14",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.fimlLogF",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.fiml_conj",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_5_17",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_5_18",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.fiml_omega_posDef",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_5_19",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.fimlQ",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.fimlSigmaHat",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_5_22",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.fiml_sigmaHat_eq",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.fiml_Q_eq",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_5_21",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_5_23",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_5_25",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_5_26",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.fiml_invariant",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_5_28",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.surW",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_5_30",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.surQ",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.surW_transpose",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_5_31",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.surDelta",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_5_32",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_5_33",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/FIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.limlGamma",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/LIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.limlB",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/LIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_6_3",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/LIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_6_5",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/LIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_6_6",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/LIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.kClass",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/LIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.kclass_ols",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/LIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.kclass_tsls",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/LIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.limlK",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/LIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.liml_W_sub",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/LIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.liml_k_ge_one",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/LIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.liml_k_eq_one",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/LIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.limlSel",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/LIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.liml_just_identified",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/LIML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_7_3",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/SerialML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_7_7",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/SerialML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_7_8",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/SerialML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_7_10",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/SerialML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.ar_log_pdf",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/SerialML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_7_13",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/SerialML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.ar1W",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/SerialML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_7_14",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/SerialML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_7_17",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/SerialML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.arpW",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/SerialML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.ar_p_condML",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/SerialML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.varY",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/SerialML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.varX",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/SerialML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_7_23",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/SerialML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.eq_8_7_24",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/SerialML.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exercise_8_1",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exMom",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exMom_add_left",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exMom_add_right",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exMom_mulVec_left",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exMom_mulVec_right",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exercise_8_2_pop",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exercise_8_2_posDef",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exYdat",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exXdat",
+      "kind": "def",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exercise_8_2",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exMom_sumElim",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exercise_8_3_a",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exercise_8_3_c",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exercise_8_3_d",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exercise_8_3_e",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exercise_8_3_f",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exercise_8_3_g",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.exercise_8_4",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.review_8_1_1_a",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.review_8_1_1_b",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.review_8_1_3",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.review_8_2_1",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.review_8_2_2_b",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.review_8_3_1",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.review_8_3_2",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.review_8_5_1",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.review_8_5_1_loglik",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.review_8_5_2",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.review_8_5_3",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.review_8_6_1_b",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.review_8_6_1_a",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.review_8_6_1_hint",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.review_8_7_1_a",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.MaximumLikelihoodExamples.review_8_7_1_b",
+      "kind": "theorem",
+      "module": "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hayashi.MaximumLikelihoodExamples.logitDensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logitM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logitSp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_1_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_1_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_1_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_1_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_one_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_log_sigmoid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_log_one_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_m_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_hasDerivAt_sp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_1_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_var_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_sp_convexOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_1_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_1_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_sp_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_le_sp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_1_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_abs_m_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logitL": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logitL_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logitL_single": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logitDm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logitD2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_jac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_1_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_1_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_hessian_nsd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_hess_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mle_lintegral_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mle_lintegral_bool": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mle_integral_bool": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logitInfo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_abs_resid_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_1_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.footnote_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logitDom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_dom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_jac_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_jac_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_score_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_popJac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_1_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_coin_cond": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_consistent_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.logit_normal_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_2_3_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_2_6_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_2_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_2_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_2_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.truncDens": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_2_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.truncLogF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_2_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.trunc_snoc_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.truncU": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.truncE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.truncK": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.trunc_u_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.trunc_e_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.trunc_k_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.truncLogFt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_2_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.trunc_logFt_vec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.truncS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.trunc_hasDerivAt_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_2_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.truncH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_2_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.trunc_hess_blocks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.trunc_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.trunc_hess_not_nsd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.trunc_ident_pointwise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.trunc_ident": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.truncG1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.truncG2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.trunc_score_eq_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.trunc_score_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.truncTauFlat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.truncJ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_2_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_3_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.tobitDens": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_3_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_3_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.tobit_log_pdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.tobitLogF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_3_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_3_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.tobitLogFt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_3_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.tobit_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.tobit_hasDerivAt_logcdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.tobitS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_3_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.tobitH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_3_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.tobit_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mvrOmegaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mvr_resid_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_4_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mvrDens": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mvrLogF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_4_6_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mvrQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_4_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_4_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mvr_eq_one_of_logdet_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mvr_logdet_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mvr_det_add_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mvr_det_add_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mvr_det_add_strict_needs_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mvrPiHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mvr_normal_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mvr_omegaHat_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mvr_omegaHat_psd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_4_12_step1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_4_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_4_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mvr_ml_eq_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.mvr_ml_eq_ols_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_5_9_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.fiml_predetermined": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_5_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.fimlLogF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.fiml_conj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_5_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_5_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.fiml_omega_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_5_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.fimlQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.fimlSigmaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_5_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.fiml_sigmaHat_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.fiml_Q_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_5_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_5_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_5_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_5_26": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.fiml_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_5_28": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.surW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_5_30": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.surQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.surW_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_5_31": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.surDelta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_5_32": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_5_33": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.limlGamma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.limlB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_6_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_6_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_6_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.kClass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.kclass_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.kclass_tsls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.limlK": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.liml_W_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.liml_k_ge_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.liml_k_eq_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.limlSel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.liml_just_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_7_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_7_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_7_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_7_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.ar_log_pdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_7_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.ar1W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_7_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_7_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.arpW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.ar_p_condML": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.varY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.varX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_7_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.eq_8_7_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exercise_8_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exMom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exMom_add_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exMom_add_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exMom_mulVec_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exMom_mulVec_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exercise_8_2_pop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exercise_8_2_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exYdat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exXdat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exercise_8_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exMom_sumElim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exercise_8_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exercise_8_3_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exercise_8_3_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exercise_8_3_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exercise_8_3_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exercise_8_3_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.exercise_8_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.review_8_1_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.review_8_1_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.review_8_1_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.review_8_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.review_8_2_2_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.review_8_3_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.review_8_3_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.review_8_5_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.review_8_5_1_loglik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.review_8_5_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.review_8_5_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.review_8_6_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.review_8_6_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.review_8_6_1_hint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.review_8_7_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.MaximumLikelihoodExamples.review_8_7_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HAYMaximumLikelihoodExamples/Logit.lean": "d4990b182255d302029ec40d60201800112eac61e933ebfb443169bd1805108f",
+    "HAYMaximumLikelihoodExamples/Truncated.lean": "025fd2550e4c6dffba83997a5846accdea3df6335eefde2cefc35a62e409659b",
+    "HAYMaximumLikelihoodExamples/Tobit.lean": "024bec96b0c8a1b1c7903febbd1bafd285c70ec2444e249122c6f63fb00889b2",
+    "HAYMaximumLikelihoodExamples/MultivariateRegression.lean": "2ea0fadfdf134d8651e518b4866961d7b7041991e9b7757221b4fc87d253877a",
+    "HAYMaximumLikelihoodExamples/FIML.lean": "f2d9f38da607524b3b098e6c50b2bdc9799c5fe87eb38c46c88c9ead96420b1a",
+    "HAYMaximumLikelihoodExamples/LIML.lean": "b4a075e1a2877ee6eca2a866277b71c508e54c9876f8f0a023cca19f0dd093c3",
+    "HAYMaximumLikelihoodExamples/SerialML.lean": "3475051eb9f3e0c2f2e777cfc646a5ac6645a8b382e11a89097e163583b01d01",
+    "HAYMaximumLikelihoodExamples/Exercises.lean": "0c3fd4fe3270ccdac838b52d8fa8ed4ca9ff61d440c2c0d3bf8a265e04d0a250",
+    "HAYMaximumLikelihoodExamples/ReviewQuestions.lean": "3b7a8c3f5edaba56a5ae4ea2c9ea0e9dbd0c8553d27ec9aa0ff365734d0ddf33",
+    "HAYMaximumLikelihoodExamples.lean": "cfb3e2c668ad9055e5cfcc55d6d37e5fcb435f6f2924587b965c154399d65906",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "bacde6087368f1b22b180d30b35ef36995bcc98aac76251824774ddddc302d82",
+    "lake-manifest.json": "4a74fd925717db83d7f545745ed2603b57d3baeb18b88542a932ef8e3b1694c3",
+    "proof-manifest.json": "3216c6556635b44556895449f8a28618dd5e117abeabf5126c86c31bd9a58678",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "544f6e114ee55bbdc17119421186a31bc39e682ce3c0188176388c999a7a556f",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hayashi Chapter 8 (Examples of Maximum Likelihood): logit (score, Hessian, concavity, identification, consistency and asymptotic normality via F6), truncated regression (truncated-normal moments, reparameterised likelihood, score, Hessian, identification, GMM moments), Tobit (mixed density, Olsen concavity, score, Hessian), Gaussian multivariate regression (unique log-det/trace maximiser, ML = OLS), FIML (concentrated likelihood, LR test, invariance, SUR ML and iterated SUR), LIML (complete augmented system, k-class, k >= 1), ML with serially correlated observations (QML sandwich, prediction-error decomposition, stationary Gaussian AR(1), conditional ML = OLS for AR and VAR), the analytical exercises and the review questions.",
+  "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 8"
+}

@@ -24,6 +24,7 @@ jobs:
           - Hayashi/PanelData
           - Hayashi/SerialCorrelation
           - Hayashi/ExtremumEstimators
+          - Hayashi/MaximumLikelihoodExamples
     defaults:
       run:
         working-directory: ${{ matrix.project }}

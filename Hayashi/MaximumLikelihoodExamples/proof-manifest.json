@@ -1,0 +1,27 @@
+{
+  "library": "HAYMaximumLikelihoodExamples",
+  "modules": [
+    "HAYMaximumLikelihoodExamples/Logit.lean",
+    "HAYMaximumLikelihoodExamples/Truncated.lean",
+    "HAYMaximumLikelihoodExamples/Tobit.lean",
+    "HAYMaximumLikelihoodExamples/MultivariateRegression.lean",
+    "HAYMaximumLikelihoodExamples/FIML.lean",
+    "HAYMaximumLikelihoodExamples/LIML.lean",
+    "HAYMaximumLikelihoodExamples/SerialML.lean",
+    "HAYMaximumLikelihoodExamples/Exercises.lean",
+    "HAYMaximumLikelihoodExamples/ReviewQuestions.lean"
+  ],
+  "theorem_counts": {
+    "HAYMaximumLikelihoodExamples/Logit.lean": 51,
+    "HAYMaximumLikelihoodExamples/Truncated.lean": 26,
+    "HAYMaximumLikelihoodExamples/Tobit.lean": 13,
+    "HAYMaximumLikelihoodExamples/MultivariateRegression.lean": 19,
+    "HAYMaximumLikelihoodExamples/FIML.lean": 22,
+    "HAYMaximumLikelihoodExamples/LIML.lean": 9,
+    "HAYMaximumLikelihoodExamples/SerialML.lean": 11,
+    "HAYMaximumLikelihoodExamples/Exercises.lean": 16,
+    "HAYMaximumLikelihoodExamples/ReviewQuestions.lean": 16
+  },
+  "scope": "Hayashi Chapter 8 (Examples of Maximum Likelihood): logit (score, Hessian, concavity, identification, consistency and asymptotic normality via F6), truncated regression (truncated-normal moments, reparameterised likelihood, score, Hessian, identification, GMM moments), Tobit (mixed density, Olsen concavity, score, Hessian), Gaussian multivariate regression (unique log-det/trace maximiser, ML = OLS), FIML (concentrated likelihood, LR test, invariance, SUR ML and iterated SUR), LIML (complete augmented system, k-class, k >= 1), ML with serially correlated observations (QML sandwich, prediction-error decomposition, stationary Gaussian AR(1), conditional ML = OLS for AR and VAR), the analytical exercises and the review questions.",
+  "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 8"
+}
