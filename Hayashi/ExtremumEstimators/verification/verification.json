@@ -1,0 +1,2092 @@
+{
+  "checked_at_utc": "2026-12-02T06:21:33.357118+00:00",
+  "theorems": 168,
+  "module_theorems": {
+    "HAYExtremumEstimators/Basic.lean": 10,
+    "HAYExtremumEstimators/Probit.lean": 17,
+    "HAYExtremumEstimators/ProbitNormality.lean": 20,
+    "HAYExtremumEstimators/NormalRegression.lean": 18,
+    "HAYExtremumEstimators/RegressionNormality.lean": 24,
+    "HAYExtremumEstimators/NormalMean.lean": 5,
+    "HAYExtremumEstimators/NumericalOptimization.lean": 20,
+    "HAYExtremumEstimators/NLSGMM.lean": 16,
+    "HAYExtremumEstimators/Efficiency.lean": 6,
+    "HAYExtremumEstimators/Exercises.lean": 11,
+    "HAYExtremumEstimators/ReviewQuestions.lean": 21
+  },
+  "audited_declarations": 204,
+  "declarations": [
+    {
+      "name": "Hayashi.ExtremumEstimators.ebasMxx",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ebas_memLp_dot",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ebas_integrable_mul",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ebas_integrable_dot",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ebas_mulVec",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ebas_bilin",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ebas_quad",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ebas_measure_ne",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ebas_integral_mul_condExp",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ebas_weighted_quad",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ebas_weighted_det",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Basic.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.probDensity",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.probLin",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_1_14",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_pos",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_density",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_condMean",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_measurable",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_1_15",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_2_4",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_2_5",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_6",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_2_14",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_abs_dot_le",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.footnote_9",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_9_ident",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_9_integrable",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_9",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.probCoin",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_coin_isProbabilityMeasure",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_9_instance",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Probit.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.probScoreFac",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.probHessFac",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_deriv_pdf",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_one_sub_pos",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_scoreFac_true",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_scoreFac_false",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_hessFac_true",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_hessFac_false",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_line",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_hasDerivAt_log",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_3_21",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_hasDerivAt_scoreFac",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_3_22",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_11_braces",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_11_printed_false",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_3_26",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_3_23",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_integral_bool",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.prob_cond_pointwise",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_3_24",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_11_nonsing",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_3_24_instance",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ProbitNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nrLogF",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nrDens",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nr_dens_pos",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nr_log_dens",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nr_dens_lintegral",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nr_dens_measurable",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_1_13",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nrX",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nrY",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nr_mObjective",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_2",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nrTau",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nrTauInv",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nrLogFt",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nrLin",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_2_7",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nr_logF_measurable",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nr_logFt_concave",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_7",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_7_not_concave",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nr_section_null",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_8_ident",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_8_moment",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_8_integrable",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_8",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_8_instance",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalRegression.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rnScoreB",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rnScoreS",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rnScore",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rnHess",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_score_eq",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_3_17_score",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_3_17_hessian",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_3_17_outer",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_pow_pdf",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_pow_one_pdf",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_std_moments",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_gauss_map",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_gauss_pow",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_gauss_moments",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_score_poly",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_hess_poly",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_cond_ime",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_indep_poly",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_3_18",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_3_18_instance",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_plim_const",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_plim_sum",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_plim_dot",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_plim_mulVec",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rnHbarF",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_3_19",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rnHbar",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_hbar_ml",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rnBasis",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rnHmat",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_first_avar",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rnOPG",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rnX0",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rnY0",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rn_opg_ne",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/RegressionNormality.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nmMean",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NormalMean.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nmSS",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NormalMean.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nmLogF",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NormalMean.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nm_logF_eq",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalMean.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_1_8",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalMean.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nm_ss_decomp",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalMean.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_1_ml",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalMean.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nmG",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NormalMean.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_1_gmm",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NormalMean.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.noptQuad",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.noptNR",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nopt_symm",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nopt_expand",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_5_3",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_5_3_max",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nopt_nr_gain",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nopt_concave_nsd",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_5_4",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_5_6",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_5_7",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nopt_transpose",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nopt_gmm_grad",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nopt_gmm_hess",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nopt_gn_eq_nr",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_5_9",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_5_10",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_5_11",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nopt_gn_nls",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nopt_newton_step",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nopt_newton_converges",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.nopt_newton_instance",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NumericalOptimization.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_1_19",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ngmmCES",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.example_7_4",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_1_23",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ngmm_uprime",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_1_26",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_1_27",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_1_28",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ngmm_orth_of_condMean",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ngmmUnif",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ngmm_unif_isProbabilityMeasure",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ngmm_unif_integral",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ngmmQuad",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ngmm_rq714",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ngmm_not_consistent",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ngmm_not_invariant",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ngmm_rank",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ngmm_concave",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.ngmm_hessian",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/NLSGMM.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eff_info_quad",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_3_37",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eq_7_3_37_instance",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eff_J",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.effG",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eff_G_gram",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.eff_J_instance",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Efficiency.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.exercise_7_3_a",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.exercise_7_3_b",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.exer_const",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.exercise_7_3_c",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.exerSig",
+      "kind": "def",
+      "module": "HAYExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.exer_sig_inv",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.exercise_7_3_d_wald",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.exercise_7_3_d_score",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.exercise_7_3_d_lm",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.exercise_7_3_d_lr",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.exercise_7_3_e",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.exercise_7_3_f'",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_1_1",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_1_2",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_1_4",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_1_5",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_2_3",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_2_4",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_2_6",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_2_7",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_3_1",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_3_2",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_3_3",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_4_2",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.rq_scaled_chisq",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_4_3",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_4_4",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_4_5_alg",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_4_5_inv",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_4_5",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_4_7",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_5_1",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.ExtremumEstimators.review_7_5_2",
+      "kind": "theorem",
+      "module": "HAYExtremumEstimators/ReviewQuestions.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hayashi.ExtremumEstimators.ebasMxx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ebas_memLp_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ebas_integrable_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ebas_integrable_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ebas_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ebas_bilin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ebas_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ebas_measure_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ebas_integral_mul_condExp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ebas_weighted_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ebas_weighted_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.probDensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.probLin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_1_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_condMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_1_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_2_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_2_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_abs_dot_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.footnote_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_9_ident": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_9_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.probCoin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_coin_isProbabilityMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_9_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.probScoreFac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.probHessFac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_deriv_pdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_one_sub_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_scoreFac_true": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_scoreFac_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_hessFac_true": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_hessFac_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_line": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_hasDerivAt_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_3_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_hasDerivAt_scoreFac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_3_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_11_braces": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_11_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_3_26": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_3_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_integral_bool": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.prob_cond_pointwise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_3_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_11_nonsing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_3_24_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nrLogF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nrDens": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nr_dens_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nr_log_dens": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nr_dens_lintegral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nr_dens_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_1_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nrX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nrY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nr_mObjective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nrTau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nrTauInv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nrLogFt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nrLin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_2_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nr_logF_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nr_logFt_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_7_not_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nr_section_null": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_8_ident": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_8_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_8_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_8_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rnScoreB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rnScoreS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rnScore": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rnHess": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_score_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_3_17_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_3_17_hessian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_3_17_outer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_pow_pdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_pow_one_pdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_std_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_gauss_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_gauss_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_gauss_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_score_poly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_hess_poly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_cond_ime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_indep_poly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_3_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_3_18_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_plim_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_plim_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_plim_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_plim_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rnHbarF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_3_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rnHbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_hbar_ml": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rnBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rnHmat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_first_avar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rnOPG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rnX0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rnY0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rn_opg_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nmMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nmSS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nmLogF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nm_logF_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_1_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nm_ss_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_1_ml": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nmG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_1_gmm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.noptQuad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.noptNR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nopt_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nopt_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_5_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_5_3_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nopt_nr_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nopt_concave_nsd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_5_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_5_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_5_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nopt_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nopt_gmm_grad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nopt_gmm_hess": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nopt_gn_eq_nr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_5_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_5_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_5_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nopt_gn_nls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nopt_newton_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nopt_newton_converges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.nopt_newton_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_1_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ngmmCES": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.example_7_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_1_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ngmm_uprime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_1_26": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_1_27": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_1_28": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ngmm_orth_of_condMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ngmmUnif": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ngmm_unif_isProbabilityMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ngmm_unif_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ngmmQuad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ngmm_rq714": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ngmm_not_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ngmm_not_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ngmm_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ngmm_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.ngmm_hessian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eff_info_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_3_37": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eq_7_3_37_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eff_J": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.effG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eff_G_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.eff_J_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.exercise_7_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.exercise_7_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.exer_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.exercise_7_3_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.exerSig": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.exer_sig_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.exercise_7_3_d_wald": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.exercise_7_3_d_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.exercise_7_3_d_lm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.exercise_7_3_d_lr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.exercise_7_3_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.exercise_7_3_f'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_1_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_1_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_1_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_2_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_2_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_2_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_3_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_3_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_3_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_4_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.rq_scaled_chisq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_4_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_4_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_4_5_alg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_4_5_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_4_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_5_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.ExtremumEstimators.review_7_5_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HAYExtremumEstimators/Basic.lean": "775f5ea0d39d5670559954b31228472d6c5018e4abfd1e836057976a9788d2a6",
+    "HAYExtremumEstimators/Probit.lean": "6d6d9c9d515a55d2d382bbc496940104337861226f64d87fa8a226f2cea6977f",
+    "HAYExtremumEstimators/ProbitNormality.lean": "7eb3888c69ac7766153f8dbbe0e67449fc5df77869e1e0f5fd8630f92cfc6a9b",
+    "HAYExtremumEstimators/NormalRegression.lean": "472165cb3914acc47ebb5ce3c0dd2df2b05ffac2f1b35e038ae91eb50ff84915",
+    "HAYExtremumEstimators/RegressionNormality.lean": "ab9143232fcf53f864196d13b7ba719d68d87ff124a53c878152e8f626b7183d",
+    "HAYExtremumEstimators/NormalMean.lean": "f1c0fade4e2473153e26fe266fbde76237cbfcb635510be3f561244d58516c08",
+    "HAYExtremumEstimators/NumericalOptimization.lean": "9ec084422ac2660c43ed7ad876953eb416ac413cfdeaafcd6c8a759ab54ad16b",
+    "HAYExtremumEstimators/NLSGMM.lean": "593ef859028d9a7e6cf7104f1b24bbdfb522b1e9036a70b300438822b86c624f",
+    "HAYExtremumEstimators/Efficiency.lean": "321c9cdc52af1cf85c3dd4155c356cdab9a61b45163d20efa30fb73e6ed7af8e",
+    "HAYExtremumEstimators/Exercises.lean": "526641855fca080210dbad10d2f6b79ed20a946a50dd6901779f2769ca56d0ce",
+    "HAYExtremumEstimators/ReviewQuestions.lean": "be4fa2f83212f612b852af6e1126de2965d3385212b2b503b87553a2b092063c",
+    "HAYExtremumEstimators.lean": "27f99dd2a38cbc27a0624b23a05dc1d9c0b8e454be15f24308697f7d93a94bca",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "c98f8e37f36d366283e74c0503c4b03cab100bb23e7617597b2136d18dbfb8ed",
+    "lake-manifest.json": "59c6aeb9ae401de153ec51cadc731573eee1ee667fdf4ccab63efe791e785dbf",
+    "proof-manifest.json": "cb090e5f879b095de17a81e19485e3e0f394fc5e51c335836e7eaa43aea5e6df",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "4d93af3747eea477806afdd256f46d0eccd5dd2794d2a6c0356906365d0d1ad6",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hayashi Chapter 7 (Extremum Estimators) on top of F6: the worked examples (normal mean, normal regression with the reparameterised concave likelihood, identification and consistency, probit with log-concavity, identification, consistency, score, Hessian and information), NLS, CES and Euler-equation GMM, the GMM information bound (7.3.37), Newton-Raphson and Gauss-Newton with a local convergence theorem, Analytical Exercise 3, and the Review Questions not covered by F6.",
+  "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 7"
+}

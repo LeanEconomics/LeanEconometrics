@@ -1,0 +1,31 @@
+{
+  "library": "HAYExtremumEstimators",
+  "modules": [
+    "HAYExtremumEstimators/Basic.lean",
+    "HAYExtremumEstimators/Probit.lean",
+    "HAYExtremumEstimators/ProbitNormality.lean",
+    "HAYExtremumEstimators/NormalRegression.lean",
+    "HAYExtremumEstimators/RegressionNormality.lean",
+    "HAYExtremumEstimators/NormalMean.lean",
+    "HAYExtremumEstimators/NumericalOptimization.lean",
+    "HAYExtremumEstimators/NLSGMM.lean",
+    "HAYExtremumEstimators/Efficiency.lean",
+    "HAYExtremumEstimators/Exercises.lean",
+    "HAYExtremumEstimators/ReviewQuestions.lean"
+  ],
+  "theorem_counts": {
+    "HAYExtremumEstimators/Basic.lean": 10,
+    "HAYExtremumEstimators/Probit.lean": 17,
+    "HAYExtremumEstimators/ProbitNormality.lean": 20,
+    "HAYExtremumEstimators/NormalRegression.lean": 18,
+    "HAYExtremumEstimators/RegressionNormality.lean": 24,
+    "HAYExtremumEstimators/NormalMean.lean": 5,
+    "HAYExtremumEstimators/NumericalOptimization.lean": 20,
+    "HAYExtremumEstimators/NLSGMM.lean": 16,
+    "HAYExtremumEstimators/Efficiency.lean": 6,
+    "HAYExtremumEstimators/Exercises.lean": 11,
+    "HAYExtremumEstimators/ReviewQuestions.lean": 21
+  },
+  "scope": "Hayashi Chapter 7 (Extremum Estimators) on top of F6: the worked examples (normal mean, normal regression with the reparameterised concave likelihood, identification and consistency, probit with log-concavity, identification, consistency, score, Hessian and information), NLS, CES and Euler-equation GMM, the GMM information bound (7.3.37), Newton-Raphson and Gauss-Newton with a local convergence theorem, Analytical Exercise 3, and the Review Questions not covered by F6.",
+  "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 7"
+}

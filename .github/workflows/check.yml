@@ -23,6 +23,7 @@ jobs:
           - Hayashi/MultipleEquationGMM
           - Hayashi/PanelData
           - Hayashi/SerialCorrelation
+          - Hayashi/ExtremumEstimators
     defaults:
       run:
         working-directory: ${{ matrix.project }}
