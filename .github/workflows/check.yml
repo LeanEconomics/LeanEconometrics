@@ -21,6 +21,7 @@ jobs:
           - Hayashi/LargeSampleTheory
           - Hayashi/SingleEquationGMM
           - Hayashi/MultipleEquationGMM
+          - Hayashi/PanelData
     defaults:
       run:
         working-directory: ${{ matrix.project }}

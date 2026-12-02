@@ -1,0 +1,4036 @@
+{
+  "checked_at_utc": "2026-12-02T03:47:47.942914+00:00",
+  "theorems": 289,
+  "module_theorems": {
+    "HAYPanelData/Within.lean": 25,
+    "HAYPanelData/Asymptotics.lean": 33,
+    "HAYPanelData/FixedEffects.lean": 20,
+    "HAYPanelData/ErrorComponents.lean": 8,
+    "HAYPanelData/Identification.lean": 18,
+    "HAYPanelData/Propositions.lean": 37,
+    "HAYPanelData/Hausman.lean": 33,
+    "HAYPanelData/Growth.lean": 11,
+    "HAYPanelData/Nickell.lean": 15,
+    "HAYPanelData/Unbalanced.lean": 29,
+    "HAYPanelData/GMMInterpretation.lean": 31,
+    "HAYPanelData/ReviewQuestions.lean": 15,
+    "HAYPanelData/Instance.lean": 14
+  },
+  "audited_declarations": 398,
+  "declarations": [
+    {
+      "name": "Hayashi.PanelData.onesCol",
+      "kind": "def",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.onesMat",
+      "kind": "def",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.withinQ",
+      "kind": "def",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_Q_apply",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_onesMat_mul_self",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_Q_transpose",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_Q_idem",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_1_11",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_Q_mulVec_one",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_vecMul_Q_one",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_Q_mul_onesMat",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_onesMat_mul_Q",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_1_10",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_onesCol_gram",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_Q_trace",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_Q_rank",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_Q_posSemidef",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_Q_ne_zero",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_Q_mulVec_eq_zero_iff",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_Q_mulVec_eq_self_iff",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_eq_zero_of_idem_trace",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_2_11",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_2_i",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.firstDiff",
+      "kind": "def",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_firstDiff_mulVec",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_firstDiff_mulVec_zero",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_2_a_diff",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.truncQ",
+      "kind": "def",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.within_truncQ_mulVec",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_2_a_trunc",
+      "kind": "theorem",
+      "module": "HAYPanelData/Within.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feFv",
+      "kind": "def",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feSFF",
+      "kind": "def",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feSFy",
+      "kind": "def",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feEstT",
+      "kind": "def",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feA",
+      "kind": "def",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feS",
+      "kind": "def",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_feFv_apply",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_feFv_add",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_sampleMean_mulVecE",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_sampleMean_add",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_sampling",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_2_5_generic",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_decomp",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_mulVecE_smul",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_measurable_mulVec",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_measurable_FF",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_measurable_Fv",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_integrable_FF",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_integrable_Fv",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_plim_SFF",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_plim_gbar",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_mean_zero",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_consistent",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_measurable_SFF",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_measurable_est",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_feA_transpose",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_covMat_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_normal",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feW",
+      "kind": "def",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feL",
+      "kind": "def",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_feL_mulVec",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_feL_zero",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_resid_plim",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feResid",
+      "kind": "def",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feVhat",
+      "kind": "def",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feAvarHomo",
+      "kind": "def",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feSrob",
+      "kind": "def",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feAvarRob",
+      "kind": "def",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feV",
+      "kind": "def",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feFVF",
+      "kind": "def",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_resid_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_coord_plim",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_plim_Vhat",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_plim_Srob",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_robust_avar",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_middle_apply",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_feFVF_apply",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feasy_homo_avar",
+      "kind": "theorem",
+      "module": "HAYPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pStack",
+      "kind": "def",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.vStack",
+      "kind": "def",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feCoef",
+      "kind": "def",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feSSR",
+      "kind": "def",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.fe_pStack_mul",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.fe_pStack_gram",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.fe_pStack_mulVec",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.fe_Q_gram",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_2_1",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.fe_sum_transformed",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_2_4",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_2_5",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_2_15",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.fe_tvalue_overstatement",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.lsdvD",
+      "kind": "def",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.lsdv_gram",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.lsdv_gram_det",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_1_MD",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.lsdv_MD_stack",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_1_a",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_1_b",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_1_c_ssr",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_1_c_unbiased",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_1_c_var",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_1_c_s2",
+      "kind": "theorem",
+      "module": "HAYPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ecY",
+      "kind": "def",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ecX",
+      "kind": "def",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ecD",
+      "kind": "def",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ecZ",
+      "kind": "def",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ecDelta",
+      "kind": "def",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ecF",
+      "kind": "def",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ecEps",
+      "kind": "def",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ecEta",
+      "kind": "def",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ec_inner_z",
+      "kind": "theorem",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ec_olsErr",
+      "kind": "theorem",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ec_meG_apply",
+      "kind": "theorem",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ECModel",
+      "kind": "structure",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ECModel.mk",
+      "kind": "constructor",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ECModel.iid",
+      "kind": "projection",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ECModel.meas_y",
+      "kind": "projection",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ECModel.meas_x",
+      "kind": "projection",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ECModel.meas_\u03b1",
+      "kind": "projection",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ECModel.x_sq",
+      "kind": "projection",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ECModel.\u03b1_sq",
+      "kind": "projection",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ECModel.eps_sq",
+      "kind": "projection",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ECModel.orth_\u03b1",
+      "kind": "projection",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ECModel.orth_\u03b7",
+      "kind": "projection",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ECModel.ident",
+      "kind": "projection",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ECModel.homo",
+      "kind": "projection",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ECModel.g_sq",
+      "kind": "projection",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ECModel.S_nonsing",
+      "kind": "projection",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ec_measurable_eps",
+      "kind": "theorem",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ec_orth_eps",
+      "kind": "theorem",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_1_1",
+      "kind": "theorem",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ec_prop_4_7",
+      "kind": "theorem",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_1_6'",
+      "kind": "theorem",
+      "module": "HAYPanelData/ErrorComponents.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ecAq",
+      "kind": "def",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ecFt",
+      "kind": "def",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ecQFx",
+      "kind": "def",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.FEIdent",
+      "kind": "def",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.idn_Ft_apply",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.idn_kronQ_Aq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.idn_integral_bilin",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.idn_integral_lin",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.idn_kron_mul_apply",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.idn_quad_apply",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.idn_QFx_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.idn_feFVF_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.idn_feA_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ecAst",
+      "kind": "def",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_6_a",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.idn_Aq_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.idn_kron_one_det",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_6_b",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.idn_moments_f",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_5_a_hint",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_5_a",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_7_a",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.idn_integral_quad",
+      "kind": "theorem",
+      "module": "HAYPanelData/Identification.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ecEt",
+      "kind": "def",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ecFE",
+      "kind": "def",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_Qy",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_ecFE_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.FEModel",
+      "kind": "structure",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.FEModel.mk",
+      "kind": "constructor",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.FEModel.iid",
+      "kind": "projection",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.FEModel.meas_y",
+      "kind": "projection",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.FEModel.meas_x",
+      "kind": "projection",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.FEModel.meas_\u03b1",
+      "kind": "projection",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.FEModel.x_sq",
+      "kind": "projection",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.FEModel.\u03b1_sq",
+      "kind": "projection",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.FEModel.eps_sq",
+      "kind": "projection",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.FEModel.orth",
+      "kind": "projection",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.FEModel.ident_RE",
+      "kind": "projection",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.FEModel.g_sq",
+      "kind": "projection",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.FEModel.S_nonsing",
+      "kind": "projection",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.FEModel.ident",
+      "kind": "projection",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_memLp_x",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_memLp_eta",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_memLp_Ft",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_memLp_F",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_memLp_Et",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_measurable_Ft",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_measurable_Et",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_Qeta",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_Fv_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_2_10",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_memLp_Fv",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_feS_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_quad_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_sigmaXX_posDef",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_7_b",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_absorb",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_2_11",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_5_b",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_integrable",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_feA_det",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_5_3_a",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_5_3_b",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_5_1_a",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_5_1_b",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_2_12",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_feFVF_smul",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_feFVF_Q",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_2_13",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_2_14",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.feSSRn",
+      "kind": "def",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_SSR_trace",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_3",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_3_hint",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_div_affine",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_2_17",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_feModel_of_ecModel",
+      "kind": "theorem",
+      "module": "HAYPanelData/Propositions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_newey_lemma_A5",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_alg",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ecBst",
+      "kind": "def",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.ecH",
+      "kind": "def",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.hausD",
+      "kind": "def",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_hausD_delta",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_H_apply",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_Sxz_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_sxz_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_kronQ_Bst",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_struct",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.arrA",
+      "kind": "def",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.arrB",
+      "kind": "def",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_kron1_mulVec",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_arr_H_inl",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_arr_H_inr",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_arr_Aq_inl",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_arr_Aq_inr",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.appendix_5_A_15",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_arr_H_rank",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_arr_Aq_rank",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.appendix_5_A_posDef",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.hausQ",
+      "kind": "def",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_Fv_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_sampleMean_mulVecE",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_gFE_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_plimMat_sub",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.hausMq",
+      "kind": "def",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_mulVecE_rules",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_q_normal",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_2_21",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.hausAvarHat",
+      "kind": "def",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_avar_consistent",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_measurable",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_5_2",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_5_2_arranged",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_mean_bilin",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_middle_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_SFF_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_H_nonneg",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_diff_not_psd",
+      "kind": "theorem",
+      "module": "HAYPanelData/Hausman.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_4_2",
+      "kind": "theorem",
+      "module": "HAYPanelData/Growth.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.growth_rho_lt_one",
+      "kind": "theorem",
+      "module": "HAYPanelData/Growth.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_4_5",
+      "kind": "theorem",
+      "module": "HAYPanelData/Growth.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_4_6",
+      "kind": "theorem",
+      "module": "HAYPanelData/Growth.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_4_6'",
+      "kind": "theorem",
+      "module": "HAYPanelData/Growth.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_4_8",
+      "kind": "theorem",
+      "module": "HAYPanelData/Growth.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.growth_footnote_6",
+      "kind": "theorem",
+      "module": "HAYPanelData/Growth.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_4_11",
+      "kind": "theorem",
+      "module": "HAYPanelData/Growth.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_4_1",
+      "kind": "theorem",
+      "module": "HAYPanelData/Growth.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_4_2_a",
+      "kind": "theorem",
+      "module": "HAYPanelData/Growth.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_4_2_b",
+      "kind": "theorem",
+      "module": "HAYPanelData/Growth.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.nickY",
+      "kind": "def",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_4_hint",
+      "kind": "theorem",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.nickell_geom",
+      "kind": "theorem",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.nickell_double_sum",
+      "kind": "theorem",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.nickell_pos",
+      "kind": "theorem",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.nickell_memLp",
+      "kind": "theorem",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_4_bc",
+      "kind": "theorem",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_4_b",
+      "kind": "theorem",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_4_c",
+      "kind": "theorem",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.nickell_p345",
+      "kind": "theorem",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_4_c_bias",
+      "kind": "theorem",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_4_a",
+      "kind": "theorem",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.nickell_plim_bias",
+      "kind": "theorem",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.nickell_not_tendsto",
+      "kind": "theorem",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.nickell_measurable",
+      "kind": "theorem",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.nickF",
+      "kind": "def",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_4_d",
+      "kind": "theorem",
+      "module": "HAYPanelData/Nickell.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.annihD",
+      "kind": "def",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_annihD_apply",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_annihD_one",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_annihD_transpose",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_annihD_mulVec_self",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_annihD_idem",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_3_5",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_3_6",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_3_1",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_measurable_annihD_apply",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_annihD_abs_le",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_3_8",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_Fv_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_3_10",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_3_9",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_memLp_mul",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.UnbModel",
+      "kind": "structure",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.UnbModel.mk",
+      "kind": "constructor",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.UnbModel.iid",
+      "kind": "projection",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.UnbModel.meas_d",
+      "kind": "projection",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.UnbModel.meas_F",
+      "kind": "projection",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.UnbModel.meas_e",
+      "kind": "projection",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.UnbModel.d01",
+      "kind": "projection",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.UnbModel.fill_F",
+      "kind": "projection",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.UnbModel.fill_e",
+      "kind": "projection",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.UnbModel.model",
+      "kind": "projection",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.UnbModel.F_sq",
+      "kind": "projection",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.UnbModel.e_sq",
+      "kind": "projection",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.UnbModel.no_select",
+      "kind": "projection",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.UnbModel.g_sq",
+      "kind": "projection",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.UnbModel.ident",
+      "kind": "projection",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_measurable_Ft",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_measurable_Et",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_Qy",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_integrable",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_5_4_a",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.prop_5_4_b",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_single_obs",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_balanced_Q_ne",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unbSel",
+      "kind": "def",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unbInd",
+      "kind": "def",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_sel_mul",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_sel_mulVec",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_sel_Q",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_3_2",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_3_3_ab",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_3_3_c",
+      "kind": "theorem",
+      "module": "HAYPanelData/Unbalanced.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gmA",
+      "kind": "def",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gmY",
+      "kind": "def",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_F",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_colsum",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_CtQ",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_eps",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_eta",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_2_b",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_Ast",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_rank_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_rank_fromCols_empty",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_ident_iff",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_vecMul_injective",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_2_c",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_2_c_S",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_z_inl",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_sum3",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_block_SFF",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_block_SFy",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_inl_inv",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_inv_smul_mulVec",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_re_fe",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_2_d",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_2_h",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_2_h_psi",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_2_e_formula",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_2_e",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_quad_apply",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_2_e_avar",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_5_c",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gmPsiHat",
+      "kind": "def",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.gm_PsiHat_eq",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_2_f",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.exercise_5_2_g",
+      "kind": "theorem",
+      "module": "HAYPanelData/GMMInterpretation.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_1_1_ident",
+      "kind": "theorem",
+      "module": "HAYPanelData/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_1_1_counter",
+      "kind": "theorem",
+      "module": "HAYPanelData/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.eq_5_1_14",
+      "kind": "theorem",
+      "module": "HAYPanelData/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_1_2",
+      "kind": "theorem",
+      "module": "HAYPanelData/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_1_3_dummies",
+      "kind": "theorem",
+      "module": "HAYPanelData/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_1_3",
+      "kind": "theorem",
+      "module": "HAYPanelData/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_2_1",
+      "kind": "theorem",
+      "module": "HAYPanelData/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_2_2",
+      "kind": "theorem",
+      "module": "HAYPanelData/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_2_3",
+      "kind": "theorem",
+      "module": "HAYPanelData/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_2_4",
+      "kind": "theorem",
+      "module": "HAYPanelData/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_2_5",
+      "kind": "theorem",
+      "module": "HAYPanelData/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_2_6_a",
+      "kind": "theorem",
+      "module": "HAYPanelData/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_2_6_b",
+      "kind": "theorem",
+      "module": "HAYPanelData/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_2_6_c",
+      "kind": "theorem",
+      "module": "HAYPanelData/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.review_5_2_6_d",
+      "kind": "theorem",
+      "module": "HAYPanelData/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.unb_of_feModel",
+      "kind": "theorem",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinstS",
+      "kind": "def",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinstY",
+      "kind": "def",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinstX",
+      "kind": "def",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinst_eps",
+      "kind": "theorem",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinst_yx",
+      "kind": "theorem",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinst_sxx",
+      "kind": "theorem",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinst_sigma_le",
+      "kind": "theorem",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinst_x_sq",
+      "kind": "theorem",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinst_ecModel",
+      "kind": "theorem",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinstArrC",
+      "kind": "def",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinstArrD",
+      "kind": "def",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinst_arr_sxx",
+      "kind": "theorem",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinst_arranged",
+      "kind": "theorem",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinst_feModel",
+      "kind": "theorem",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinst_unbModel",
+      "kind": "theorem",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinstCxA",
+      "kind": "def",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinstCxC",
+      "kind": "def",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinstCxD",
+      "kind": "def",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinst_cx_sxx",
+      "kind": "theorem",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.pinst_cx_model",
+      "kind": "theorem",
+      "module": "HAYPanelData/Instance.lean"
+    },
+    {
+      "name": "Hayashi.PanelData.haus_counterexample",
+      "kind": "theorem",
+      "module": "HAYPanelData/Instance.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hayashi.PanelData.onesCol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.onesMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.withinQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_Q_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_onesMat_mul_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_Q_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_Q_idem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_1_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_Q_mulVec_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_vecMul_Q_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_Q_mul_onesMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_onesMat_mul_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_1_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_onesCol_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_Q_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_Q_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_Q_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_Q_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_Q_mulVec_eq_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_Q_mulVec_eq_self_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_eq_zero_of_idem_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_2_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_2_i": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.firstDiff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_firstDiff_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_firstDiff_mulVec_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_2_a_diff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.truncQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.within_truncQ_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_2_a_trunc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feFv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feSFF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feSFy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feEstT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_feFv_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_feFv_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_sampleMean_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_sampleMean_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_sampling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_2_5_generic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_mulVecE_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_measurable_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_measurable_FF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_measurable_Fv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_integrable_FF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_integrable_Fv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_plim_SFF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_plim_gbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_mean_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_measurable_SFF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_measurable_est": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_feA_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_covMat_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feL": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_feL_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_feL_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_resid_plim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feResid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feVhat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feAvarHomo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feSrob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feAvarRob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feFVF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_resid_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_coord_plim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_plim_Vhat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_plim_Srob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_robust_avar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_middle_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_feFVF_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feasy_homo_avar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pStack": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.vStack": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feSSR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.fe_pStack_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.fe_pStack_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.fe_pStack_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.fe_Q_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.fe_sum_transformed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_2_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_2_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.fe_tvalue_overstatement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.lsdvD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.lsdv_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.lsdv_gram_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_1_MD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.lsdv_MD_stack": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_1_c_ssr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_1_c_unbiased": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_1_c_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_1_c_s2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ecY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ecX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ecD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ecZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ecDelta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ecF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ecEps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ecEta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ec_inner_z": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ec_olsErr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ec_meG_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ECModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ECModel.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ECModel.iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ECModel.meas_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ECModel.meas_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ECModel.meas_\u03b1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ECModel.x_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ECModel.\u03b1_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ECModel.eps_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ECModel.orth_\u03b1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ECModel.orth_\u03b7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ECModel.ident": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ECModel.homo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ECModel.g_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ECModel.S_nonsing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ec_measurable_eps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ec_orth_eps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ec_prop_4_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_1_6'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ecAq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ecFt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ecQFx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.FEIdent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.idn_Ft_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.idn_kronQ_Aq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.idn_integral_bilin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.idn_integral_lin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.idn_kron_mul_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.idn_quad_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.idn_QFx_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.idn_feFVF_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.idn_feA_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ecAst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_6_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.idn_Aq_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.idn_kron_one_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_6_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.idn_moments_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_5_a_hint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_5_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_7_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.idn_integral_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ecEt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ecFE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_Qy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_ecFE_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.FEModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.FEModel.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.FEModel.iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.FEModel.meas_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.FEModel.meas_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.FEModel.meas_\u03b1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.FEModel.x_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.FEModel.\u03b1_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.FEModel.eps_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.FEModel.orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.FEModel.ident_RE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.FEModel.g_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.FEModel.S_nonsing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.FEModel.ident": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_memLp_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_memLp_eta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_memLp_Ft": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_memLp_F": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_memLp_Et": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_measurable_Ft": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_measurable_Et": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_Qeta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_Fv_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_2_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_memLp_Fv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_feS_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_quad_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_sigmaXX_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_7_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_absorb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_2_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_5_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_feA_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_5_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_5_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_5_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_5_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_2_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_feFVF_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_feFVF_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_2_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_2_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.feSSRn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_SSR_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_3_hint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_div_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_2_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_feModel_of_ecModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_newey_lemma_A5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_alg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ecBst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.ecH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.hausD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_hausD_delta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_H_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_Sxz_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_sxz_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_kronQ_Bst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_struct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.arrA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.arrB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_kron1_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_arr_H_inl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_arr_H_inr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_arr_Aq_inl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_arr_Aq_inr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.appendix_5_A_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_arr_H_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_arr_Aq_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.appendix_5_A_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.hausQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_Fv_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_sampleMean_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_gFE_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_plimMat_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.hausMq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_mulVecE_rules": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_q_normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_2_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.hausAvarHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_avar_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_5_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_5_2_arranged": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_mean_bilin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_middle_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_SFF_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_H_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_diff_not_psd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_4_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.growth_rho_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_4_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_4_6'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_4_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.growth_footnote_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_4_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_4_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_4_2_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_4_2_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.nickY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_4_hint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.nickell_geom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.nickell_double_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.nickell_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.nickell_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_4_bc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_4_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_4_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.nickell_p345": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_4_c_bias": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_4_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.nickell_plim_bias": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.nickell_not_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.nickell_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.nickF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_4_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.annihD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_annihD_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_annihD_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_annihD_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_annihD_mulVec_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_annihD_idem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_3_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_3_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_measurable_annihD_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_annihD_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_3_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_Fv_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_3_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_3_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_memLp_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.UnbModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.UnbModel.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.UnbModel.iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.UnbModel.meas_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.UnbModel.meas_F": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.UnbModel.meas_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.UnbModel.d01": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.UnbModel.fill_F": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.UnbModel.fill_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.UnbModel.model": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.UnbModel.F_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.UnbModel.e_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.UnbModel.no_select": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.UnbModel.g_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.UnbModel.ident": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_measurable_Ft": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_measurable_Et": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_Qy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_5_4_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.prop_5_4_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_single_obs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_balanced_Q_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unbSel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unbInd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_sel_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_sel_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_sel_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_3_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_3_3_ab": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_3_3_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gmA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gmY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_F": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_colsum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_CtQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_eps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_eta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_2_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_Ast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_rank_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_rank_fromCols_empty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_ident_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_vecMul_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_2_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_2_c_S": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_z_inl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_sum3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_block_SFF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_block_SFy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_inl_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_inv_smul_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_re_fe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_2_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_2_h": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_2_h_psi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_2_e_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_2_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_quad_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_2_e_avar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_5_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gmPsiHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.gm_PsiHat_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_2_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.exercise_5_2_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_1_1_ident": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_1_1_counter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.eq_5_1_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_1_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_1_3_dummies": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_1_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_2_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_2_6_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_2_6_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_2_6_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.review_5_2_6_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.unb_of_feModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinstS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinstY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinstX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinst_eps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinst_yx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinst_sxx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinst_sigma_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinst_x_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinst_ecModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinstArrC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinstArrD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinst_arr_sxx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinst_arranged": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinst_feModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinst_unbModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinstCxA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinstCxC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinstCxD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinst_cx_sxx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.pinst_cx_model": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.PanelData.haus_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HAYPanelData/Within.lean": "cc91486338a6ecb3309c39f9ea2f29f8e7e1b2155ceec3ecf7dabb937db4a7ee",
+    "HAYPanelData/Asymptotics.lean": "0c857e7defc95ad26384ebcc62c17c2e42dc04ab77a73fd8fb4b7e4ed01fe5f2",
+    "HAYPanelData/FixedEffects.lean": "1799b7464ae96e1d6202caedd503b849206003cb13082cf7cd7583dc7f5a3a0c",
+    "HAYPanelData/ErrorComponents.lean": "71f7ea8ee930b042dc1f2c9b4ce316589ff4c22045a6d04ee6e20b2b4210e14e",
+    "HAYPanelData/Identification.lean": "1430110575f85373fba1490c549f130004c11634741eb02b5998d3710937f6ce",
+    "HAYPanelData/Propositions.lean": "9fe5a33ebb75db64b3f213b122968a26da16fcb66aa838cc43a6a78cbe7596ff",
+    "HAYPanelData/Hausman.lean": "bdafcda5443be96fdc7c0a399a119e86632942c82230e6bd49b6da74d13c91a8",
+    "HAYPanelData/Growth.lean": "8057f13a740edad0a0ab2d1b7a3d0748ddcd65c7971dae28d529448932e9aa6d",
+    "HAYPanelData/Nickell.lean": "03e91c88c8e6f429a259b7df899a30db0c7eaf6e25c8479bee1ef919af39dcbf",
+    "HAYPanelData/Unbalanced.lean": "394d0876edea8033546c9c85850f5cf4668d37ef42689e6d1aff11c9a094d3b3",
+    "HAYPanelData/GMMInterpretation.lean": "c7a7e5a8d65018ec9c19396614911757aabdc4af16fb6c9b15845869081a7829",
+    "HAYPanelData/ReviewQuestions.lean": "a0f129000c6cdf7fb387a2141bd17ea0a2908e852c58534d9d733a29b331ff06",
+    "HAYPanelData/Instance.lean": "d2bc3ff242d3dc8823dba9a06293ad4724f894303062d34494d1470e61316ab8",
+    "HAYPanelData.lean": "53fa0ca2ed5729d2824a4906fc30456cc445f7660866745c66fa641f44a06feb",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "661eff4d780f86a330a2756093ced87f230046e460d09b4036f87bb6f730b557",
+    "lake-manifest.json": "b1484df484e3266921bffa6ef3df7bac6c80e3417708789f4798bc04c3afb8d2",
+    "proof-manifest.json": "c88376c30f6e0e19acdd9c37222446db8e7a0b00a2c422fb2b8becdb5cc05237",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "df2380e5cff98c2382a48374ee616cb86a48e8fd1d1a3b589248759b1eb8ccf2",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hayashi Chapter 5: panel data, the error-components model, random and fixed effects as GMM, the Hausman test, unbalanced panels and the Nickell bias of dynamic fixed effects.",
+  "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 5"
+}

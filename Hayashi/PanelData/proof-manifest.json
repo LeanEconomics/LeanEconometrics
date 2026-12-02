@@ -1,0 +1,35 @@
+{
+  "library": "HAYPanelData",
+  "modules": [
+    "HAYPanelData/Within.lean",
+    "HAYPanelData/Asymptotics.lean",
+    "HAYPanelData/FixedEffects.lean",
+    "HAYPanelData/ErrorComponents.lean",
+    "HAYPanelData/Identification.lean",
+    "HAYPanelData/Propositions.lean",
+    "HAYPanelData/Hausman.lean",
+    "HAYPanelData/Growth.lean",
+    "HAYPanelData/Nickell.lean",
+    "HAYPanelData/Unbalanced.lean",
+    "HAYPanelData/GMMInterpretation.lean",
+    "HAYPanelData/ReviewQuestions.lean",
+    "HAYPanelData/Instance.lean"
+  ],
+  "theorem_counts": {
+    "HAYPanelData/Within.lean": 25,
+    "HAYPanelData/Asymptotics.lean": 33,
+    "HAYPanelData/FixedEffects.lean": 20,
+    "HAYPanelData/ErrorComponents.lean": 8,
+    "HAYPanelData/Identification.lean": 18,
+    "HAYPanelData/Propositions.lean": 37,
+    "HAYPanelData/Hausman.lean": 33,
+    "HAYPanelData/Growth.lean": 11,
+    "HAYPanelData/Nickell.lean": 15,
+    "HAYPanelData/Unbalanced.lean": 29,
+    "HAYPanelData/GMMInterpretation.lean": 31,
+    "HAYPanelData/ReviewQuestions.lean": 15,
+    "HAYPanelData/Instance.lean": 14
+  },
+  "scope": "Hayashi Chapter 5: panel data, the error-components model, random and fixed effects as GMM, the Hausman test, unbalanced panels and the Nickell bias of dynamic fixed effects.",
+  "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 5"
+}
