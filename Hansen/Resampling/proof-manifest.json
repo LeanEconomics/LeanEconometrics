@@ -1,0 +1,39 @@
+{
+  "library": "HANResampling",
+  "modules": [
+    "HANResampling/Basic.lean",
+    "HANResampling/Moments.lean",
+    "HANResampling/Jackknife.lean",
+    "HANResampling/CLT.lean",
+    "HANResampling/Regression.lean",
+    "HANResampling/PairsBootstrap.lean",
+    "HANResampling/Consistency.lean",
+    "HANResampling/Intervals.lean",
+    "HANResampling/Exercises.lean",
+    "HANResampling/Portmanteau.lean",
+    "HANResampling/Delta.lean",
+    "HANResampling/PairsInference.lean",
+    "HANResampling/Quantiles.lean",
+    "HANResampling/Variance.lean",
+    "HANResampling/ExercisesB.lean"
+  ],
+  "theorem_counts": {
+    "HANResampling/Basic.lean": 16,
+    "HANResampling/Moments.lean": 23,
+    "HANResampling/Jackknife.lean": 8,
+    "HANResampling/CLT.lean": 14,
+    "HANResampling/Regression.lean": 13,
+    "HANResampling/PairsBootstrap.lean": 19,
+    "HANResampling/Consistency.lean": 6,
+    "HANResampling/Intervals.lean": 13,
+    "HANResampling/Exercises.lean": 11,
+    "HANResampling/Portmanteau.lean": 20,
+    "HANResampling/Delta.lean": 17,
+    "HANResampling/PairsInference.lean": 7,
+    "HANResampling/Quantiles.lean": 16,
+    "HANResampling/Variance.lean": 7,
+    "HANResampling/ExercisesB.lean": 4
+  },
+  "scope": "Hansen Chapter 10: the jackknife, the nonparametric, pairs and wild bootstrap, bootstrap moments, the bootstrap CLT for the mean and for least squares, bootstrap variance, percentile and percentile-t intervals and bootstrap tests.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 10"
+}

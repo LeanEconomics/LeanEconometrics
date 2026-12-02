@@ -1,0 +1,2304 @@
+{
+  "checked_at_utc": "2026-12-02T17:42:37.083994+00:00",
+  "theorems": 194,
+  "module_theorems": {
+    "HANResampling/Basic.lean": 16,
+    "HANResampling/Moments.lean": 23,
+    "HANResampling/Jackknife.lean": 8,
+    "HANResampling/CLT.lean": 14,
+    "HANResampling/Regression.lean": 13,
+    "HANResampling/PairsBootstrap.lean": 19,
+    "HANResampling/Consistency.lean": 6,
+    "HANResampling/Intervals.lean": 13,
+    "HANResampling/Exercises.lean": 11,
+    "HANResampling/Portmanteau.lean": 20,
+    "HANResampling/Delta.lean": 17,
+    "HANResampling/PairsInference.lean": 7,
+    "HANResampling/Quantiles.lean": 16,
+    "HANResampling/Variance.lean": 7,
+    "HANResampling/ExercisesB.lean": 4
+  },
+  "audited_declarations": 226,
+  "declarations": [
+    {
+      "name": "Hansen.Resampling.unifFin",
+      "kind": "abbrev",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.BootIndex",
+      "kind": "abbrev",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.BootSpace",
+      "kind": "abbrev",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.bootMeasure",
+      "kind": "abbrev",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.bootIdx",
+      "kind": "def",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.smean",
+      "kind": "def",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.bmean",
+      "kind": "def",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_measurable_bootIdx",
+      "kind": "theorem",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_map_bootIdx",
+      "kind": "theorem",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_iIndepFun",
+      "kind": "theorem",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_toReal_succ",
+      "kind": "theorem",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_integral_unifFin",
+      "kind": "theorem",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_integral_comp",
+      "kind": "theorem",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_measurable_comp",
+      "kind": "theorem",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_integral_mul",
+      "kind": "theorem",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_real_draw_mem",
+      "kind": "theorem",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_measurable_uncurry",
+      "kind": "theorem",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_prod_apply",
+      "kind": "theorem",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.BootTendstoInProb",
+      "kind": "def",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.BootTendstoInDistrCdf",
+      "kind": "def",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.BootTendstoInDistr",
+      "kind": "def",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_stronglyMeasurable_integral",
+      "kind": "theorem",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_measurable_real",
+      "kind": "theorem",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_tendstoInDistr_of_control",
+      "kind": "theorem",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_tendstoInProb_of_control",
+      "kind": "theorem",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_1",
+      "kind": "theorem",
+      "module": "HANResampling/Basic.lean"
+    },
+    {
+      "name": "Hansen.Resampling.bootRow",
+      "kind": "abbrev",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_measurable_bootRow",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_integrable_row",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.rmom",
+      "kind": "def",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.cmom",
+      "kind": "def",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.cumulantOf",
+      "kind": "def",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.mom_smean_real",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.mom_sum_sub_smean",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.eq_10_10",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.mom_raw_moment",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.mom_central_moment",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.mom_cumulant",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.eq_10_11",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.eq_10_12",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.eq_10_13",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.eq_10_13_matrix",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.mom_sum_pow_moments",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.eq_10_14",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.mom_prob_all_in",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.eq_10_6",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.mom_eq_10_6_tendsto",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.mom_one_sub_exp_neg_one_bounds",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.mom_eq_10_6_n20",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.mom_prob_all_same",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.mom_dummy_example",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.mom_pstar_var",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.mom_pstar_se_10000",
+      "kind": "theorem",
+      "module": "HANResampling/Moments.lean"
+    },
+    {
+      "name": "Hansen.Resampling.jackMean",
+      "kind": "def",
+      "module": "HANResampling/Jackknife.lean"
+    },
+    {
+      "name": "Hansen.Resampling.jackVar",
+      "kind": "def",
+      "module": "HANResampling/Jackknife.lean"
+    },
+    {
+      "name": "Hansen.Resampling.looMean",
+      "kind": "def",
+      "module": "HANResampling/Jackknife.lean"
+    },
+    {
+      "name": "Hansen.Resampling.eq_10_2",
+      "kind": "theorem",
+      "module": "HANResampling/Jackknife.lean"
+    },
+    {
+      "name": "Hansen.Resampling.jack_mean_looMean",
+      "kind": "theorem",
+      "module": "HANResampling/Jackknife.lean"
+    },
+    {
+      "name": "Hansen.Resampling.jack_looMean_sub",
+      "kind": "theorem",
+      "module": "HANResampling/Jackknife.lean"
+    },
+    {
+      "name": "Hansen.Resampling.jack_vecMulVec_smul",
+      "kind": "theorem",
+      "module": "HANResampling/Jackknife.lean"
+    },
+    {
+      "name": "Hansen.Resampling.eq_10_3",
+      "kind": "theorem",
+      "module": "HANResampling/Jackknife.lean"
+    },
+    {
+      "name": "Hansen.Resampling.jack_centered_sum",
+      "kind": "theorem",
+      "module": "HANResampling/Jackknife.lean"
+    },
+    {
+      "name": "Hansen.Resampling.jack_vecMulVec_mulVec",
+      "kind": "theorem",
+      "module": "HANResampling/Jackknife.lean"
+    },
+    {
+      "name": "Hansen.Resampling.eq_10_5",
+      "kind": "theorem",
+      "module": "HANResampling/Jackknife.lean"
+    },
+    {
+      "name": "Hansen.Resampling.scov",
+      "kind": "def",
+      "module": "HANResampling/CLT.lean"
+    },
+    {
+      "name": "Hansen.Resampling.clt_smean_apply",
+      "kind": "theorem",
+      "module": "HANResampling/CLT.lean"
+    },
+    {
+      "name": "Hansen.Resampling.clt_sum_sub_smean",
+      "kind": "theorem",
+      "module": "HANResampling/CLT.lean"
+    },
+    {
+      "name": "Hansen.Resampling.clt_scov_eq_sum",
+      "kind": "theorem",
+      "module": "HANResampling/CLT.lean"
+    },
+    {
+      "name": "Hansen.Resampling.clt_scov_quad",
+      "kind": "theorem",
+      "module": "HANResampling/CLT.lean"
+    },
+    {
+      "name": "Hansen.Resampling.clt_scov_posSemidef",
+      "kind": "theorem",
+      "module": "HANResampling/CLT.lean"
+    },
+    {
+      "name": "Hansen.Resampling.clt_sqrt_smul_bmean",
+      "kind": "theorem",
+      "module": "HANResampling/CLT.lean"
+    },
+    {
+      "name": "Hansen.Resampling.clt_core",
+      "kind": "theorem",
+      "module": "HANResampling/CLT.lean"
+    },
+    {
+      "name": "Hansen.Resampling.clt_smean_eq_sampleMean",
+      "kind": "theorem",
+      "module": "HANResampling/CLT.lean"
+    },
+    {
+      "name": "Hansen.Resampling.clt_ae_smean",
+      "kind": "theorem",
+      "module": "HANResampling/CLT.lean"
+    },
+    {
+      "name": "Hansen.Resampling.clt_scov_apply",
+      "kind": "theorem",
+      "module": "HANResampling/CLT.lean"
+    },
+    {
+      "name": "Hansen.Resampling.clt_covMat_apply",
+      "kind": "theorem",
+      "module": "HANResampling/CLT.lean"
+    },
+    {
+      "name": "Hansen.Resampling.clt_tendsto_matrix_of_entries",
+      "kind": "theorem",
+      "module": "HANResampling/CLT.lean"
+    },
+    {
+      "name": "Hansen.Resampling.clt_ae_scov",
+      "kind": "theorem",
+      "module": "HANResampling/CLT.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_4",
+      "kind": "theorem",
+      "module": "HANResampling/CLT.lean"
+    },
+    {
+      "name": "Hansen.Resampling.reg_sxx_apply",
+      "kind": "theorem",
+      "module": "HANResampling/Regression.lean"
+    },
+    {
+      "name": "Hansen.Resampling.reg_sxy_apply",
+      "kind": "theorem",
+      "module": "HANResampling/Regression.lean"
+    },
+    {
+      "name": "Hansen.Resampling.eq_10_32",
+      "kind": "theorem",
+      "module": "HANResampling/Regression.lean"
+    },
+    {
+      "name": "Hansen.Resampling.reg_normal_equations",
+      "kind": "theorem",
+      "module": "HANResampling/Regression.lean"
+    },
+    {
+      "name": "Hansen.Resampling.trimmedBootCoef",
+      "kind": "def",
+      "module": "HANResampling/Regression.lean"
+    },
+    {
+      "name": "Hansen.Resampling.reg_trimmedBootCoef_cases",
+      "kind": "theorem",
+      "module": "HANResampling/Regression.lean"
+    },
+    {
+      "name": "Hansen.Resampling.reg_olsCoef_add",
+      "kind": "theorem",
+      "module": "HANResampling/Regression.lean"
+    },
+    {
+      "name": "Hansen.Resampling.reg_mulVec_transpose_sum",
+      "kind": "theorem",
+      "module": "HANResampling/Regression.lean"
+    },
+    {
+      "name": "Hansen.Resampling.reg_covHC0_apply",
+      "kind": "theorem",
+      "module": "HANResampling/Regression.lean"
+    },
+    {
+      "name": "Hansen.Resampling.reg_wild_moments",
+      "kind": "theorem",
+      "module": "HANResampling/Regression.lean"
+    },
+    {
+      "name": "Hansen.Resampling.reg_wild_variance",
+      "kind": "theorem",
+      "module": "HANResampling/Regression.lean"
+    },
+    {
+      "name": "Hansen.Resampling.reg_rademacher_moments",
+      "kind": "theorem",
+      "module": "HANResampling/Regression.lean"
+    },
+    {
+      "name": "Hansen.Resampling.mammen",
+      "kind": "def",
+      "module": "HANResampling/Regression.lean"
+    },
+    {
+      "name": "Hansen.Resampling.reg_mammen_integral",
+      "kind": "theorem",
+      "module": "HANResampling/Regression.lean"
+    },
+    {
+      "name": "Hansen.Resampling.reg_mammen_moments",
+      "kind": "theorem",
+      "module": "HANResampling/Regression.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_var_le",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_wlln_core",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.boot_measurable_of_row",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_bmean_apply",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.bootSxx",
+      "kind": "def",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.bootSxy",
+      "kind": "def",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.bootOls",
+      "kind": "def",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.olsScore",
+      "kind": "def",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_smean_score",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_identity",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_mulVecE_smul",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_continuous_mulVecE",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_sxx_plim",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_core",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_tendstoInMeasure_prodMk",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_rpow_quarter",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_norm_score_le",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_scov_score",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_core_of_limits",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_measurable",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_controls",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pb_tendsto_matrix_of_pi",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_18",
+      "kind": "theorem",
+      "module": "HANResampling/PairsBootstrap.lean"
+    },
+    {
+      "name": "Hansen.Resampling.cons_tendstoInMeasure_of_le",
+      "kind": "theorem",
+      "module": "HANResampling/Consistency.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_3",
+      "kind": "theorem",
+      "module": "HANResampling/Consistency.lean"
+    },
+    {
+      "name": "Hansen.Resampling.cons_integral_abs_le",
+      "kind": "theorem",
+      "module": "HANResampling/Consistency.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_20",
+      "kind": "theorem",
+      "module": "HANResampling/Consistency.lean"
+    },
+    {
+      "name": "Hansen.Resampling.cons_boot_mse",
+      "kind": "theorem",
+      "module": "HANResampling/Consistency.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_2",
+      "kind": "theorem",
+      "module": "HANResampling/Consistency.lean"
+    },
+    {
+      "name": "Hansen.Resampling.int_mem_iff",
+      "kind": "theorem",
+      "module": "HANResampling/Intervals.lean"
+    },
+    {
+      "name": "Hansen.Resampling.int_Icc_eq",
+      "kind": "theorem",
+      "module": "HANResampling/Intervals.lean"
+    },
+    {
+      "name": "Hansen.Resampling.int_gauss_Icc",
+      "kind": "theorem",
+      "module": "HANResampling/Intervals.lean"
+    },
+    {
+      "name": "Hansen.Resampling.int_coverage_eq",
+      "kind": "theorem",
+      "module": "HANResampling/Intervals.lean"
+    },
+    {
+      "name": "Hansen.Resampling.int_percentile_exact",
+      "kind": "theorem",
+      "module": "HANResampling/Intervals.lean"
+    },
+    {
+      "name": "Hansen.Resampling.int_bc_z0",
+      "kind": "theorem",
+      "module": "HANResampling/Intervals.lean"
+    },
+    {
+      "name": "Hansen.Resampling.int_bc_quantile",
+      "kind": "theorem",
+      "module": "HANResampling/Intervals.lean"
+    },
+    {
+      "name": "Hansen.Resampling.int_bc_exact",
+      "kind": "theorem",
+      "module": "HANResampling/Intervals.lean"
+    },
+    {
+      "name": "Hansen.Resampling.bcaLevel",
+      "kind": "def",
+      "module": "HANResampling/Intervals.lean"
+    },
+    {
+      "name": "Hansen.Resampling.int_bca_quantile",
+      "kind": "theorem",
+      "module": "HANResampling/Intervals.lean"
+    },
+    {
+      "name": "Hansen.Resampling.int_bca_mem_iff",
+      "kind": "theorem",
+      "module": "HANResampling/Intervals.lean"
+    },
+    {
+      "name": "Hansen.Resampling.int_bca_exact",
+      "kind": "theorem",
+      "module": "HANResampling/Intervals.lean"
+    },
+    {
+      "name": "Hansen.Resampling.int_bca_printed_false",
+      "kind": "theorem",
+      "module": "HANResampling/Intervals.lean"
+    },
+    {
+      "name": "Hansen.Resampling.int_bca_printed_false_instance",
+      "kind": "theorem",
+      "module": "HANResampling/Intervals.lean"
+    },
+    {
+      "name": "Hansen.Resampling.exercise_10_1",
+      "kind": "theorem",
+      "module": "HANResampling/Exercises.lean"
+    },
+    {
+      "name": "Hansen.Resampling.ex_vecMulVec_mulVec",
+      "kind": "theorem",
+      "module": "HANResampling/Exercises.lean"
+    },
+    {
+      "name": "Hansen.Resampling.exercise_10_2",
+      "kind": "theorem",
+      "module": "HANResampling/Exercises.lean"
+    },
+    {
+      "name": "Hansen.Resampling.bootVar",
+      "kind": "def",
+      "module": "HANResampling/Exercises.lean"
+    },
+    {
+      "name": "Hansen.Resampling.exercise_10_4",
+      "kind": "theorem",
+      "module": "HANResampling/Exercises.lean"
+    },
+    {
+      "name": "Hansen.Resampling.IsSampleQuantile",
+      "kind": "def",
+      "module": "HANResampling/Exercises.lean"
+    },
+    {
+      "name": "Hansen.Resampling.ex_quantile_strictMono",
+      "kind": "theorem",
+      "module": "HANResampling/Exercises.lean"
+    },
+    {
+      "name": "Hansen.Resampling.exercise_10_5",
+      "kind": "theorem",
+      "module": "HANResampling/Exercises.lean"
+    },
+    {
+      "name": "Hansen.Resampling.exercise_10_5_printed_false",
+      "kind": "theorem",
+      "module": "HANResampling/Exercises.lean"
+    },
+    {
+      "name": "Hansen.Resampling.exercise_10_6",
+      "kind": "theorem",
+      "module": "HANResampling/Exercises.lean"
+    },
+    {
+      "name": "Hansen.Resampling.exercise_10_11",
+      "kind": "theorem",
+      "module": "HANResampling/Exercises.lean"
+    },
+    {
+      "name": "Hansen.Resampling.exercise_10_12",
+      "kind": "theorem",
+      "module": "HANResampling/Exercises.lean"
+    },
+    {
+      "name": "Hansen.Resampling.exercise_10_13",
+      "kind": "theorem",
+      "module": "HANResampling/Exercises.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pmLower",
+      "kind": "def",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pmUpper",
+      "kind": "def",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_bddBelow",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_lower_le",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_neg_le_lower",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_abs_lower_le",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_lower_le_add",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_lower_lipschitz",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_lower_tendsto",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_le_upper",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_abs_upper_le",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_upper_lipschitz",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_upper_tendsto",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.BootLipConv",
+      "kind": "def",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_integrable",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_tendstoInMeasure_of_lipschitz",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_lipConv",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_tendstoInMeasure_ae_continuous",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_5",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_continuous_map",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_cdf_of_bootTendstoInDistr",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_slutsky",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pm_tight",
+      "kind": "theorem",
+      "module": "HANResampling/Portmanteau.lean"
+    },
+    {
+      "name": "Hansen.Resampling.dm_tendstoInMeasure_of_le_add",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.dm_prob_of_sub",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.dm_prob_prod",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.dm_ui_of_randomSample",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_2_mean",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.dm_wlln_real",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.dm_tendsto_sqrt",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.dm_core",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.dm_strict_remainder",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.dm_root_n_remainder",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_6",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_6_gaussian",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.dm_measurable_bmean",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_7",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.dm_tendstoInMeasure_sum",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.dm_prob_pi",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_8",
+      "kind": "theorem",
+      "module": "HANResampling/Delta.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pbi_measurable_bootOls",
+      "kind": "theorem",
+      "module": "HANResampling/PairsInference.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pbi_isOpOne",
+      "kind": "theorem",
+      "module": "HANResampling/PairsInference.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_18_theta",
+      "kind": "theorem",
+      "module": "HANResampling/PairsInference.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pbi_prob_sub",
+      "kind": "theorem",
+      "module": "HANResampling/PairsInference.lean"
+    },
+    {
+      "name": "Hansen.Resampling.pbi_prob_mul",
+      "kind": "theorem",
+      "module": "HANResampling/PairsInference.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_18_t",
+      "kind": "theorem",
+      "module": "HANResampling/PairsInference.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_18_t_hc0",
+      "kind": "theorem",
+      "module": "HANResampling/PairsInference.lean"
+    },
+    {
+      "name": "Hansen.Resampling.qt_continuous_cdf",
+      "kind": "theorem",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.qt_exists_cdf_eq",
+      "kind": "theorem",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.qt_tendsto_lt",
+      "kind": "theorem",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.qt_cdf_neg",
+      "kind": "theorem",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.qt_real_tendsto_zero",
+      "kind": "theorem",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.qt_two_sided",
+      "kind": "theorem",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.qt_one_sided_gt",
+      "kind": "theorem",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.bootQuantile",
+      "kind": "def",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.qt_quantile_spec",
+      "kind": "theorem",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.qt_quantile_affine",
+      "kind": "theorem",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.qt_concentration",
+      "kind": "theorem",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.qt_cdf_of_tendstoInDistribution",
+      "kind": "theorem",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_13",
+      "kind": "theorem",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_14",
+      "kind": "theorem",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.qt_nullSingleton_abs",
+      "kind": "theorem",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_16",
+      "kind": "theorem",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_16_quantile",
+      "kind": "theorem",
+      "module": "HANResampling/Quantiles.lean"
+    },
+    {
+      "name": "Hansen.Resampling.BootUnifSqIntegrable",
+      "kind": "def",
+      "module": "HANResampling/Variance.lean"
+    },
+    {
+      "name": "Hansen.Resampling.var_unifSq_of_bounded",
+      "kind": "theorem",
+      "module": "HANResampling/Variance.lean"
+    },
+    {
+      "name": "Hansen.Resampling.var_abs_sub_clamp",
+      "kind": "theorem",
+      "module": "HANResampling/Variance.lean"
+    },
+    {
+      "name": "Hansen.Resampling.var_moment",
+      "kind": "theorem",
+      "module": "HANResampling/Variance.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_9",
+      "kind": "theorem",
+      "module": "HANResampling/Variance.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_9_B",
+      "kind": "theorem",
+      "module": "HANResampling/Variance.lean"
+    },
+    {
+      "name": "Hansen.Resampling.theorem_10_11",
+      "kind": "theorem",
+      "module": "HANResampling/Variance.lean"
+    },
+    {
+      "name": "Hansen.Resampling.var_instance",
+      "kind": "theorem",
+      "module": "HANResampling/Variance.lean"
+    },
+    {
+      "name": "Hansen.Resampling.exb_tangent",
+      "kind": "theorem",
+      "module": "HANResampling/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.Resampling.exercise_10_10",
+      "kind": "theorem",
+      "module": "HANResampling/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.Resampling.exb_bootCoef",
+      "kind": "theorem",
+      "module": "HANResampling/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.Resampling.exercise_10_16_b",
+      "kind": "theorem",
+      "module": "HANResampling/ExercisesB.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.Resampling.unifFin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.BootIndex": [],
+    "Hansen.Resampling.BootSpace": [],
+    "Hansen.Resampling.bootMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.bootIdx": [],
+    "Hansen.Resampling.smean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.bmean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_measurable_bootIdx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_map_bootIdx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_iIndepFun": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_toReal_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_integral_unifFin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_integral_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_measurable_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_integral_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_real_draw_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_measurable_uncurry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_prod_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.BootTendstoInProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.BootTendstoInDistrCdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.BootTendstoInDistr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_stronglyMeasurable_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_measurable_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_tendstoInDistr_of_control": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_tendstoInProb_of_control": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.bootRow": [],
+    "Hansen.Resampling.boot_measurable_bootRow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_integrable_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.rmom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.cmom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.cumulantOf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.mom_smean_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.mom_sum_sub_smean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.eq_10_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.mom_raw_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.mom_central_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.mom_cumulant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.eq_10_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.eq_10_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.eq_10_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.eq_10_13_matrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.mom_sum_pow_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.eq_10_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.mom_prob_all_in": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.eq_10_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.mom_eq_10_6_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.mom_one_sub_exp_neg_one_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.mom_eq_10_6_n20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.mom_prob_all_same": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.mom_dummy_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.mom_pstar_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.mom_pstar_se_10000": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.jackMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.jackVar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.looMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.eq_10_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.jack_mean_looMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.jack_looMean_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.jack_vecMulVec_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.eq_10_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.jack_centered_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.jack_vecMulVec_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.eq_10_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.scov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.clt_smean_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.clt_sum_sub_smean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.clt_scov_eq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.clt_scov_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.clt_scov_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.clt_sqrt_smul_bmean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.clt_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.clt_smean_eq_sampleMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.clt_ae_smean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.clt_scov_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.clt_covMat_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.clt_tendsto_matrix_of_entries": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.clt_ae_scov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.reg_sxx_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.reg_sxy_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.eq_10_32": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.reg_normal_equations": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.trimmedBootCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.reg_trimmedBootCoef_cases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.reg_olsCoef_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.reg_mulVec_transpose_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.reg_covHC0_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.reg_wild_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.reg_wild_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.reg_rademacher_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.mammen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.reg_mammen_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.reg_mammen_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_var_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_wlln_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.boot_measurable_of_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_bmean_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.bootSxx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.bootSxy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.bootOls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.olsScore": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_smean_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_mulVecE_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_continuous_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_sxx_plim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_tendstoInMeasure_prodMk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_rpow_quarter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_norm_score_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_scov_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_core_of_limits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_controls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pb_tendsto_matrix_of_pi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.cons_tendstoInMeasure_of_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.cons_integral_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.cons_boot_mse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.int_mem_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.int_Icc_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.int_gauss_Icc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.int_coverage_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.int_percentile_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.int_bc_z0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.int_bc_quantile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.int_bc_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.bcaLevel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.int_bca_quantile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.int_bca_mem_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.int_bca_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.int_bca_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.int_bca_printed_false_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.exercise_10_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.ex_vecMulVec_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.exercise_10_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.bootVar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.exercise_10_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.IsSampleQuantile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.ex_quantile_strictMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.exercise_10_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.exercise_10_5_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.exercise_10_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.exercise_10_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.exercise_10_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.exercise_10_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pmLower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pmUpper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_bddBelow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_lower_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_neg_le_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_abs_lower_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_lower_le_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_lower_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_lower_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_le_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_abs_upper_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_upper_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_upper_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.BootLipConv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_tendstoInMeasure_of_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_lipConv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_tendstoInMeasure_ae_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_continuous_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_cdf_of_bootTendstoInDistr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_slutsky": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pm_tight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.dm_tendstoInMeasure_of_le_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.dm_prob_of_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.dm_prob_prod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.dm_ui_of_randomSample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_2_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.dm_wlln_real": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.dm_tendsto_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.dm_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.dm_strict_remainder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.dm_root_n_remainder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_6_gaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.dm_measurable_bmean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.dm_tendstoInMeasure_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.dm_prob_pi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pbi_measurable_bootOls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pbi_isOpOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_18_theta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pbi_prob_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.pbi_prob_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_18_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_18_t_hc0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.qt_continuous_cdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.qt_exists_cdf_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.qt_tendsto_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.qt_cdf_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.qt_real_tendsto_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.qt_two_sided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.qt_one_sided_gt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.bootQuantile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.qt_quantile_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.qt_quantile_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.qt_concentration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.qt_cdf_of_tendstoInDistribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.qt_nullSingleton_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_16_quantile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.BootUnifSqIntegrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.var_unifSq_of_bounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.var_abs_sub_clamp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.var_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_9_B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.theorem_10_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.var_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.exb_tangent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.exercise_10_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.exb_bootCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.Resampling.exercise_10_16_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANResampling/Basic.lean": "ef6577e2cd57334a15445d1ac1b1a86298c81b34f92c591c1478f1479bb6ef45",
+    "HANResampling/Moments.lean": "6a852042b8b061c0ea497668c68b76fc2a31c4d6fc467ba1c757c795db87765c",
+    "HANResampling/Jackknife.lean": "9d0f906bd016db73b3f4847e02b090a5d57823c274b0fbed4581d3a0c301a985",
+    "HANResampling/CLT.lean": "ef2babd4ad557f66fbcc452d3151dcd8ec989fc293e3f50c8bd8e67373006f05",
+    "HANResampling/Regression.lean": "6abba23e7e64975299b82abcef6c59d6f2b087aa6d7ded64d065974051354e09",
+    "HANResampling/PairsBootstrap.lean": "de2b834176e63deaf4deaa50602f4d33c1aae527465f17b1e796ffc1ba3d2fd8",
+    "HANResampling/Consistency.lean": "06a650559469d9d88b6efce2a677af9cacb084e0140635d776d5ef4557903d49",
+    "HANResampling/Intervals.lean": "0b46f6862238c18b1e199044252ab81addf81a0f7022ea7ca3d81d83c9e03449",
+    "HANResampling/Exercises.lean": "ca533cf9ae2e94e1aaad26a67007772898b275863622da928d2dd79e26e1a22b",
+    "HANResampling/Portmanteau.lean": "160f13ce90753cbd620a223c9f7dd18ee4d2492ffa36c4f9dbe584bd81e1da8b",
+    "HANResampling/Delta.lean": "ce65b4a18c80ed863c4311d2c59139851b30a6a949dc9f531fd0a7a5e282049a",
+    "HANResampling/PairsInference.lean": "fb88c9d8916ec78d59f1e0c4d70c85d977ee9725b830f3406eba95d06f7973c1",
+    "HANResampling/Quantiles.lean": "69fb2bd961eaea2d147450d1468bf3da635ae42c144cd4de7648a28cee9a911d",
+    "HANResampling/Variance.lean": "2e1268d2e325fe59778a2234e216ea07dd675958479ecaba0ddfc1f1ecc824cd",
+    "HANResampling/ExercisesB.lean": "f9481660bb476bdb045c3017b633920f7c2f3884ee76e1d473983d778c445070",
+    "HANResampling.lean": "a09cc2c8297a71cbec08a1b5dff3e0bdb8e24ebf59af7c89458dda85ff04580a",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "76f85203b7ca1bacd3eef727a34d95167bec004f82110d638de15385b9228da3",
+    "lake-manifest.json": "f7f88543a0e7106aa16e2d1bc1f6ea0c29e390d6f2b72618df6cc2e4c1187f6f",
+    "proof-manifest.json": "eae92278c2781a047fc68f43c49375f8a79d159442629a7911b97328638e1fc8",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "43cf5cae3cde7f4bcaf0cb71b17f2c84f124b39bd09ab727e9109c54b33a7844",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hansen Chapter 10: the jackknife, the nonparametric, pairs and wild bootstrap, bootstrap moments, the bootstrap CLT for the mean and for least squares, bootstrap variance, percentile and percentile-t intervals and bootstrap tests.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 10"
+}
