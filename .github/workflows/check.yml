@@ -29,6 +29,7 @@ jobs:
           - Hayashi/Cointegration
           - Hansen/ConditionalExpectation
           - Hansen/LeastSquaresAlgebra
+          - Hansen/LeastSquaresRegression
     defaults:
       run:
         working-directory: ${{ matrix.project }}

@@ -1,0 +1,1564 @@
+{
+  "checked_at_utc": "2026-12-02T13:02:48.591375+00:00",
+  "theorems": 122,
+  "module_theorems": {
+    "HANLeastSquaresRegression/Sampling.lean": 4,
+    "HANLeastSquaresRegression/GaussMarkov.lean": 23,
+    "HANLeastSquaresRegression/Moments.lean": 30,
+    "HANLeastSquaresRegression/CovarianceEstimation.lean": 20,
+    "HANLeastSquaresRegression/MeasuresOfFit.lean": 9,
+    "HANLeastSquaresRegression/Clustering.lean": 9,
+    "HANLeastSquaresRegression/Exercises.lean": 27
+  },
+  "audited_declarations": 152,
+  "declarations": [
+    {
+      "name": "Hansen.LeastSquaresRegression.Assumption41",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/Sampling.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.smp_assumption41_instance",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Sampling.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.IsUnbiasedEst",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/Sampling.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.smp_sample_mean",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Sampling.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.smp_dummy_undefined",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Sampling.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.smpBernoulli",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/Sampling.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.smp_dummy_instance",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Sampling.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_crossCov_mulVec_right",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_crossCov_comm",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_varMat_transpose",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_cr_bound",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.IsUnbiasedLR",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_linear_isUnbiasedLR",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_gls_isUnbiasedLR",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gmTrunc",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_coord_measurable",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_trunc_props",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_trunc_memLp",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_trunc_mul",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_coord_moments",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_tilt_identity",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_submodel_bound",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_trunc_tendsto",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_inv_scale",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.theorem_4_5",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.theorem_4_4",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_gls_attains",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_theorem_4_5_instance",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_14",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_printed_psi_unbounded",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gmCexPt",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gmCexWt",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gmCexLaw",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_cex_integral",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.gm_printed_bound_false",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/GaussMarkov.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.mom_second",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.mom_D_symm",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.mom_quadForm",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.mom_sq_linear",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.mom_XDX_sum",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_6",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.theorem_4_1",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_9",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.theorem_4_2",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.theorem_4_2_sum",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.theorem_4_2_homo",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_20_4_21",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_22",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_23_4_24",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.mom_gls_diag",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.mom_annMat_diag",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_25",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_26_4_27",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.mom_loo_moments",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.mom_loo_var_homo",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.stdResid",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_29",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_30",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_30_diag",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.mom_sigmaHat2_homo",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_31",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.sigmaBar2",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_32",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.mom_quad_var",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.theorem_4_6",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.mom_loo_msfe",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.theorem_4_6_loo",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.expMat",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.covSandwich",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.covHom",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.covIdeal",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.covHC0",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.covHC1",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.covHC2",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.covHC3",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.cov_gram_inv_transpose",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.cov_meat_quad",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.cov_meat_posSemidef",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.cov_sandwich_mono",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.cov_sandwich_apply",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.cov_expMat_sandwich",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.cov_sandwich_diag",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_35",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.cov_hom_mean",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.cov_ratio_k1",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.cov_kurtosis_ge_one",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.cov_sandwich_const",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.cov_ideal_unbiased",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_38_4_39",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_40",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_40_printed_false",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.cov_hc0_bias",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_41",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.cov_hc3_conservative",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.stdErr",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_42",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/CovarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.sparseX",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/MeasuresOfFit.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.sparse_sum_ne",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/MeasuresOfFit.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.sparse_gram",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/MeasuresOfFit.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.sparse_dummy",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/MeasuresOfFit.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.rbarSq",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/MeasuresOfFit.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.rbarSqPrinted",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/MeasuresOfFit.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.rtildeSq",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/MeasuresOfFit.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.fit_rbarSq",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/MeasuresOfFit.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.fit_rbarSq_printed_false",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/MeasuresOfFit.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.fit_rbarSq_printed_instance",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/MeasuresOfFit.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.fit_rtildeSq_intercept",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/MeasuresOfFit.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_20_var",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/MeasuresOfFit.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_20_tendsto",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/MeasuresOfFit.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.clRows",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/Clustering.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.clVec",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/Clustering.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_49",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Clustering.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.theorem_4_7",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Clustering.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_51",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Clustering.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_52",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Clustering.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_53",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Clustering.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_54",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Clustering.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.cl_omegaTilde_unbiased",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Clustering.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.clusterAdj",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/Clustering.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.cl_adj_singletons",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Clustering.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.clLooCoef",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/Clustering.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.clLooResid",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/Clustering.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_57_4_58",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Clustering.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.ex44X",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_4",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_5",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_6",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_7_ab",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_7_cd",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_7_e",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_9",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_10",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_11",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_14",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_15_ac",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_15_b",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_16",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_18",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_19",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_20",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.ex_tss_le",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_21",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_23",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.ex_triple_zero",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.ex_third_moment",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_2",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_13",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_1",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_17",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.ex422Law",
+      "kind": "def",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.ex422_integral",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.exercise_4_22",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.LeastSquaresRegression.Assumption41": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.smp_assumption41_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.IsUnbiasedEst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.smp_sample_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.smp_dummy_undefined": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.smpBernoulli": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.smp_dummy_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_crossCov_mulVec_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_crossCov_comm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_varMat_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_cr_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.IsUnbiasedLR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_linear_isUnbiasedLR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_gls_isUnbiasedLR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gmTrunc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_coord_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_trunc_props": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_trunc_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_trunc_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_coord_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_tilt_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_submodel_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_trunc_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_inv_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.theorem_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.theorem_4_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_gls_attains": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_theorem_4_5_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_printed_psi_unbounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gmCexPt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gmCexWt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gmCexLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_cex_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.gm_printed_bound_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.mom_second": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.mom_D_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.mom_quadForm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.mom_sq_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.mom_XDX_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.theorem_4_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.theorem_4_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.theorem_4_2_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.theorem_4_2_homo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_20_4_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_23_4_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.mom_gls_diag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.mom_annMat_diag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_26_4_27": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.mom_loo_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.mom_loo_var_homo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.stdResid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_29": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_30": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_30_diag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.mom_sigmaHat2_homo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_31": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.sigmaBar2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_32": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.mom_quad_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.theorem_4_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.mom_loo_msfe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.theorem_4_6_loo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.expMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.covSandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.covHom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.covIdeal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.covHC0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.covHC1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.covHC2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.covHC3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.cov_gram_inv_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.cov_meat_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.cov_meat_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.cov_sandwich_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.cov_sandwich_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.cov_expMat_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.cov_sandwich_diag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_35": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.cov_hom_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.cov_ratio_k1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.cov_kurtosis_ge_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.cov_sandwich_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.cov_ideal_unbiased": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_38_4_39": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_40": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_40_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.cov_hc0_bias": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_41": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.cov_hc3_conservative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.stdErr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_42": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.sparseX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.sparse_sum_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.sparse_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.sparse_dummy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.rbarSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.rbarSqPrinted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.rtildeSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.fit_rbarSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.fit_rbarSq_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.fit_rbarSq_printed_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.fit_rtildeSq_intercept": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_20_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_20_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.clRows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.clVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_49": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.theorem_4_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_51": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_52": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_53": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_54": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.cl_omegaTilde_unbiased": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.clusterAdj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.cl_adj_singletons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.clLooCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.clLooResid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_57_4_58": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.ex44X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_7_ab": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_7_cd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_7_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_15_ac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_15_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.ex_tss_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.ex_triple_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.ex_third_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.ex422Law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.ex422_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.exercise_4_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANLeastSquaresRegression/Sampling.lean": "0e5c45cf77f06ccc4a49a50dff5366d442521727db33aabecd4884784f3d9b26",
+    "HANLeastSquaresRegression/GaussMarkov.lean": "65cc30912badb4f9c00dc074f66cae40c9cd89dccca03d311bddd2d2b4d01b6c",
+    "HANLeastSquaresRegression/Moments.lean": "3fb1a09d282134227e1773f7c57ad4c228989a66386fa114369537bd7152d48d",
+    "HANLeastSquaresRegression/CovarianceEstimation.lean": "dd729f2dcf946f939676ca64ba022e95a365e527812b4d0899867dda4cd754cf",
+    "HANLeastSquaresRegression/MeasuresOfFit.lean": "1d5c8d82ae2df4ba4d1b4b2d80aeee8cb781a8ad422882aa3bd3f2ef49bc987e",
+    "HANLeastSquaresRegression/Clustering.lean": "9fa543a2575e5af3c1e46dca1ab63b9d7f859efe1c8e9213e8f7307f35996b4e",
+    "HANLeastSquaresRegression/Exercises.lean": "3304a6c81b134ad2e413e5f5be85de0b828de78f733f99f540c231bd695244e4",
+    "HANLeastSquaresRegression.lean": "9003ab3b7c83822c1e81f3206355b559abaac707855adfc38618452383d1bc6d",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "dc3a8e6548b7bf1a95cab74bfd14c1e2b17da66c51bd34ee2f31bce182660d70",
+    "lake-manifest.json": "182182c2fbcfca461e8c47eb0a5b881000a6871ddd74b8c8c9b899a4fbdca74e",
+    "proof-manifest.json": "3fc6eee124414f15b7be77e028fea6c4507a217d07263bba6f035b6cd59e7cd5",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "e57d6ab371f46af653058d481f9fbd6abe5aba58d5043c44be1bbc7d8cb25f2a",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hansen Chapter 4: finite-sample moments of least squares, Hansen's Gauss-Markov and Aitken theorems without linearity, GLS, variance estimators, heteroskedasticity-robust and cluster-robust covariance matrices.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 4"
+}
