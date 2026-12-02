@@ -1,0 +1,1724 @@
+{
+  "checked_at_utc": "2026-12-02T15:10:51.301473+00:00",
+  "theorems": 129,
+  "module_theorems": {
+    "HANRestrictedEstimation/CLS.lean": 25,
+    "HANRestrictedEstimation/FiniteSample.lean": 18,
+    "HANRestrictedEstimation/MinimumDistance.lean": 33,
+    "HANRestrictedEstimation/Asymptotics.lean": 28,
+    "HANRestrictedEstimation/Nonlinear.lean": 9,
+    "HANRestrictedEstimation/Instances.lean": 9,
+    "HANRestrictedEstimation/Exercises.lean": 7
+  },
+  "audited_declarations": 168,
+  "declarations": [
+    {
+      "name": "Hansen.RestrictedEstimation.clsCoef",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.clsLambda",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_4",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_posDef",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_det_ne_zero",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_W_eq",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_3",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_6_8_7",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_8",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_lambda_eq",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_inv_smul",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_weight_smul",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_9",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_5",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_gram_mul_det",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_substitution",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_fromRows_mulVec",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exclR",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_exclR_mulVec",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_exclR_injective",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_13",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_1",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exclR\u2081",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_2",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.sumR",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_3",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.colMat",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_ols_colMat",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_4_a",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.ratioR",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_22_a",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_22_ratio_no_min",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/CLS.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.clsA",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.clsM",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.clsL",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.clsS2",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.clsV0",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.clsT",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_inv_gram_transpose",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_clsA_transpose",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_clsA_gram",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_clsA_gram_inv",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_clsL_mul_transpose",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.theorem_8_1",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_affine",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.theorem_8_2",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.theorem_8_3",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_17",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.theorem_8_4",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_18",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_clsL_mul_clsM",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_rank_clsM",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_card_le",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.theorem_8_5",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_vzero_excluded",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.cls_indep_diff",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.mdJ",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.mdCoef",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.mdLambda",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.mdP",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.mdV",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.emdV",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_inv_transpose",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_lam_transpose",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_RWR_posDef",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_RWiR_posDef",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_constraint",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_sub",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_sub_pseudo",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_decomp",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_23",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_22",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_21",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_10",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_24",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_emdV_transpose",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_emdV_R",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_14",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_27",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_diff_eq",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_28",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_emd_le",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_sandwich",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.sec_8_16_blocks",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.sec_8_16_printed_false",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_37_alg",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_38_argmin",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_exclR_RVR",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_exclR_VR",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_30",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_31",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_4_b",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exclR2",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_32_8_34",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.diffR",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_inv_add_inv",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_18_a",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/MinimumDistance.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.mdE",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.Assumption81",
+      "kind": "structure",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.Assumption81.mk",
+      "kind": "constructor",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.Assumption81.rank",
+      "kind": "projection",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.Assumption81.constraint",
+      "kind": "projection",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.Assumption82",
+      "kind": "structure",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.Assumption82.mk",
+      "kind": "constructor",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.Assumption82.plim",
+      "kind": "projection",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.Assumption82.posDef",
+      "kind": "projection",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.Assumption82.meas",
+      "kind": "projection",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.asy_mulVecE_smul",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.asy_mdE_sub",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.asy_mdE_sqrt",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.asy_continuousAt_mul",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.asy_continuousAt_mdM",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.asy_continuousAt_mdP",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.asy_measurable_mdP",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_consistent",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.md_asymptotic",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.theorem_8_6",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.theorem_8_7",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.asy_assumption82_sxx",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.theorem_8_8",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_25",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.asy_assumption82_emd",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.theorem_8_9",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_37",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.asy_plim_mulVecE_const",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_38",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_40",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.asy_continuousAt_emdV",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_35",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.sec_8_7_consistent",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.sec_8_15_half_normal",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.asy_measurable_mdM",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.asy_local_decomp",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_43",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.eq_8_43_printed_false",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.nl_quad_dev",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.nl_prob_eq_zero",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.nl_consistent",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.Assumption83",
+      "kind": "structure",
+      "module": "HANRestrictedEstimation/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.Assumption83.mk",
+      "kind": "constructor",
+      "module": "HANRestrictedEstimation/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.Assumption83.zero",
+      "kind": "projection",
+      "module": "HANRestrictedEstimation/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.Assumption83.diff",
+      "kind": "projection",
+      "module": "HANRestrictedEstimation/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.Assumption83.cont",
+      "kind": "projection",
+      "module": "HANRestrictedEstimation/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.Assumption83.rank",
+      "kind": "projection",
+      "module": "HANRestrictedEstimation/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.nl_fderiv_quad",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.nl_plim_det",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.nl_prob_not_mem_ball",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.theorem_8_10",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.theorem_8_10_ols",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.sec_8_15_boundary",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.instX",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/Instances.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.inst_gram",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Instances.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.inst_gram_inv",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Instances.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.inst_gram_det",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Instances.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.inst_exclR2_rank",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Instances.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.inst_gaussian_vzero",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Instances.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.inst_gaussian_model",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Instances.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.inst_assumption82_const",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Instances.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.inst_asymptotic",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Instances.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.instDr",
+      "kind": "def",
+      "module": "HANRestrictedEstimation/Instances.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.inst_theorem_8_10",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Instances.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_18_b",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_20_b",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_20_c",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_20_e",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_20_f",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_21_a",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_22_b",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.RestrictedEstimation.clsCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.clsLambda": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_det_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_W_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_6_8_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_lambda_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_inv_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_weight_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_gram_mul_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_substitution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_fromRows_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exclR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_exclR_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_exclR_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exclR\u2081": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.sumR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.colMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_ols_colMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_4_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.ratioR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_22_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_22_ratio_no_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.clsA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.clsM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.clsL": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.clsS2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.clsV0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.clsT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_inv_gram_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_clsA_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_clsA_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_clsA_gram_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_clsL_mul_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.theorem_8_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.theorem_8_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.theorem_8_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.theorem_8_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_clsL_mul_clsM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_rank_clsM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_card_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.theorem_8_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_vzero_excluded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.cls_indep_diff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.mdJ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.mdCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.mdLambda": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.mdP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.mdV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.emdV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_inv_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_lam_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_RWR_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_RWiR_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_constraint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_sub_pseudo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_emdV_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_emdV_R": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_27": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_diff_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_28": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_emd_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.sec_8_16_blocks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.sec_8_16_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_37_alg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_38_argmin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_exclR_RVR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_exclR_VR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_30": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_31": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_4_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exclR2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_32_8_34": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.diffR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_inv_add_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_18_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.mdE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.Assumption81": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.Assumption81.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.Assumption81.rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.Assumption81.constraint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.Assumption82": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.Assumption82.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.Assumption82.plim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.Assumption82.posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.Assumption82.meas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.asy_mulVecE_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.asy_mdE_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.asy_mdE_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.asy_continuousAt_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.asy_continuousAt_mdM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.asy_continuousAt_mdP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.asy_measurable_mdP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.md_asymptotic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.theorem_8_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.theorem_8_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.asy_assumption82_sxx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.theorem_8_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.asy_assumption82_emd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.theorem_8_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_37": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.asy_plim_mulVecE_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_38": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_40": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.asy_continuousAt_emdV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_35": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.sec_8_7_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.sec_8_15_half_normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.asy_measurable_mdM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.asy_local_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_43": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.eq_8_43_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.nl_quad_dev": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.nl_prob_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.nl_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.Assumption83": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.Assumption83.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.Assumption83.zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.Assumption83.diff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.Assumption83.cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.Assumption83.rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.nl_fderiv_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.nl_plim_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.nl_prob_not_mem_ball": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.theorem_8_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.theorem_8_10_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.sec_8_15_boundary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.instX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.inst_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.inst_gram_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.inst_gram_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.inst_exclR2_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.inst_gaussian_vzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.inst_gaussian_model": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.inst_assumption82_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.inst_asymptotic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.instDr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.inst_theorem_8_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_18_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_20_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_20_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_20_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_20_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_21_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_22_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANRestrictedEstimation/CLS.lean": "f08f2b293f91f0a32d2a9a72326494daf5c1e22d1536be3cab180327643d355b",
+    "HANRestrictedEstimation/FiniteSample.lean": "1cd6a688604cb8c60949ff2bce1076488ee90025e4c84e618f35696f2a7a99b7",
+    "HANRestrictedEstimation/MinimumDistance.lean": "b9af66c021c6621afd763a552566272481b63d383f1650332dbb20352cc57e78",
+    "HANRestrictedEstimation/Asymptotics.lean": "becc4e2ad04ffd7eb4e245eb1a6c397f9253205b6160cfcdb7027986d9d92b88",
+    "HANRestrictedEstimation/Nonlinear.lean": "5ff3d0c1fbf1ca10eb5cde46cc25ee643aa928f7ef28d3947f7ea3ce145675e5",
+    "HANRestrictedEstimation/Instances.lean": "99ea5230fb703c52db67f886bfcb92d5e95d31c2ad175d5d89b3a9b0c1f2757b",
+    "HANRestrictedEstimation/Exercises.lean": "f12b3eb7f772c8b959a144d66223c516d6305556ac44a4d2db3a3c4ad0da967c",
+    "HANRestrictedEstimation.lean": "680c57ce0426d79275d9e67b517fe62a2dc025a8199584f0265f099281d5b964",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "9a0dd6d41862a7db25336d063a8573bd76b2bb7597b1de1b0d20187d3615d124",
+    "lake-manifest.json": "f5f8c34fe533ec8766982fd78e292a698feb3f1454d0d25b9fe4c2482e56a315",
+    "proof-manifest.json": "36c1dcc08717bbfe1b79140474b33969c4c7d13eeb31818a2d09579b91fe2cd5",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "9509046b3b49153f429da77864c4d463a94b6b5342b8abec735eb4b7294a61e2",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hansen Chapter 8: constrained least squares, minimum distance and efficient minimum distance estimation, the Hausman equality, misspecification, nonlinear and inequality restrictions.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 8"
+}

@@ -1,0 +1,23 @@
+{
+  "library": "HANRestrictedEstimation",
+  "modules": [
+    "HANRestrictedEstimation/CLS.lean",
+    "HANRestrictedEstimation/FiniteSample.lean",
+    "HANRestrictedEstimation/MinimumDistance.lean",
+    "HANRestrictedEstimation/Asymptotics.lean",
+    "HANRestrictedEstimation/Nonlinear.lean",
+    "HANRestrictedEstimation/Instances.lean",
+    "HANRestrictedEstimation/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANRestrictedEstimation/CLS.lean": 25,
+    "HANRestrictedEstimation/FiniteSample.lean": 18,
+    "HANRestrictedEstimation/MinimumDistance.lean": 33,
+    "HANRestrictedEstimation/Asymptotics.lean": 28,
+    "HANRestrictedEstimation/Nonlinear.lean": 9,
+    "HANRestrictedEstimation/Instances.lean": 9,
+    "HANRestrictedEstimation/Exercises.lean": 7
+  },
+  "scope": "Hansen Chapter 8: constrained least squares, minimum distance and efficient minimum distance estimation, the Hausman equality, misspecification, nonlinear and inequality restrictions.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 8"
+}

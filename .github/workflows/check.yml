@@ -32,6 +32,7 @@ jobs:
           - Hansen/LeastSquaresRegression
           - Hansen/NormalRegression
           - Hansen/AsymptoticLeastSquares
+          - Hansen/RestrictedEstimation
     defaults:
       run:
         working-directory: ${{ matrix.project }}
