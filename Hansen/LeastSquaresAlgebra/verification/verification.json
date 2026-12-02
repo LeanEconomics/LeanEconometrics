@@ -1,0 +1,1430 @@
+{
+  "checked_at_utc": "2026-12-02T12:05:09.318307+00:00",
+  "theorems": 117,
+  "module_theorems": {
+    "HANLeastSquaresAlgebra/Moments.lean": 24,
+    "HANLeastSquaresAlgebra/Residuals.lean": 29,
+    "HANLeastSquaresAlgebra/Partitioned.lean": 11,
+    "HANLeastSquaresAlgebra/Leverage.lean": 23,
+    "HANLeastSquaresAlgebra/Exercises.lean": 30
+  },
+  "audited_declarations": 139,
+  "declarations": [
+    {
+      "name": "Hansen.LeastSquaresAlgebra.Assumption31",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_assumption31_instance",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.empMeasure",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_integral_emp",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_5",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.momentEst",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_momentEst_eq_integral",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_variance_plugin",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.sse",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.sHat",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_sse_eq_ssr",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_6",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.IsLSEstimator",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_isLSEstimator_iff_sse",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_sse_one",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_quadratic_min",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_7",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_8",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_sse_expand",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_10",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_hessian_posSemidef",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_gram_invertible_iff_posDef",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_qXX_emp",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_qXY_emp",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_11_moment",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.theorem_3_1",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_assumption21_emp",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_theorem_3_1_projection",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_table_3_1_sums",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.mom_table_3_1_coef",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Moments.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_15",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_16",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_17",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.colMeans",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.res_sum_sub_colMeans",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.res_sum_sub_mean",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.res_intercept",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_18",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.theorem_3_2",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.res_projMat_mul_range",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.res_projMat_fitted",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.res_projMat_oneCol",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.theorem_3_3",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.res_theorem_3_3_part4",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.theorem_3_3_printed_false_rank",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.theorem_3_3_part4_printed_false",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_21",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_22",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_23",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.res_annMat_oneCol",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_24",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.sigmaTilde2",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.sigmaHat2",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.res_sigmaHat2_sum",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_28",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.res_sigmaTilde2_sub_sigmaHat2",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_29",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_30",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.res_anova",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.res_anova_centred",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.res_rsq_two_forms",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.res_projection_closest",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Residuals.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.prt_gram_blocks",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.prt_swap_det",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.prt_ols_swap",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_32",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.prt_coef_inr",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.theorem_3_4",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_34",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.prt_inv_smul",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.prt_schur",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_39",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.theorem_3_5",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.lev_leverage_eq_sum_sq",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.lev_sum_projMat_col",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.theorem_3_6",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.hBar",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.lev_hBar_bounds",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.lev_balanced",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.lev_single_dummy",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.looCoef",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.looResid",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.lev_loo_moments",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_42",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.lev_det_loo",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.lev_loo_rank_iff",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.theorem_3_7",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.theorem_3_7_printed_false",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_45",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.looSigma2",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_46",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_48",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.lev_fitted_sub_loo",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.lev_influence",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.eq_3_50_3_51",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.lev_collinear_iff",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.lev_collinear_repeated",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.lev_dummy_sq",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.lev_collinear_zero_col",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.lev_collinear_wide",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Leverage.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_1",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_2",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_3",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_4",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_5",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_6",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_7",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_8",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_9",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_10",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_11",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.ex312X52",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.ex312X53",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.ex312X54",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.ex312C",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.ex312_det53",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.ex312_det54",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_12",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.groupMeans",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.groupDemean",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_13_a",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_13_bc",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_14",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.sampleCorr",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_15",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_16",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_17",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_18",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_19",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.ex_projMat_apply",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_20",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.ex321X",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_21",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_22",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_22_counterexample",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exC",
+      "kind": "def",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_23",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_24",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresAlgebra.exercise_3_25",
+      "kind": "theorem",
+      "module": "HANLeastSquaresAlgebra/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.LeastSquaresAlgebra.Assumption31": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_assumption31_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.empMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_integral_emp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.momentEst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_momentEst_eq_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_variance_plugin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.sse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.sHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_sse_eq_ssr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.IsLSEstimator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_isLSEstimator_iff_sse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_sse_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_quadratic_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_sse_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_hessian_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_gram_invertible_iff_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_qXX_emp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_qXY_emp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_11_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.theorem_3_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_assumption21_emp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_theorem_3_1_projection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_table_3_1_sums": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.mom_table_3_1_coef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.colMeans": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.res_sum_sub_colMeans": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.res_sum_sub_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.res_intercept": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.theorem_3_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.res_projMat_mul_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.res_projMat_fitted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.res_projMat_oneCol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.theorem_3_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.res_theorem_3_3_part4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.theorem_3_3_printed_false_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.theorem_3_3_part4_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.res_annMat_oneCol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.sigmaTilde2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.sigmaHat2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.res_sigmaHat2_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_28": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.res_sigmaTilde2_sub_sigmaHat2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_29": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_30": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.res_anova": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.res_anova_centred": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.res_rsq_two_forms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.res_projection_closest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.prt_gram_blocks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.prt_swap_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.prt_ols_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_32": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.prt_coef_inr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.theorem_3_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_34": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.prt_inv_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.prt_schur": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_39": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.theorem_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.lev_leverage_eq_sum_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.lev_sum_projMat_col": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.theorem_3_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.hBar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.lev_hBar_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.lev_balanced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.lev_single_dummy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.looCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.looResid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.lev_loo_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_42": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.lev_det_loo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.lev_loo_rank_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.theorem_3_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.theorem_3_7_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_45": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.looSigma2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_46": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_48": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.lev_fitted_sub_loo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.lev_influence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.eq_3_50_3_51": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.lev_collinear_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.lev_collinear_repeated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.lev_dummy_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.lev_collinear_zero_col": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.lev_collinear_wide": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.ex312X52": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.ex312X53": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.ex312X54": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.ex312C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.ex312_det53": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.ex312_det54": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.groupMeans": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.groupDemean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_13_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_13_bc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.sampleCorr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.ex_projMat_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.ex321X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_22_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresAlgebra.exercise_3_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANLeastSquaresAlgebra/Moments.lean": "4a2aa04851bde291c0058c6941eb34d8a4f686878ae4e71607c0dbed9a4df1c3",
+    "HANLeastSquaresAlgebra/Residuals.lean": "09110b48d18a53132dadd39003038fc32a247511768673d1d844c8afee8a72df",
+    "HANLeastSquaresAlgebra/Partitioned.lean": "cfab7d41c10699ea4e686b30695f261069f5bff8ed42882cf9803c769a841bc9",
+    "HANLeastSquaresAlgebra/Leverage.lean": "2822df864393d579b1bd017f7e683275d60343c4a258a074557de725fc14ca4e",
+    "HANLeastSquaresAlgebra/Exercises.lean": "824b865037d5ac7b3ef44fe2f3e946a53e58ed15fb5052444da35b4851809de9",
+    "HANLeastSquaresAlgebra.lean": "725e60554c2ba7bd5538889dd19d1540f4176fc8e3272f1928f1e35c1b0202e0",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "1f0adc24cbf6a0ce34fcdcafdc4653c17715046995c6275821ba10fb8b199996",
+    "lake-manifest.json": "9e7a9fc01d7ecd1e3ee0269dbbfcfe0e0d44ff70c5369fb7fb9d88af1ea43360",
+    "proof-manifest.json": "84282fa01d7bfa2603f7c5c534ed3fe6cd5ec38e5957fe19643757cf2bd13d8f",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "baa319a91aa7f8e0e4760a98004ba0f4202f83cba555a3cccde9463caf0e7b54",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hansen Chapter 3: the algebra of least squares: the OLS estimator, projection and annihilator matrices, R-squared, partitioned regression and Frisch-Waugh-Lovell, leverage, leave-one-out regression and influential observations.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 3"
+}

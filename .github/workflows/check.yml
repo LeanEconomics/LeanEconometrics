@@ -28,6 +28,7 @@ jobs:
           - Hayashi/UnitRoots
           - Hayashi/Cointegration
           - Hansen/ConditionalExpectation
+          - Hansen/LeastSquaresAlgebra
     defaults:
       run:
         working-directory: ${{ matrix.project }}

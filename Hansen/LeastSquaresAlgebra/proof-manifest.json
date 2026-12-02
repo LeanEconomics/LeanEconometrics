@@ -1,0 +1,19 @@
+{
+  "library": "HANLeastSquaresAlgebra",
+  "modules": [
+    "HANLeastSquaresAlgebra/Moments.lean",
+    "HANLeastSquaresAlgebra/Residuals.lean",
+    "HANLeastSquaresAlgebra/Partitioned.lean",
+    "HANLeastSquaresAlgebra/Leverage.lean",
+    "HANLeastSquaresAlgebra/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANLeastSquaresAlgebra/Moments.lean": 24,
+    "HANLeastSquaresAlgebra/Residuals.lean": 29,
+    "HANLeastSquaresAlgebra/Partitioned.lean": 11,
+    "HANLeastSquaresAlgebra/Leverage.lean": 23,
+    "HANLeastSquaresAlgebra/Exercises.lean": 30
+  },
+  "scope": "Hansen Chapter 3: the algebra of least squares: the OLS estimator, projection and annihilator matrices, R-squared, partitioned regression and Frisch-Waugh-Lovell, leverage, leave-one-out regression and influential observations.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 3"
+}

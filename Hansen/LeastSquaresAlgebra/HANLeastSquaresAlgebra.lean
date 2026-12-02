@@ -1,0 +1,5 @@
+import HANLeastSquaresAlgebra.Moments
+import HANLeastSquaresAlgebra.Residuals
+import HANLeastSquaresAlgebra.Partitioned
+import HANLeastSquaresAlgebra.Leverage
+import HANLeastSquaresAlgebra.Exercises
