@@ -1,0 +1,27 @@
+{
+  "library": "HAYCointegration",
+  "modules": [
+    "HAYCointegration/LagSeries.lean",
+    "HAYCointegration/CointRank.lean",
+    "HAYCointegration/BNVector.lean",
+    "HAYCointegration/Granger.lean",
+    "HAYCointegration/VAR.lean",
+    "HAYCointegration/Examples.lean",
+    "HAYCointegration/ReviewQuestions.lean",
+    "HAYCointegration/Johansen.lean",
+    "HAYCointegration/DOLS.lean"
+  ],
+  "theorem_counts": {
+    "HAYCointegration/LagSeries.lean": 43,
+    "HAYCointegration/CointRank.lean": 16,
+    "HAYCointegration/BNVector.lean": 8,
+    "HAYCointegration/Granger.lean": 18,
+    "HAYCointegration/VAR.lean": 18,
+    "HAYCointegration/Examples.lean": 12,
+    "HAYCointegration/ReviewQuestions.lean": 12,
+    "HAYCointegration/Johansen.lean": 4,
+    "HAYCointegration/DOLS.lean": 8
+  },
+  "scope": "Hayashi Chapter 10: vector I(1) systems, the multivariate Beveridge-Nelson decomposition, cointegration rank, triangular, VAR and VECM representations, the Granger representation theorem (proved), Johansen's likelihood algebra, and the projection algebra of dynamic OLS.",
+  "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 10"
+}

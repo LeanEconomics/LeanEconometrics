@@ -26,6 +26,7 @@ jobs:
           - Hayashi/ExtremumEstimators
           - Hayashi/MaximumLikelihoodExamples
           - Hayashi/UnitRoots
+          - Hayashi/Cointegration
     defaults:
       run:
         working-directory: ${{ matrix.project }}

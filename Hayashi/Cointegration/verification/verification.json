@@ -1,0 +1,1677 @@
+{
+  "checked_at_utc": "2026-12-02T10:40:23.405039+00:00",
+  "theorems": 139,
+  "module_theorems": {
+    "HAYCointegration/LagSeries.lean": 43,
+    "HAYCointegration/CointRank.lean": 16,
+    "HAYCointegration/BNVector.lean": 8,
+    "HAYCointegration/Granger.lean": 18,
+    "HAYCointegration/VAR.lean": 18,
+    "HAYCointegration/Examples.lean": 12,
+    "HAYCointegration/ReviewQuestions.lean": 12,
+    "HAYCointegration/Johansen.lean": 4,
+    "HAYCointegration/DOLS.lean": 8
+  },
+  "audited_declarations": 163,
+  "declarations": [
+    {
+      "name": "Hayashi.Cointegration.SerGeom",
+      "kind": "def",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.serGeom_add",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.serGeom_neg",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.serGeom_sub",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.serGeom_mul",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.serGeom_C",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.serGeom_zero",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.serGeom_one",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.serGeom_X",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.serGeom_sum",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.serGeom_pow",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.serGeom_coe",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.serGeom_oneSummable",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.serGeom_abs",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.serGeom_inv_poly",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.ser_tsum_mul",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.ser_abs_mul",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.ser_tsum_one_sub_X",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.ser_tsum_C",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagCoeff",
+      "kind": "def",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.LagAbsSummable",
+      "kind": "def",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.LagOneSummable",
+      "kind": "def",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.LagGeom",
+      "kind": "def",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagOne",
+      "kind": "def",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagOne_apply",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagOneSummable_abs",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagGeom_oneSummable",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagGeom_abs",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagGeom_add",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagGeom_sub",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagGeom_smul",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagGeom_mul",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagGeom_map_coe",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagGeom_const",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagGeom_one",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagOne_mul",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagAbs_mul",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagAbs_add",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagAbs_const",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagOne_add",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagOne_const",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagOne_one",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagOne_one_sub_X_smul",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagBN",
+      "kind": "def",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagBN_coeff",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_1_14",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagBN_abs",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lag_eval_zero",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lag_cancel_one_sub_X",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lag_bn_identity",
+      "kind": "theorem",
+      "module": "HAYCointegration/LagSeries.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.leftKer",
+      "kind": "def",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.mem_leftKer",
+      "kind": "theorem",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.coint_rank_add_leftKer",
+      "kind": "theorem",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.IsCointVec",
+      "kind": "def",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.cointRank",
+      "kind": "def",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_1_22",
+      "kind": "theorem",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.coint_rank_lt",
+      "kind": "theorem",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.coint_not_iff_det",
+      "kind": "theorem",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.coint_lrv_posDef_iff",
+      "kind": "theorem",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.coint_not_iff_lrv_posDef",
+      "kind": "theorem",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.coint_lrv_diag_pos",
+      "kind": "theorem",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.coint_sub_not_iff",
+      "kind": "theorem",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.coint_sub_lrv_posDef_iff",
+      "kind": "theorem",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.coint_rest_iff",
+      "kind": "theorem",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_1_25",
+      "kind": "theorem",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_1_25_mem",
+      "kind": "theorem",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.review_10_1_4",
+      "kind": "theorem",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.review_10_1_5",
+      "kind": "theorem",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_2_6",
+      "kind": "theorem",
+      "module": "HAYCointegration/CointRank.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.vmaPath",
+      "kind": "def",
+      "module": "HAYCointegration/BNVector.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.bnv_coord_stationary",
+      "kind": "theorem",
+      "module": "HAYCointegration/BNVector.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_1_15",
+      "kind": "theorem",
+      "module": "HAYCointegration/BNVector.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_1_16",
+      "kind": "theorem",
+      "module": "HAYCointegration/BNVector.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_1_19",
+      "kind": "theorem",
+      "module": "HAYCointegration/BNVector.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_1_21",
+      "kind": "theorem",
+      "module": "HAYCointegration/BNVector.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_1_24",
+      "kind": "theorem",
+      "module": "HAYCointegration/BNVector.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_2_8",
+      "kind": "theorem",
+      "module": "HAYCointegration/BNVector.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.coint_gamma_unique",
+      "kind": "theorem",
+      "module": "HAYCointegration/BNVector.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.gr_det_ne_zero_of_rank",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.gr_gram_det",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.gr_gram_inv_mul",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.gr_rows_inv",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.gr_map_C_eval",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.gr_map_C_ev",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.ser_tsum_coe",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.lagOne_map_coe",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.grN",
+      "kind": "def",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.grD",
+      "kind": "def",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.grDt",
+      "kind": "def",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.gr_D_mul_Dt",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.gr_factor",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.gr_cols_inv",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.gr_map_smul_one",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.gr_eval_one",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.gr_poly_identity",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.gr_N_coeff_zero",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.gr_N_one_det",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.gr_N_roots",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.granger_representation",
+      "kind": "theorem",
+      "module": "HAYCointegration/Granger.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.vecm_telescope",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.varLag",
+      "kind": "def",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.varOne",
+      "kind": "def",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.vecmZeta",
+      "kind": "def",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.vecmLag",
+      "kind": "def",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.vecm_identity",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_2_22",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_2_25",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_2_13",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_2_27",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.vecm_delta_star",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.var_lag_decomp",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_2_18",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_2_20",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_2_21",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_2_21_nonunique",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_2_21_coint",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.varLag_eval",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.varLag_eval_complex",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.vecmLag_eval_one",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.granger_var",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_1_26",
+      "kind": "theorem",
+      "module": "HAYCointegration/VAR.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.exPsi1",
+      "kind": "def",
+      "module": "HAYCointegration/Examples.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.exPsiPoly",
+      "kind": "def",
+      "module": "HAYCointegration/Examples.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.exPsi",
+      "kind": "def",
+      "module": "HAYCointegration/Examples.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.example_10_1",
+      "kind": "theorem",
+      "module": "HAYCointegration/Examples.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.exPsi_coeff",
+      "kind": "theorem",
+      "module": "HAYCointegration/Examples.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.example_10_2_alpha",
+      "kind": "theorem",
+      "module": "HAYCointegration/Examples.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.example_10_2_levels",
+      "kind": "theorem",
+      "module": "HAYCointegration/Examples.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.example_10_2_trend",
+      "kind": "theorem",
+      "module": "HAYCointegration/Examples.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.example_10_2_coint",
+      "kind": "theorem",
+      "module": "HAYCointegration/Examples.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.example_10_2_rank",
+      "kind": "theorem",
+      "module": "HAYCointegration/Examples.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.example_10_3",
+      "kind": "theorem",
+      "module": "HAYCointegration/Examples.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.exPhi1",
+      "kind": "def",
+      "module": "HAYCointegration/Examples.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.example_10_4",
+      "kind": "theorem",
+      "module": "HAYCointegration/Examples.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.example_10_4_vecm",
+      "kind": "theorem",
+      "module": "HAYCointegration/Examples.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.ex_rank_col",
+      "kind": "theorem",
+      "module": "HAYCointegration/Examples.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.example_10_4_granger",
+      "kind": "theorem",
+      "module": "HAYCointegration/Examples.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.review_10_1_1",
+      "kind": "theorem",
+      "module": "HAYCointegration/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.review_10_1_2",
+      "kind": "theorem",
+      "module": "HAYCointegration/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.review_10_2_1_a",
+      "kind": "theorem",
+      "module": "HAYCointegration/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.review_10_2_1_b",
+      "kind": "theorem",
+      "module": "HAYCointegration/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.review_10_2_1_c",
+      "kind": "theorem",
+      "module": "HAYCointegration/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.review_10_2_2",
+      "kind": "theorem",
+      "module": "HAYCointegration/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.review_10_2_3",
+      "kind": "theorem",
+      "module": "HAYCointegration/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.review_10_2_3_counterexample",
+      "kind": "theorem",
+      "module": "HAYCointegration/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.rq4Phi",
+      "kind": "def",
+      "module": "HAYCointegration/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.review_10_2_4_det",
+      "kind": "theorem",
+      "module": "HAYCointegration/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.review_10_2_4_roots",
+      "kind": "theorem",
+      "module": "HAYCointegration/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.review_10_2_4_rho_zero",
+      "kind": "theorem",
+      "module": "HAYCointegration/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.review_10_2_4_not_I1",
+      "kind": "theorem",
+      "module": "HAYCointegration/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.johansenQ",
+      "kind": "def",
+      "module": "HAYCointegration/Johansen.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_2_36",
+      "kind": "theorem",
+      "module": "HAYCointegration/Johansen.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_2_37",
+      "kind": "theorem",
+      "module": "HAYCointegration/Johansen.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_2_35_recover",
+      "kind": "theorem",
+      "module": "HAYCointegration/Johansen.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_2_35_reduced",
+      "kind": "theorem",
+      "module": "HAYCointegration/Johansen.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.dols_integrable_mul",
+      "kind": "theorem",
+      "module": "HAYCointegration/DOLS.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_4_7",
+      "kind": "theorem",
+      "module": "HAYCointegration/DOLS.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_4_3",
+      "kind": "theorem",
+      "module": "HAYCointegration/DOLS.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_4_4",
+      "kind": "theorem",
+      "module": "HAYCointegration/DOLS.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_4_5",
+      "kind": "theorem",
+      "module": "HAYCointegration/DOLS.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_4_6",
+      "kind": "theorem",
+      "module": "HAYCointegration/DOLS.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_4_11",
+      "kind": "theorem",
+      "module": "HAYCointegration/DOLS.lean"
+    },
+    {
+      "name": "Hayashi.Cointegration.eq_10_4_15",
+      "kind": "theorem",
+      "module": "HAYCointegration/DOLS.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hayashi.Cointegration.SerGeom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.serGeom_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.serGeom_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.serGeom_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.serGeom_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.serGeom_C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.serGeom_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.serGeom_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.serGeom_X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.serGeom_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.serGeom_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.serGeom_coe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.serGeom_oneSummable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.serGeom_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.serGeom_inv_poly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.ser_tsum_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.ser_abs_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.ser_tsum_one_sub_X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.ser_tsum_C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagCoeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.LagAbsSummable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.LagOneSummable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.LagGeom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagOne_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagOneSummable_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagGeom_oneSummable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagGeom_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagGeom_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagGeom_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagGeom_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagGeom_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagGeom_map_coe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagGeom_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagGeom_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagOne_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagAbs_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagAbs_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagAbs_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagOne_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagOne_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagOne_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagOne_one_sub_X_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagBN": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagBN_coeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_1_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagBN_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lag_eval_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lag_cancel_one_sub_X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lag_bn_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.leftKer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.mem_leftKer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.coint_rank_add_leftKer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.IsCointVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.cointRank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_1_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.coint_rank_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.coint_not_iff_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.coint_lrv_posDef_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.coint_not_iff_lrv_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.coint_lrv_diag_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.coint_sub_not_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.coint_sub_lrv_posDef_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.coint_rest_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_1_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_1_25_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.review_10_1_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.review_10_1_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_2_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.vmaPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.bnv_coord_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_1_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_1_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_1_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_1_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_1_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_2_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.coint_gamma_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.gr_det_ne_zero_of_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.gr_gram_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.gr_gram_inv_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.gr_rows_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.gr_map_C_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.gr_map_C_ev": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.ser_tsum_coe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.lagOne_map_coe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.grN": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.grD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.grDt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.gr_D_mul_Dt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.gr_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.gr_cols_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.gr_map_smul_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.gr_eval_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.gr_poly_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.gr_N_coeff_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.gr_N_one_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.gr_N_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.granger_representation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.vecm_telescope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.varLag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.varOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.vecmZeta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.vecmLag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.vecm_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_2_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_2_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_2_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_2_27": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.vecm_delta_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.var_lag_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_2_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_2_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_2_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_2_21_nonunique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_2_21_coint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.varLag_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.varLag_eval_complex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.vecmLag_eval_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.granger_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_1_26": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.exPsi1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.exPsiPoly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.exPsi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.example_10_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.exPsi_coeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.example_10_2_alpha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.example_10_2_levels": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.example_10_2_trend": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.example_10_2_coint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.example_10_2_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.example_10_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.exPhi1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.example_10_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.example_10_4_vecm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.ex_rank_col": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.example_10_4_granger": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.review_10_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.review_10_1_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.review_10_2_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.review_10_2_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.review_10_2_1_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.review_10_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.review_10_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.review_10_2_3_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.rq4Phi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.review_10_2_4_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.review_10_2_4_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.review_10_2_4_rho_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.review_10_2_4_not_I1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.johansenQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_2_36": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_2_37": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_2_35_recover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_2_35_reduced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.dols_integrable_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_4_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_4_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_4_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_4_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_4_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.Cointegration.eq_10_4_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HAYCointegration/LagSeries.lean": "ba4312c97a118b6c3a802a9553d4f02320f3dede2d9ca899b67b06e74e8b0bcc",
+    "HAYCointegration/CointRank.lean": "1938b944e5f23177ed7b4bccc342f1ca58d567aa293180e62d4b8b57092a2d81",
+    "HAYCointegration/BNVector.lean": "fd6580cc98e4fd93ffa5a5cdb38987a0c23004eab4d1712ad5fa434b663acac4",
+    "HAYCointegration/Granger.lean": "4711283441d5f590c58f3a877976943382bad69165f229489ea28a3d0695d91a",
+    "HAYCointegration/VAR.lean": "acbe88479d918c98a88e18793dcb28f0e87fb2233d5a29b882de6da209fae899",
+    "HAYCointegration/Examples.lean": "08ce006966fb5f6b9e05a80e5946b4bb9f5bc28ad2329aceb2c1f9adb1b11848",
+    "HAYCointegration/ReviewQuestions.lean": "2f301d56075013994090fa39658031c87165dfa1363247e79e0ec81c6b7068af",
+    "HAYCointegration/Johansen.lean": "c4e13cc981925fecbd399e98d5bb34a90971a3f9ec1416cb32bc61bc18797a97",
+    "HAYCointegration/DOLS.lean": "7281d15fae1c517f7a976d2b91172a82a1b1c1bbf23178beb262bfeb6b5c5964",
+    "HAYCointegration.lean": "c97747333fd279ddd2cf9172eb5ab414672282bdc1d0cf0071df37445a83d8b7",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "6c38dafa935a7a1127a8b59d53186fa87eea11512bfe54cb36a06276509d78aa",
+    "lake-manifest.json": "18be0806529dd97c19b886be22d900ff20dc875548e83ac4e5592dfa1b6779ba",
+    "proof-manifest.json": "5e712f00f1a79a09604d439e7140b58ddf91f0563f303538254f1263853ac5ad",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "aa51a3af54c120bb205ec16cce86af0dc915a87816c7ede5c35006aab89f8c7a",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hayashi Chapter 10: vector I(1) systems, the multivariate Beveridge-Nelson decomposition, cointegration rank, triangular, VAR and VECM representations, the Granger representation theorem (proved), Johansen's likelihood algebra, and the projection algebra of dynamic OLS.",
+  "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 10"
+}
