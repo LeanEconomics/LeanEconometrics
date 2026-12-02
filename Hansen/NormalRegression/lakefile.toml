@@ -1,0 +1,39 @@
+name = "HANNormalRegression"
+version = "0.1.0"
+keywords = ["math", "economics", "econometrics", "statistics"]
+defaultTargets = ["HANNormalRegression"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.34.0"
+
+[[require]]
+name = "EMFMatrixAlgebra"
+path = "../../Foundations/MatrixAlgebra"
+
+[[require]]
+name = "EMFSamplingDistributions"
+path = "../../Foundations/SamplingDistributions"
+
+[[require]]
+name = "HAYFiniteSampleOLS"
+path = "../../Hayashi/FiniteSampleOLS"
+
+[[require]]
+name = "HANLeastSquaresAlgebra"
+path = "../../Hansen/LeastSquaresAlgebra"
+
+[[require]]
+name = "HANLeastSquaresRegression"
+path = "../../Hansen/LeastSquaresRegression"
+
+[[lean_lib]]
+name = "HANNormalRegression"

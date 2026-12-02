@@ -1,0 +1,21 @@
+{
+  "library": "HANNormalRegression",
+  "modules": [
+    "HANNormalRegression/NormalDistribution.lean",
+    "HANNormalRegression/Likelihood.lean",
+    "HANNormalRegression/Distributions.lean",
+    "HANNormalRegression/LikelihoodRatio.lean",
+    "HANNormalRegression/InformationBound.lean",
+    "HANNormalRegression/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANNormalRegression/NormalDistribution.lean": 13,
+    "HANNormalRegression/Likelihood.lean": 9,
+    "HANNormalRegression/Distributions.lean": 17,
+    "HANNormalRegression/LikelihoodRatio.lean": 9,
+    "HANNormalRegression/InformationBound.lean": 4,
+    "HANNormalRegression/Exercises.lean": 14
+  },
+  "scope": "Hansen Chapter 5: exact finite-sample theory of normal regression: maximum likelihood, the normal, chi-squared, t and F laws of the least-squares statistics, exact confidence intervals and tests, and the Cramer-Rao bound.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 5"
+}

@@ -30,6 +30,7 @@ jobs:
           - Hansen/ConditionalExpectation
           - Hansen/LeastSquaresAlgebra
           - Hansen/LeastSquaresRegression
+          - Hansen/NormalRegression
     defaults:
       run:
         working-directory: ${{ matrix.project }}
