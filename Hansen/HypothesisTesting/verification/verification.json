@@ -1,0 +1,1682 @@
+{
+  "checked_at_utc": "2026-12-02T16:03:51.894620+00:00",
+  "theorems": 142,
+  "module_theorems": {
+    "HANHypothesisTesting/Basic.lean": 16,
+    "HANHypothesisTesting/TTests.lean": 14,
+    "HANHypothesisTesting/Criterion.lean": 17,
+    "HANHypothesisTesting/CriterionTests.lean": 15,
+    "HANHypothesisTesting/Score.lean": 7,
+    "HANHypothesisTesting/Nonlinear.lean": 12,
+    "HANHypothesisTesting/Inversion.lean": 10,
+    "HANHypothesisTesting/Power.lean": 11,
+    "HANHypothesisTesting/LocalPower.lean": 18,
+    "HANHypothesisTesting/Exercises.lean": 22
+  },
+  "audited_declarations": 164,
+  "declarations": [
+    {
+      "name": "Hansen.HypothesisTesting.nullSet",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.altSet",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.basic_null_alt",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.rejProb",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.uniformSize",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.basic_le_uniformSize",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.basic_power_eq",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.basic_rejProb_antitone",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.basic_uniform_Iio",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.basic_randomized_test",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.basic_asymptotic_size",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.basic_abs_normal_tail",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.basic_two_sided_cv",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.basic_one_sided_cv",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.pValue",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.basic_pValue_antitone",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.basic_reject_iff_pValue",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.basic_uniform_isProbabilityMeasure",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.basic_one_sub_uniform",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.basic_pValue_uniform",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.basic_pValue_tendsto_uniform",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Basic.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.theorem_9_1",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.theorem_9_1_alpha",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.ttest_one_sided",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.ttY",
+      "kind": "def",
+      "module": "HANHypothesisTesting/TTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.ttest_degenerate_assumption72",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.ttest_degenerate_avar",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.theorem_9_1_printed_false",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.ttest_inv_smul",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.ttest_wald_scaled",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.ttest_wald_linear",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.ttest_chiSq_cv",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.ttest_chiSq_tail",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.theorem_9_2",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.eq_9_7",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.theorem_9_3",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_J_nonneg",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.eq_9_9",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_quad_core",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_dot_symm",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_mdJ_eq",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_jStar_eq_wald",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.critS2",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.waldHom",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.jZeroFn",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.jZero",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.fStat",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_mdJ_smul",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_cls_eq_md",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_ssr_diff",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_ssr_decomp",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.eq_9_11",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_jZero_eq_waldHom",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.eq_9_12_13",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_fStat_eq_jZero",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.theorem_9_6",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_hausman_range",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_hausman_eq_wald",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Criterion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_tendsto_of_eqOn",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/CriterionTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_prob_det_zero",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/CriterionTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_prob_union",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/CriterionTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_plim_const",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/CriterionTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_inner_toLp",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/CriterionTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_measurable_mulVec",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/CriterionTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_measurable_dot",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/CriterionTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_measurable_mdJ",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/CriterionTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_wald_linear_eq",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/CriterionTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.theorem_9_4",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/CriterionTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.theorem_9_5",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/CriterionTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.theorem_9_6_asymptotic",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/CriterionTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.theorem_9_7",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/CriterionTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_instance_9_4",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/CriterionTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.crit_instance_9_5",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/CriterionTests.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.sigmaTilde2",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Score.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.scoreStat",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Score.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.score_cls_mle",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Score.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.score_gradient",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Score.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.score_hessian",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Score.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.score_Xte",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Score.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.score_eq",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Score.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.score_eq_F",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Score.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.score_strictMono",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Score.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.nonlin_pow_eq_one_odd",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.nonlin_pow_eq_one_even",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.nonlin_equiv_printed_false",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.nonlin_wald_s",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.waldS",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.nonlin_fig_9_2",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.nonlin_pow_sub_one_le",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.nonlin_fig_9_2_printed_false",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.nonlin_md_odd",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.nonlin_md_even",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.gvT1",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.gvT2",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.nonlin_gregory_veall",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.nonlin_md_eq_T2_sq",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.nonlin_md_abs_printed_false",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.inv_coverage",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Inversion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.inv_coverage_tendsto",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Inversion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.inv_ratio_linear",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Inversion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.bonf_min_lt_iff",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Inversion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.bonf_le_sum",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Inversion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.bonf_asymptotic",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Inversion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.bonf_corrected",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Inversion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.inv_tendsto_lt",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Inversion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.bonf_uniform_lt",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Inversion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.bonf_examples",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Inversion.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.power_z_test",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Power.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.zPower",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Power.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.power_z_mono",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Power.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.power_z_consistent",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Power.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.ConsistentAgainst",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Power.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.TendstoInProbAtTop",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Power.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.TendstoInProbAtBot",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Power.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.power_consistent_of_atTop",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Power.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.power_z_consistentAgainst",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Power.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.power_sqrt_abs_atTop",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Power.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.power_sqrt_atTop",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Power.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.power_sqrt_atBot",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Power.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.power_mul_atTop",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Power.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.theorem_9_8",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Power.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.theorem_9_9",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Power.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.lp_ncChiSq_singleton",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.yLocal",
+      "kind": "def",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.lp_yLocal_err",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.lp_olsB_shift",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.lp_measurable_yLocal",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.lp_clt",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.lp_plim_olsB",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.lp_delta",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.lp_plim_vTheta",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.lp_local_h",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.lp_div_sqrt",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.lp_cdf_shift",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.lp_power_formulas",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.lp_half_power",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.lp_two_sided_mono",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.theorem_9_10",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.lp_inner_mulVecE",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.theorem_9_11",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.lp_instance",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/LocalPower.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.adjR2",
+      "kind": "def",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.ex_adjR2_iff",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_1",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.ex_rank_of_det",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.ex_two_tail",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_3",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_4",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_5",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_7",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_17",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_21",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_15",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_23",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_20",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_19",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.ex_ols_reparam",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_8",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_10_b",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.ex_var_sqrt",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_10_d",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_14",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_16",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_24_a",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.HypothesisTesting.nullSet": [],
+    "Hansen.HypothesisTesting.altSet": [],
+    "Hansen.HypothesisTesting.basic_null_alt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.rejProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.uniformSize": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.basic_le_uniformSize": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.basic_power_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.basic_rejProb_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.basic_uniform_Iio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.basic_randomized_test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.basic_asymptotic_size": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.basic_abs_normal_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.basic_two_sided_cv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.basic_one_sided_cv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.pValue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.basic_pValue_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.basic_reject_iff_pValue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.basic_uniform_isProbabilityMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.basic_one_sub_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.basic_pValue_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.basic_pValue_tendsto_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.theorem_9_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.theorem_9_1_alpha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.ttest_one_sided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.ttY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.ttest_degenerate_assumption72": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.ttest_degenerate_avar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.theorem_9_1_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.ttest_inv_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.ttest_wald_scaled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.ttest_wald_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.ttest_chiSq_cv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.ttest_chiSq_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.theorem_9_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.eq_9_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.theorem_9_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_J_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.eq_9_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_quad_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_dot_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_mdJ_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_jStar_eq_wald": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.critS2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.waldHom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.jZeroFn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.jZero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.fStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_mdJ_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_cls_eq_md": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_ssr_diff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_ssr_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.eq_9_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_jZero_eq_waldHom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.eq_9_12_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_fStat_eq_jZero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.theorem_9_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_hausman_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_hausman_eq_wald": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_tendsto_of_eqOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_prob_det_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_prob_union": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_plim_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_inner_toLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_measurable_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_measurable_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_measurable_mdJ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_wald_linear_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.theorem_9_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.theorem_9_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.theorem_9_6_asymptotic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.theorem_9_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_instance_9_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.crit_instance_9_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.sigmaTilde2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.scoreStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.score_cls_mle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.score_gradient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.score_hessian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.score_Xte": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.score_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.score_eq_F": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.score_strictMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.nonlin_pow_eq_one_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.nonlin_pow_eq_one_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.nonlin_equiv_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.nonlin_wald_s": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.waldS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.nonlin_fig_9_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.nonlin_pow_sub_one_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.nonlin_fig_9_2_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.nonlin_md_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.nonlin_md_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.gvT1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.gvT2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.nonlin_gregory_veall": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.nonlin_md_eq_T2_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.nonlin_md_abs_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.inv_coverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.inv_coverage_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.inv_ratio_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.bonf_min_lt_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.bonf_le_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.bonf_asymptotic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.bonf_corrected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.inv_tendsto_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.bonf_uniform_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.bonf_examples": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.power_z_test": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.zPower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.power_z_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.power_z_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.ConsistentAgainst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.TendstoInProbAtTop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.TendstoInProbAtBot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.power_consistent_of_atTop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.power_z_consistentAgainst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.power_sqrt_abs_atTop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.power_sqrt_atTop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.power_sqrt_atBot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.power_mul_atTop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.theorem_9_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.theorem_9_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.lp_ncChiSq_singleton": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.yLocal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.lp_yLocal_err": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.lp_olsB_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.lp_measurable_yLocal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.lp_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.lp_plim_olsB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.lp_delta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.lp_plim_vTheta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.lp_local_h": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.lp_div_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.lp_cdf_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.lp_power_formulas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.lp_half_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.lp_two_sided_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.theorem_9_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.lp_inner_mulVecE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.theorem_9_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.lp_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.adjR2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.ex_adjR2_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.ex_rank_of_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.ex_two_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.ex_ols_reparam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_10_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.ex_var_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_10_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_24_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANHypothesisTesting/Basic.lean": "2ab23fb29dbe0b9b97fc378f27b476bf9d28692a3b288be94cd77c3c2fa54887",
+    "HANHypothesisTesting/TTests.lean": "a43a493944a9a922c22193ee9cb10da14d480c44ae6a3be29e3fefd38271fb54",
+    "HANHypothesisTesting/Criterion.lean": "2bae9295fd9f671a7adae660510dc7da9294b510a045991abc64bed4fd2bb03d",
+    "HANHypothesisTesting/CriterionTests.lean": "061e574fcc33623518cc0f7458385bb1535bc82f0aee40a3ab92edc83ab8983f",
+    "HANHypothesisTesting/Score.lean": "ed96d7801d872225e8cb2dd0959051b599071ad15bb57ad2454adbac8fa73786",
+    "HANHypothesisTesting/Nonlinear.lean": "39033f20f0edd44f93001784138c48e76e8a343b777cfcf123406c434ae561e4",
+    "HANHypothesisTesting/Inversion.lean": "6ef7c662b2b5d78327b7cce3cbe21a2bb2e8b9e6cf3e687f05eda86f5c380f69",
+    "HANHypothesisTesting/Power.lean": "1d470bc15bb57c61da1db6e71b4a7c1d39fc2ea874f8ddf1008b6318f07462b9",
+    "HANHypothesisTesting/LocalPower.lean": "b7e08ecf8b3591344b25c865a5e1d52d129e88095d2b8eedcb391097a2ccc3f3",
+    "HANHypothesisTesting/Exercises.lean": "cf544936dd6228dfd767b0eddb560da7a892caac43e36548733300b080936bca",
+    "HANHypothesisTesting.lean": "8b76663c42a95baaa61fdb7b035bbf0634828b27975248f945b5754de4b6b57a",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "bdd571cf996e8fba053780f06ea7b0519c65717f949e3bedd268ccee99c9937a",
+    "lake-manifest.json": "a24e3317d7c9a7e83d42b153cf0dd28d09a0f3187187b8e353ce34f5e79f2ad7",
+    "proof-manifest.json": "1ba9f2ddfef19c2d2436dba0d2d56a095aa81f19770ef6815cea80c5b8cbfe7d",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "ac43a96987d47aa23a88d36c0d3749be9c7c0e153255a0f1b35550b6d3426ea5",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hansen Chapter 9: size and power, t, Wald, minimum distance, F, Hausman and score tests, test inversion, Bonferroni, consistency and local power of tests.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 9"
+}
