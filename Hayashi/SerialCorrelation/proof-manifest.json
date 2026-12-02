@@ -1,0 +1,43 @@
+{
+  "library": "HAYSerialCorrelation",
+  "modules": [
+    "HAYSerialCorrelation/Toeplitz.lean",
+    "HAYSerialCorrelation/EstimatingAR.lean",
+    "HAYSerialCorrelation/LagSelection.lean",
+    "HAYSerialCorrelation/PraisWinsten.lean",
+    "HAYSerialCorrelation/HomoskedasticGMM.lean",
+    "HAYSerialCorrelation/GMMSerial.lean",
+    "HAYSerialCorrelation/GMMSerialTests.lean",
+    "HAYSerialCorrelation/ForwardFX.lean",
+    "HAYSerialCorrelation/GMMInstance.lean",
+    "HAYSerialCorrelation/MatrixFilters.lean",
+    "HAYSerialCorrelation/UnitRoot.lean",
+    "HAYSerialCorrelation/Exercises.lean",
+    "HAYSerialCorrelation/ForwardAR1.lean",
+    "HAYSerialCorrelation/ARMAAlgebra.lean",
+    "HAYSerialCorrelation/Spectrum.lean",
+    "HAYSerialCorrelation/ReviewQuestions.lean",
+    "HAYSerialCorrelation/ReviewQuestionsB.lean"
+  ],
+  "theorem_counts": {
+    "HAYSerialCorrelation/Toeplitz.lean": 7,
+    "HAYSerialCorrelation/EstimatingAR.lean": 38,
+    "HAYSerialCorrelation/LagSelection.lean": 12,
+    "HAYSerialCorrelation/PraisWinsten.lean": 7,
+    "HAYSerialCorrelation/HomoskedasticGMM.lean": 10,
+    "HAYSerialCorrelation/GMMSerial.lean": 5,
+    "HAYSerialCorrelation/GMMSerialTests.lean": 4,
+    "HAYSerialCorrelation/ForwardFX.lean": 10,
+    "HAYSerialCorrelation/GMMInstance.lean": 7,
+    "HAYSerialCorrelation/MatrixFilters.lean": 9,
+    "HAYSerialCorrelation/UnitRoot.lean": 6,
+    "HAYSerialCorrelation/Exercises.lean": 16,
+    "HAYSerialCorrelation/ForwardAR1.lean": 7,
+    "HAYSerialCorrelation/ARMAAlgebra.lean": 7,
+    "HAYSerialCorrelation/Spectrum.lean": 11,
+    "HAYSerialCorrelation/ReviewQuestions.lean": 12,
+    "HAYSerialCorrelation/ReviewQuestionsB.lean": 16
+  },
+  "scope": "Hayashi, Econometrics (2000), Chapter 6 (Serial Correlation, pp. 365-444): the material not already proved in Foundations/ErgodicStationary (F5): estimation of autoregressions (Proposition 6.7 with the Brockwell-Davis nonsingularity of the autocovariance matrix), lag selection, GMM with serially correlated moments, estimation under conditional homoskedasticity and GLS, the forward-exchange-rate algebra, matrix filters, unit roots and the forward AR(1) solution, common roots and invertibility, the autocovariance-generating function and Proposition 6.6, a non-vacuous instance of Assumption 3.5', and the remaining Analytical Exercises and Review Questions.",
+  "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 6"
+}

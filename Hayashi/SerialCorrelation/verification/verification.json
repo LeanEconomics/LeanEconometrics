@@ -1,0 +1,2274 @@
+{
+  "checked_at_utc": "2026-12-02T05:02:23.559462+00:00",
+  "theorems": 184,
+  "module_theorems": {
+    "HAYSerialCorrelation/Toeplitz.lean": 7,
+    "HAYSerialCorrelation/EstimatingAR.lean": 38,
+    "HAYSerialCorrelation/LagSelection.lean": 12,
+    "HAYSerialCorrelation/PraisWinsten.lean": 7,
+    "HAYSerialCorrelation/HomoskedasticGMM.lean": 10,
+    "HAYSerialCorrelation/GMMSerial.lean": 5,
+    "HAYSerialCorrelation/GMMSerialTests.lean": 4,
+    "HAYSerialCorrelation/ForwardFX.lean": 10,
+    "HAYSerialCorrelation/GMMInstance.lean": 7,
+    "HAYSerialCorrelation/MatrixFilters.lean": 9,
+    "HAYSerialCorrelation/UnitRoot.lean": 6,
+    "HAYSerialCorrelation/Exercises.lean": 16,
+    "HAYSerialCorrelation/ForwardAR1.lean": 7,
+    "HAYSerialCorrelation/ARMAAlgebra.lean": 7,
+    "HAYSerialCorrelation/Spectrum.lean": 11,
+    "HAYSerialCorrelation/ReviewQuestions.lean": 12,
+    "HAYSerialCorrelation/ReviewQuestionsB.lean": 16
+  },
+  "audited_declarations": 221,
+  "declarations": [
+    {
+      "name": "Hayashi.SerialCorrelation.toep_shift_comb",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Toeplitz.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.toep_mem_span",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Toeplitz.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.toep_coord_bound",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Toeplitz.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.toep_linearIndependent",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Toeplitz.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.toep_linearIndependent_centLift",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Toeplitz.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.toep_linearIndependent_past",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Toeplitz.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.toep_posDef_autocov",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Toeplitz.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arY",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arYN",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arXN",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arBeta",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arInfo",
+      "kind": "abbrev",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_xN_zero",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_xN_succ",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_info_le",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_info_mono",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_meas_eps",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_meas_arY",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_measurable_arY",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_indep",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_indepFun",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_summable",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_basic",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_covstat_congr",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_covstat",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_autocov",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_inner_beta",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_err_ae",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_meas_xN",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_measurable_xN",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_meas_err",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_memLp_xN",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_memLp_xN_vec",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_eps_sq",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_memLp_g",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_predetermined",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arFiltration",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_mds",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_4_2",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_stat_erg",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arRegL2",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_l2One_ae",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_regL2_ae",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_sigmaXX_gram",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_regL2_linearIndependent",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_sigmaXX_posDef",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_olsAssumptions",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_assumption25",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prop_6_7",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_4_4",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_ar1",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arest_gaussian_ar1",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/EstimatingAR.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.seqT",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/LagSelection.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.lagsel_le_seqT",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/LagSelection.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.lagsel_seqT_eq_max",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/LagSelection.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_4_6_under",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/LagSelection.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.lagsel_tail_pos",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/LagSelection.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.lagsel_tail_tendsto",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/LagSelection.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_4_6_over",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/LagSelection.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.infoCrit",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/LagSelection.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.lagsel_argmin_mono",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/LagSelection.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.lagsel_log_eight",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/LagSelection.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.claim_6_4_1",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/LagSelection.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.infoCritVAR",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/LagSelection.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.claim_6_4_1_var",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/LagSelection.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.varRegressors",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/LagSelection.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_4_9",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/LagSelection.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_4_10",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/LagSelection.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prwVn",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/PraisWinsten.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prwV",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/PraisWinsten.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prwC",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/PraisWinsten.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prwRow",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/PraisWinsten.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prw_row_sum",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/PraisWinsten.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prw_CVCt_apply",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/PraisWinsten.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prw_row_row",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/PraisWinsten.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prw_CVCt",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/PraisWinsten.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_7_13",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/PraisWinsten.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prw_CtC_ne_V",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/PraisWinsten.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_7_14",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/PraisWinsten.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_7_3",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/HomoskedasticGMM.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.hgmmData",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/HomoskedasticGMM.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.omegaMat",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/HomoskedasticGMM.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.hgmmCross",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/HomoskedasticGMM.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.homGammaHat",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/HomoskedasticGMM.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.omegaHat",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/HomoskedasticGMM.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.hgmm_data_lag",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/HomoskedasticGMM.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_7_5",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/HomoskedasticGMM.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_7_7",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/HomoskedasticGMM.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_7_8",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/HomoskedasticGMM.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_7_9",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/HomoskedasticGMM.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_7_10",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/HomoskedasticGMM.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_7_11",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/HomoskedasticGMM.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_7_12",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/HomoskedasticGMM.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.hgmm_gls_inconsistent",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/HomoskedasticGMM.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmms_normal_of_clt",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/GMMSerial.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmms_J_of_clt",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/GMMSerial.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmms_lrv_posSemidef",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/GMMSerial.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prop_6_6_normal",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/GMMSerial.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prop_6_6_J",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/GMMSerial.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prop_6_6_t",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/GMMSerialTests.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prop_6_6_wald",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/GMMSerialTests.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmms_C_of_clt",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/GMMSerialTests.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prop_6_6_C",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/GMMSerialTests.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_8_4",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardFX.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.ffx_info_le",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardFX.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_8_5",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardFX.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.ffx_cov_zero",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardFX.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.ffx_gordin",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardFX.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.ffx_lrv",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardFX.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_8_6",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardFX.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.ffx_tratio_eq",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardFX.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_8_7",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardFX.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_8_10",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardFX.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmminstP",
+      "kind": "abbrev",
+      "module": "HAYSerialCorrelation/GMMInstance.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmminstE",
+      "kind": "abbrev",
+      "module": "HAYSerialCorrelation/GMMInstance.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmminstTh",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/GMMInstance.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmminstU",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/GMMInstance.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmminstX",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/GMMInstance.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmminstY",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/GMMInstance.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmminstG",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/GMMInstance.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmminstF",
+      "kind": "abbrev",
+      "module": "HAYSerialCorrelation/GMMInstance.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmminst_u_eq",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/GMMInstance.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmminst_meas_u",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/GMMInstance.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmminst_stat_erg",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/GMMInstance.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmminst_autocov",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/GMMInstance.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmminst_forecast",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/GMMInstance.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmminst_info_le",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/GMMInstance.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.gmminst_assumptions",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/GMMInstance.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_3_5",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/MatrixFilters.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.mfilt_isUnit",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/MatrixFilters.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_3_6",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/MatrixFilters.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.mfiltLin",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/MatrixFilters.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.mfilt_not_comm",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/MatrixFilters.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.mfilt_solve",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/MatrixFilters.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.mfilt_mul_inv_rev",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/MatrixFilters.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.mfilt_reverse",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/MatrixFilters.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_3_8",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/MatrixFilters.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.mfilt_var1_det",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/MatrixFilters.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.unit_centred",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/UnitRoot.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.unit_subst",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/UnitRoot.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.unit_norm_sum",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/UnitRoot.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.unit_root_not_covStat",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/UnitRoot.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.ar1_unit_root",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/UnitRoot.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_2_2",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/UnitRoot.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.exercise_6_4_a",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.exercise_6_4_a_init",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.exercise_6_4_b_factor",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.exercise_6_4_b",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.exercise_6_5_a",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.exercise_6_5_b",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.exercise_6_5_c",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.exercise_6_5_d",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.exercise_6_6",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.exercise_6_7_a",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.exercise_6_7_b",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.exercise_6_7_p3",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.exercise_6_7_sign",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.exercise_6_7_c",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.exercise_6_8_a",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.exercise_6_8_b",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.fwd_rev_covstat",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardAR1.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.fwd_eta_whiteNoise",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardAR1.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.fwd_eta_memLp",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardAR1.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.fwd_arma_iff",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardAR1.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_2_3",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardAR1.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_2_4",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardAR1.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_2_1_explosive",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ForwardAR1.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.armaalg_mk_inv",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ARMAAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_2_12",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ARMAAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_2_12_arma",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ARMAAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arInfCoeff",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/ARMAAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arma_ar_inf_inv",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ARMAAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.armaalg_maLag_eq",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ARMAAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.arma_ar_inf_summable",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ARMAAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_2_13",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ARMAAlgebra.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.acgf",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/Spectrum.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.filtFun",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/Spectrum.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.spec",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/Spectrum.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.acgf_summable",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Spectrum.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_2_15",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Spectrum.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prop_6_6",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Spectrum.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.prop_6_6_proc",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Spectrum.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.acgf_whiteNoise",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Spectrum.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_2_19",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Spectrum.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_2_18",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Spectrum.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_2_6",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Spectrum.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_2_7",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Spectrum.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.spec_arma_filtFun",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Spectrum.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.eq_6_2_22",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/Spectrum.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_1_1",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_1_4",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_1_5",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_2_1",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_2_5",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_2_5_cases",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_4_1_a",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.rqOnes",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_4_1_b_det",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_4_1_b_null",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_4_2",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_5_1",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_5_3",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_5_4",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_5_5",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_6_1",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.rqS",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.rqA",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.rq_inv_two",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.rq_quad",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_6_2",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_7_1",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_7_2",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_7_3",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_7_4",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_7_5_ols",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_7_5_gls",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_7_5_config",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.rqOne",
+      "kind": "def",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_8_1",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_8_2_rw",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    },
+    {
+      "name": "Hayashi.SerialCorrelation.review_6_8_2_ar1",
+      "kind": "theorem",
+      "module": "HAYSerialCorrelation/ReviewQuestionsB.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hayashi.SerialCorrelation.toep_shift_comb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.toep_mem_span": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.toep_coord_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.toep_linearIndependent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.toep_linearIndependent_centLift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.toep_linearIndependent_past": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.toep_posDef_autocov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arYN": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arXN": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arBeta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arInfo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_xN_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_xN_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_info_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_info_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_meas_eps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_meas_arY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_measurable_arY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_indepFun": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_basic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_covstat_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_covstat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_autocov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_inner_beta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_err_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_meas_xN": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_measurable_xN": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_meas_err": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_memLp_xN": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_memLp_xN_vec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_eps_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_memLp_g": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_predetermined": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arFiltration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_mds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_4_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_stat_erg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arRegL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_l2One_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_regL2_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_sigmaXX_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_regL2_linearIndependent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_sigmaXX_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_olsAssumptions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_assumption25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prop_6_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_4_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_ar1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arest_gaussian_ar1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.seqT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.lagsel_le_seqT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.lagsel_seqT_eq_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_4_6_under": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.lagsel_tail_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.lagsel_tail_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_4_6_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.infoCrit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.lagsel_argmin_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.lagsel_log_eight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.claim_6_4_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.infoCritVAR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.claim_6_4_1_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.varRegressors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_4_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_4_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prwVn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prwV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prwC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prwRow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prw_row_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prw_CVCt_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prw_row_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prw_CVCt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_7_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prw_CtC_ne_V": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_7_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_7_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.hgmmData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.omegaMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.hgmmCross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.homGammaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.omegaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.hgmm_data_lag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_7_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_7_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_7_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_7_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_7_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_7_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_7_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.hgmm_gls_inconsistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmms_normal_of_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmms_J_of_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmms_lrv_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prop_6_6_normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prop_6_6_J": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prop_6_6_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prop_6_6_wald": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmms_C_of_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prop_6_6_C": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_8_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.ffx_info_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_8_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.ffx_cov_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.ffx_gordin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.ffx_lrv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_8_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.ffx_tratio_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_8_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_8_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmminstP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmminstE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmminstTh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmminstU": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmminstX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmminstY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmminstG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmminstF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmminst_u_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmminst_meas_u": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmminst_stat_erg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmminst_autocov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmminst_forecast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmminst_info_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.gmminst_assumptions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_3_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.mfilt_isUnit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_3_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.mfiltLin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.mfilt_not_comm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.mfilt_solve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.mfilt_mul_inv_rev": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.mfilt_reverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_3_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.mfilt_var1_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.unit_centred": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.unit_subst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.unit_norm_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.unit_root_not_covStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.ar1_unit_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.exercise_6_4_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.exercise_6_4_a_init": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.exercise_6_4_b_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.exercise_6_4_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.exercise_6_5_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.exercise_6_5_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.exercise_6_5_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.exercise_6_5_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.exercise_6_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.exercise_6_7_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.exercise_6_7_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.exercise_6_7_p3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.exercise_6_7_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.exercise_6_7_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.exercise_6_8_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.exercise_6_8_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.fwd_rev_covstat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.fwd_eta_whiteNoise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.fwd_eta_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.fwd_arma_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_2_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_2_1_explosive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.armaalg_mk_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_2_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_2_12_arma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arInfCoeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arma_ar_inf_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.armaalg_maLag_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.arma_ar_inf_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_2_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.acgf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.filtFun": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.acgf_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_2_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prop_6_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.prop_6_6_proc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.acgf_whiteNoise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_2_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_2_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_2_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_2_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.spec_arma_filtFun": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.eq_6_2_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_1_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_1_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_2_5_cases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_4_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.rqOnes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_4_1_b_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_4_1_b_null": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_4_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_5_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_5_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_5_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_5_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_6_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.rqS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.rqA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.rq_inv_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.rq_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_6_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_7_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_7_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_7_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_7_5_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_7_5_gls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_7_5_config": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.rqOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_8_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_8_2_rw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.SerialCorrelation.review_6_8_2_ar1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HAYSerialCorrelation/Toeplitz.lean": "9243e735773245fb7b6a28880eaacf3b76ad65283967042a249ed9c70321347c",
+    "HAYSerialCorrelation/EstimatingAR.lean": "bcd4b59aa22b6434aa6a7abc1fc2a4ac4f80e80c804535fb820b515f20e5211e",
+    "HAYSerialCorrelation/LagSelection.lean": "9fecc524fe29d5f042db7b03c497d75487801af9dd53a99d74bbe6c7f0607e0b",
+    "HAYSerialCorrelation/PraisWinsten.lean": "5989a089c5f6faf2e98ac068dc380bcc8e2313dcb27df1f8bcb4fb6108dad6a4",
+    "HAYSerialCorrelation/HomoskedasticGMM.lean": "937f26eeb69048e0a8dbe25db00025cb23b46d0a24bb580abc59da87fac8f20c",
+    "HAYSerialCorrelation/GMMSerial.lean": "5c32785428863e4da807e35b6141b51c95ec943a53c63c919855b0a377250aa0",
+    "HAYSerialCorrelation/GMMSerialTests.lean": "b137ef19af02bf608428a16d50a890a23d035a527cce39f381898dd513bb7bec",
+    "HAYSerialCorrelation/ForwardFX.lean": "bf625f33dfcb5034070c01a999cfed4acf43e94e28a86edee8cca37b24273561",
+    "HAYSerialCorrelation/GMMInstance.lean": "b15b364127c8b4ef02d7d03a48e9363497c2f099fc222ae94246acccac15f942",
+    "HAYSerialCorrelation/MatrixFilters.lean": "1b0f71140f995db69e30385ca9e830a7151877482aa5c98c5cfc9d77dba28f58",
+    "HAYSerialCorrelation/UnitRoot.lean": "09f985077f7320c07d9ebdb254f39b2c098491109442ac2be6300856e450c378",
+    "HAYSerialCorrelation/Exercises.lean": "8ec8f0c7a33c3301c039ebe20ed896cf1d6e887df63a31b2710ef82951005d97",
+    "HAYSerialCorrelation/ForwardAR1.lean": "d0fa652bd3e181824ca683a8bbba5f449c120d1320ab5b8ed6c3d5d1ead4a352",
+    "HAYSerialCorrelation/ARMAAlgebra.lean": "4fb7f8c7f3df61dd1d8431a6a88855880836ba40e4a783cd0071b6e50a50f90e",
+    "HAYSerialCorrelation/Spectrum.lean": "82408032044581b863c0b974fd78b4b2df06b62276c1b96c44d9b39d8eb0dadc",
+    "HAYSerialCorrelation/ReviewQuestions.lean": "efb28f2506dcf1bfde60f049fe9b301c8da271220c2f18a80db44212f2a19bc2",
+    "HAYSerialCorrelation/ReviewQuestionsB.lean": "4236329620390da7eab2a103a313a94a26e112b8e9eb33523d3e4160dccdc861",
+    "HAYSerialCorrelation.lean": "b3b442735a2a3dc5eb773ad4dfff6c5212c4f6e06947ace7a80025ba74f4d6d9",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "3812f23faffda92c46ea5e8b6c2f02a772ec7783a6e84c586f10766eb87df1cf",
+    "lake-manifest.json": "f67b3ffa8eaff3d38cda218a2d83b2da6a85d4604652044c50d4dc3101c546ee",
+    "proof-manifest.json": "09d4ecec2e5df01d8f9cfbec1355e678c474dd1f713fe7cc3929aefc28148d52",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "a878836ce78ef9b181c08d5a65d02dbab52b53b2138851a64c75049ade10cc68",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hayashi, Econometrics (2000), Chapter 6 (Serial Correlation, pp. 365-444): the material not already proved in Foundations/ErgodicStationary (F5): estimation of autoregressions (Proposition 6.7 with the Brockwell-Davis nonsingularity of the autocovariance matrix), lag selection, GMM with serially correlated moments, estimation under conditional homoskedasticity and GLS, the forward-exchange-rate algebra, matrix filters, unit roots and the forward AR(1) solution, common roots and invertibility, the autocovariance-generating function and Proposition 6.6, a non-vacuous instance of Assumption 3.5', and the remaining Analytical Exercises and Review Questions.",
+  "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 6"
+}
