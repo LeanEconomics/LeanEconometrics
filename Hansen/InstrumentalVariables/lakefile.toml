@@ -1,0 +1,59 @@
+name = "HANInstrumentalVariables"
+version = "0.1.0"
+keywords = ["math", "economics", "econometrics", "statistics"]
+defaultTargets = ["HANInstrumentalVariables"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.34.0"
+
+[[require]]
+name = "EMFMatrixAlgebra"
+path = "../../Foundations/MatrixAlgebra"
+
+[[require]]
+name = "EMFSamplingDistributions"
+path = "../../Foundations/SamplingDistributions"
+
+[[require]]
+name = "EMFAsymptotics"
+path = "../../Foundations/Asymptotics"
+
+[[require]]
+name = "HAYSingleEquationGMM"
+path = "../../Hayashi/SingleEquationGMM"
+
+[[require]]
+name = "HAYMaximumLikelihoodExamples"
+path = "../../Hayashi/MaximumLikelihoodExamples"
+
+[[require]]
+name = "HANConditionalExpectation"
+path = "../../Hansen/ConditionalExpectation"
+
+[[require]]
+name = "HANHypothesisTesting"
+path = "../../Hansen/HypothesisTesting"
+
+[[require]]
+name = "HANLeastSquaresAlgebra"
+path = "../../Hansen/LeastSquaresAlgebra"
+
+[[require]]
+name = "HANNormalRegression"
+path = "../../Hansen/NormalRegression"
+
+[[require]]
+name = "HANAsymptoticLeastSquares"
+path = "../../Hansen/AsymptoticLeastSquares"
+
+[[lean_lib]]
+name = "HANInstrumentalVariables"

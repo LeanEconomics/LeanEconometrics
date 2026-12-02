@@ -1,0 +1,1794 @@
+{
+  "checked_at_utc": "2026-12-02T21:45:27.131613+00:00",
+  "theorems": 135,
+  "module_theorems": {
+    "HANInstrumentalVariables/Endogeneity.lean": 6,
+    "HANInstrumentalVariables/Identification.lean": 12,
+    "HANInstrumentalVariables/Estimators.lean": 17,
+    "HANInstrumentalVariables/LIML.lean": 15,
+    "HANInstrumentalVariables/Asymptotics.lean": 17,
+    "HANInstrumentalVariables/Instance.lean": 9,
+    "HANInstrumentalVariables/Variance.lean": 3,
+    "HANInstrumentalVariables/Generated.lean": 6,
+    "HANInstrumentalVariables/Exact.lean": 2,
+    "HANInstrumentalVariables/Tests.lean": 8,
+    "HANInstrumentalVariables/DWH.lean": 5,
+    "HANInstrumentalVariables/LATE.lean": 11,
+    "HANInstrumentalVariables/WeakIV.lean": 7,
+    "HANInstrumentalVariables/Exercises.lean": 17
+  },
+  "audited_declarations": 174,
+  "declarations": [
+    {
+      "name": "Hansen.InstrumentalVariables.endoQXe",
+      "kind": "def",
+      "module": "HANInstrumentalVariables/Endogeneity.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.endo_qXY_eq",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Endogeneity.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_2",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Endogeneity.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.endo_measurement_error",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Endogeneity.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.endo_supply_demand_solve",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Endogeneity.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.endo_supply_demand",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Endogeneity.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.endoSign",
+      "kind": "def",
+      "module": "HANInstrumentalVariables/Endogeneity.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.endo_figure_12_1b",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Endogeneity.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.IsInstrument",
+      "kind": "structure",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.IsInstrument.mk",
+      "kind": "constructor",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.IsInstrument.orth",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.IsInstrument.posDef",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.IsInstrument.rank",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.ident_ginst_sigmaXX",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.ident_instance_over",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.gammaBar",
+      "kind": "def",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_16",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.ident_gammaBar_eq",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.ident_lambda_eq",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.ident_gammaBar_injective_iff",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.ident_rank_gammaBar_iff",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_22",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.ident_rank_eq",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.ident_solution_ls",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.ident_solution",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.ident_solution_just",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Identification.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.ivData",
+      "kind": "def",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_24",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.est_ils_eq_iv",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_25",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_26",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.est_wald_step",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_28",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.tslsData",
+      "kind": "def",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_29",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.est_tsls_gmm",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.est_tsls_just",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.est_fitted_eq",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.est_fitted_resid",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.est_projMat_nested",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.est_tsls_fwl",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.est_projMat_char",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.est_projMat_split",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_32",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.est_cluster",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Estimators.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.limlYt",
+      "kind": "def",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.limlGam",
+      "kind": "def",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.liml_Yt_gam",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.liml_Yt_transpose_inr",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.liml_sandwich_isHermitian",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.liml_sandwich_posSemidef",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.liml_kappa_ge_one",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.liml_ratio_ge",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.liml_attained",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.liml_kernel",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_38",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.liml_ann_nested",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_37",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.liml_eq_kclass",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.liml_iv_form",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.liml_mu_form",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.liml_mu",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LIML.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption121",
+      "kind": "structure",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption121.mk",
+      "kind": "constructor",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption121.sample",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption121.y_sq",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption121.x_sq",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption121.z_sq",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption121.posDef",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption121.rank",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption121.orth",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption122",
+      "kind": "structure",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption122.mk",
+      "kind": "constructor",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption122.base",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption122.y_four",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption122.x_four",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption122.z_four",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption122.omega_posDef",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.asy_meas",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.asy_err_memLp",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.asy_gmmAssumptions",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.asy_err_memLp_four",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.asy_g_memLp_two",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.asy_assumption35",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.asy_assumption36",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.asy_Q_posDef",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.theorem_12_1",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.theorem_12_2",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.asy_vbeta_eq",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.asy_homoskedastic",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.vHatTsls",
+      "kind": "def",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.asy_measurable_vHat",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.theorem_12_3",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.theorem_12_4",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.theorem_12_5",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.theorem_12_6",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.inst_memLp_e",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Instance.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.inst_memLp_xi",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Instance.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.inst_memLp_zeta",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Instance.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.inst_memLp_smul",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Instance.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.inst_sample_over",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Instance.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.inst_assumption122_over",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Instance.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.inst_homoskedastic_over",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Instance.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.inst_sample_just",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Instance.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.inst_assumption122_just",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Instance.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.var_rotation",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Variance.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.var_more_instruments",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Variance.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_41",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Variance.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_50",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Generated.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.gen_beta2_zero",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Generated.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.gen_ls",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Generated.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.gen_vhat_eq",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Generated.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.gen_vbeta_eq",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Generated.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.theorem_12_11",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Generated.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.theorem_12_10",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exact.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.theorem_12_15",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exact.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.tests_ann_control",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Tests.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_61",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Tests.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.tests_dwh_contrast",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Tests.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.tests_tsls_normal_X1",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Tests.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.tests_basmann",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Tests.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.tests_rotation",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Tests.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.theorem_12_16",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Tests.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.theorem_12_17",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Tests.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.dwh_facts",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/DWH.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.dwh_delta",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/DWH.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.dwh_qstar",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/DWH.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.dwh_quad",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/DWH.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.dwh_T_eq",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/DWH.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.lateCondMean",
+      "kind": "def",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.lateB",
+      "kind": "def",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_27",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.late_identity",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.late_identity_printed_false",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption123",
+      "kind": "structure",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption123.mk",
+      "kind": "constructor",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption123.indep",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.Assumption123.monotone",
+      "kind": "projection",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.late_diff",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.late_setIntegral_indep",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_68",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.lateMu",
+      "kind": "def",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.lateP",
+      "kind": "def",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.lateG",
+      "kind": "def",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.late_isProb_mu",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.late_isProb",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.late_mu_singleton",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.late_instance",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.late_step_printed_false",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/LATE.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.theorem_12_18_iv",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/WeakIV.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.failU",
+      "kind": "def",
+      "module": "HANInstrumentalVariables/WeakIV.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.failure_U_apply",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/WeakIV.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.failure_U_conv",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/WeakIV.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_35_iv",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/WeakIV.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.failure_not_consistent",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/WeakIV.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_83",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/WeakIV.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.eq_12_84_event",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/WeakIV.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_1",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_2",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_3",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_4",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_5",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_7_b",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_8",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_9",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_10_a",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_11_c",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_13",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_14_a",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_15_a",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_15_d",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_16_a",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_16_f",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    },
+    {
+      "name": "Hansen.InstrumentalVariables.exercise_12_20",
+      "kind": "theorem",
+      "module": "HANInstrumentalVariables/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.InstrumentalVariables.endoQXe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.endo_qXY_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.endo_measurement_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.endo_supply_demand_solve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.endo_supply_demand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.endoSign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.endo_figure_12_1b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.IsInstrument": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.IsInstrument.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.IsInstrument.orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.IsInstrument.posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.IsInstrument.rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.ident_ginst_sigmaXX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.ident_instance_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.gammaBar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.ident_gammaBar_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.ident_lambda_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.ident_gammaBar_injective_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.ident_rank_gammaBar_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.ident_rank_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.ident_solution_ls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.ident_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.ident_solution_just": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.ivData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.est_ils_eq_iv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_26": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.est_wald_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_28": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.tslsData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_29": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.est_tsls_gmm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.est_tsls_just": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.est_fitted_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.est_fitted_resid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.est_projMat_nested": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.est_tsls_fwl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.est_projMat_char": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.est_projMat_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_32": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.est_cluster": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.limlYt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.limlGam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.liml_Yt_gam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.liml_Yt_transpose_inr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.liml_sandwich_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.liml_sandwich_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.liml_kappa_ge_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.liml_ratio_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.liml_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.liml_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_38": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.liml_ann_nested": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_37": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.liml_eq_kclass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.liml_iv_form": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.liml_mu_form": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.liml_mu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption121": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption121.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption121.sample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption121.y_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption121.x_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption121.z_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption121.posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption121.rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption121.orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption122": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption122.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption122.base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption122.y_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption122.x_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption122.z_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption122.omega_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.asy_meas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.asy_err_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.asy_gmmAssumptions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.asy_err_memLp_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.asy_g_memLp_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.asy_assumption35": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.asy_assumption36": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.asy_Q_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.theorem_12_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.theorem_12_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.asy_vbeta_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.asy_homoskedastic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.vHatTsls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.asy_measurable_vHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.theorem_12_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.theorem_12_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.theorem_12_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.theorem_12_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.inst_memLp_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.inst_memLp_xi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.inst_memLp_zeta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.inst_memLp_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.inst_sample_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.inst_assumption122_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.inst_homoskedastic_over": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.inst_sample_just": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.inst_assumption122_just": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.var_rotation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.var_more_instruments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_41": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_50": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.gen_beta2_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.gen_ls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.gen_vhat_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.gen_vbeta_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.theorem_12_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.theorem_12_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.theorem_12_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.tests_ann_control": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_61": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.tests_dwh_contrast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.tests_tsls_normal_X1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.tests_basmann": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.tests_rotation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.theorem_12_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.theorem_12_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.dwh_facts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.dwh_delta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.dwh_qstar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.dwh_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.dwh_T_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.lateCondMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.lateB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_27": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.late_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.late_identity_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption123": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption123.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption123.indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.Assumption123.monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.late_diff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.late_setIntegral_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_68": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.lateMu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.lateP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.lateG": [],
+    "Hansen.InstrumentalVariables.late_isProb_mu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.late_isProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.late_mu_singleton": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.late_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.late_step_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.theorem_12_18_iv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.failU": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.failure_U_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.failure_U_conv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_35_iv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.failure_not_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_83": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.eq_12_84_event": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_7_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_10_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_11_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_14_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_15_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_15_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_16_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_16_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.InstrumentalVariables.exercise_12_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANInstrumentalVariables/Endogeneity.lean": "e0f00c26a076f3c922ceef0d35e8b3aad555118cc31bd9df57f7683b8555206f",
+    "HANInstrumentalVariables/Identification.lean": "f5c3d931c11e40247a04ed1a19fa84578f66ed22fca5acc4676169ad7ca5ec3c",
+    "HANInstrumentalVariables/Estimators.lean": "739dac1391a18934ecc9c0c6a9081d2da6adc57a4871afa5fd9450558700d16a",
+    "HANInstrumentalVariables/LIML.lean": "76054327172512593dcbe2c1c5fa735b4f501c3057c265eb47a14bf10e77fe9e",
+    "HANInstrumentalVariables/Asymptotics.lean": "b5fbd7be37954d35ce5f5348739f9b6f73da12d4f5fbb96528fbfc69a46e4910",
+    "HANInstrumentalVariables/Instance.lean": "543c9404bfe5587dd3587bcd6a807648b75751a0f94753736fc60dcee9706717",
+    "HANInstrumentalVariables/Variance.lean": "eff40388a12db005703c7c0316497243208c3bff091ab3b0cea0604f82b250dc",
+    "HANInstrumentalVariables/Generated.lean": "fc0644eff193d60473a39220db92362451715ec071c9b760e80c97513dd87caa",
+    "HANInstrumentalVariables/Exact.lean": "c7c9ab10333d8edc26696aca3daa19708ae4baac4f999fc1094fbf602f187b6c",
+    "HANInstrumentalVariables/Tests.lean": "259f238f4a584a46045c34db22e866943af7bae7ad92c4bbabcb0e4dc1a89f92",
+    "HANInstrumentalVariables/DWH.lean": "7c3ac57bed331ba728f174d40a451454cb3de4ebfd4946ca803d978f87f873be",
+    "HANInstrumentalVariables/LATE.lean": "4191ee23466c284d1532f2fe2689d328def176412705bf8bb1f7d3bd65d9bdda",
+    "HANInstrumentalVariables/WeakIV.lean": "f72a5a63dae7fb35d56e19ee78d01f9fafd45f445374037a86139c4580bdb4f8",
+    "HANInstrumentalVariables/Exercises.lean": "c3ba4e6e46a4e86589fcfb0ec83ece82d496200f9f5d1b79a085ab1542322592",
+    "HANInstrumentalVariables.lean": "8b644491d3f572307583819b8de8af30de3a7426a7b2f2832b4a6ce01f6b8a51",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "a0ebe41e21c8b8108787a393aa534eb7bb38d85fe072ef19d15ce3e827cf3a96",
+    "lake-manifest.json": "26214f236c5905fa17fb7b6fa1517a433b4e45ac1dc41793d532efd73b3ff606",
+    "proof-manifest.json": "1990fcf59e6664e042d49d707d6c184b8ab53e53bbf34c6fd9de5df9a205a171",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "28efb323471d2939ae67ab3933bb2f9f7297748dedbdfbb53d6dbd7e69991c2c",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hansen Chapter 12: instruments and identification, IV, 2SLS and LIML, asymptotic theory, generated regressors, control functions, endogeneity and overidentification tests, LATE, and weak instruments.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 12"
+}

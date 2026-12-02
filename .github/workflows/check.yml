@@ -36,6 +36,7 @@ jobs:
           - Hansen/HypothesisTesting
           - Hansen/Resampling
           - Hansen/MultivariateRegression
+          - Hansen/InstrumentalVariables
     defaults:
       run:
         working-directory: ${{ matrix.project }}

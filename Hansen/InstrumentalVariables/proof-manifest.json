@@ -1,0 +1,37 @@
+{
+  "library": "HANInstrumentalVariables",
+  "modules": [
+    "HANInstrumentalVariables/Endogeneity.lean",
+    "HANInstrumentalVariables/Identification.lean",
+    "HANInstrumentalVariables/Estimators.lean",
+    "HANInstrumentalVariables/LIML.lean",
+    "HANInstrumentalVariables/Asymptotics.lean",
+    "HANInstrumentalVariables/Instance.lean",
+    "HANInstrumentalVariables/Variance.lean",
+    "HANInstrumentalVariables/Generated.lean",
+    "HANInstrumentalVariables/Exact.lean",
+    "HANInstrumentalVariables/Tests.lean",
+    "HANInstrumentalVariables/DWH.lean",
+    "HANInstrumentalVariables/LATE.lean",
+    "HANInstrumentalVariables/WeakIV.lean",
+    "HANInstrumentalVariables/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANInstrumentalVariables/Endogeneity.lean": 6,
+    "HANInstrumentalVariables/Identification.lean": 12,
+    "HANInstrumentalVariables/Estimators.lean": 17,
+    "HANInstrumentalVariables/LIML.lean": 15,
+    "HANInstrumentalVariables/Asymptotics.lean": 17,
+    "HANInstrumentalVariables/Instance.lean": 9,
+    "HANInstrumentalVariables/Variance.lean": 3,
+    "HANInstrumentalVariables/Generated.lean": 6,
+    "HANInstrumentalVariables/Exact.lean": 2,
+    "HANInstrumentalVariables/Tests.lean": 8,
+    "HANInstrumentalVariables/DWH.lean": 5,
+    "HANInstrumentalVariables/LATE.lean": 11,
+    "HANInstrumentalVariables/WeakIV.lean": 7,
+    "HANInstrumentalVariables/Exercises.lean": 17
+  },
+  "scope": "Hansen Chapter 12: instruments and identification, IV, 2SLS and LIML, asymptotic theory, generated regressors, control functions, endogeneity and overidentification tests, LATE, and weak instruments.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 12"
+}
