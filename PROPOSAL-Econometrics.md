@@ -96,7 +96,7 @@ They found **about 150 printed errors**, about 135 of them in Hansen. About 15 a
 **Target.** The new repository `LeanEconomics/LeanEconometrics`, cloned to
 `~/Dropbox/Matlab_Codes/MyProjects/LeanEconomicsProject/LeanEconometrics` (only `LICENSE` so far).
 
-Status: decisions settled by the user 2026-12-01 ("Yes, as proposed": every §4 item as proposed); Phase 0 scaffold done 2026-12-01; Projects done: F1, F2, F3, F4, F5, F6, HAY1, HAY2, HAY3, HAY4, HAY5, HAY6, HAY7, HAY8, HAY9, HAY10, HAN2, HAN3, HAN4, HAN5.
+Status: decisions settled by the user 2026-12-01 ("Yes, as proposed": every §4 item as proposed); Phase 0 scaffold done 2026-12-01; Projects done: F1, F2, F3, F4, F5, F6, HAY1, HAY2, HAY3, HAY4, HAY5, HAY6, HAY7, HAY8, HAY9, HAY10, HAN2, HAN3, HAN4, HAN5, HAN6.
 
 ---
 
@@ -178,7 +178,7 @@ DynamicProgramming. F6 needs F4–F5.
 
 ### 2.3 Hansen
 
-Ch 1 has no theorems; its two definitions go into F4.
+Ch 1 has no theorems; its two definitions go into F4. Ch 6 (a review chapter with no proofs or exercises) is proved in full by F4 (`theorem_6_1`–`theorem_6_15`), so it has no project of its own; its README row points to F4.
 
 | Ch | Project | Content | Est. | Diff. | Main reuse / obstacle |
 | ---: | --- | --- | ---: | --- | --- |
