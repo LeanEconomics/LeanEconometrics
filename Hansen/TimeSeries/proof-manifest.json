@@ -1,0 +1,27 @@
+{
+  "library": "HANTimeSeries",
+  "modules": [
+    "HANTimeSeries/Mixing.lean",
+    "HANTimeSeries/MixingInequalities.lean",
+    "HANTimeSeries/MixingErgodic.lean",
+    "HANTimeSeries/MixingCLT.lean",
+    "HANTimeSeries/AR2.lean",
+    "HANTimeSeries/Trends.lean",
+    "HANTimeSeries/Estimation.lean",
+    "HANTimeSeries/Exercises.lean",
+    "HANTimeSeries/Instances.lean"
+  ],
+  "theorem_counts": {
+    "HANTimeSeries/Mixing.lean": 29,
+    "HANTimeSeries/MixingInequalities.lean": 15,
+    "HANTimeSeries/MixingErgodic.lean": 9,
+    "HANTimeSeries/MixingCLT.lean": 8,
+    "HANTimeSeries/AR2.lean": 12,
+    "HANTimeSeries/Trends.lean": 6,
+    "HANTimeSeries/Estimation.lean": 14,
+    "HANTimeSeries/Exercises.lean": 16,
+    "HANTimeSeries/Instances.lean": 5
+  },
+  "scope": "Hansen Chapter 14 (Time Series): strong mixing, Davydov's covariance inequalities, the mixing CLT, AR(2) stationarity, time trends, AR and time-series least squares, and the analytic exercises; results already in F5 are cited there.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 14"
+}

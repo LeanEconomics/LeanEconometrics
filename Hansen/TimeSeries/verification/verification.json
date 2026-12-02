@@ -1,0 +1,1354 @@
+{
+  "checked_at_utc": "2026-12-02T23:22:11.358596+00:00",
+  "theorems": 114,
+  "module_theorems": {
+    "HANTimeSeries/Mixing.lean": 29,
+    "HANTimeSeries/MixingInequalities.lean": 15,
+    "HANTimeSeries/MixingErgodic.lean": 9,
+    "HANTimeSeries/MixingCLT.lean": 8,
+    "HANTimeSeries/AR2.lean": 12,
+    "HANTimeSeries/Trends.lean": 6,
+    "HANTimeSeries/Estimation.lean": 14,
+    "HANTimeSeries/Exercises.lean": 16,
+    "HANTimeSeries/Instances.lean": 5
+  },
+  "audited_declarations": 131,
+  "declarations": [
+    {
+      "name": "Hansen.TimeSeries.mixDisc",
+      "kind": "def",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_disc_le_one",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.IsAlphaBound",
+      "kind": "def",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_isAlphaBound_symm",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_isAlphaBound_mono",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.pastSigma",
+      "kind": "abbrev",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.futSigma",
+      "kind": "abbrev",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_measurable_past",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_measurable_fut",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_pastSigma_le",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_futSigma_le",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.alphaMix",
+      "kind": "def",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_le_alphaMix",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_isAlphaBound_alphaMix",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_alphaMix_nonneg",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_alphaMix_le",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_alphaMix_le_one",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.IsStrongMixing",
+      "kind": "def",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_14_alpha",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_14_mixing",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mixWindow",
+      "kind": "def",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_window_past",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_window_fut",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_12",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_12_summable",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_12_rate",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mixCov",
+      "kind": "def",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_cov_comm",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mixSign",
+      "kind": "def",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_abs_sign_le",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_sign_mul_self",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_sign_measurable",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_integral_mul_condExp",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_integral_abs_condExp",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_abs_cov_le_condExp",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_integral_mul_centred",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_cov_sign_le",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_cov_bdd_le",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Mixing.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mixNorm",
+      "kind": "def",
+      "module": "HANTimeSeries/MixingInequalities.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_norm_nonneg",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingInequalities.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_integrable_abs_rpow",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingInequalities.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_cov_add_right",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingInequalities.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_abs_cov_le_L1",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingInequalities.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_tail_le",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingInequalities.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_trunc_algebra",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingInequalities.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_cov_bdd_Lr",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingInequalities.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_memLp_abs",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingInequalities.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_integral_abs_le_norm",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingInequalities.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_tail_rpow_le",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingInequalities.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_cov_Lr_Lq_pos",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingInequalities.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_cov_eq_zero_of_norm",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingInequalities.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_cov_Lr_Lq",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingInequalities.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_condExp_L1",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingInequalities.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_condExp_L2",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingInequalities.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_cyl_past",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingErgodic.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_cyl_fut",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingErgodic.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_ergodic",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingErgodic.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_14",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingErgodic.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_fst_past",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingErgodic.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_snd_fut",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingErgodic.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_13_1",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingErgodic.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_13_2",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingErgodic.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_13_3",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingErgodic.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_norm_stationary",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.eq_14_17_bound",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.eq_14_17",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_gordinInfo_le",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_strongMixing_of_summable",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_gordin_bound",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_sqrt_sub_le",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_15",
+      "kind": "theorem",
+      "module": "HANTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ar2Coef",
+      "kind": "def",
+      "module": "HANTimeSeries/AR2.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.eq_14_33_det",
+      "kind": "theorem",
+      "module": "HANTimeSeries/AR2.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ar2_triangle_of_roots",
+      "kind": "theorem",
+      "module": "HANTimeSeries/AR2.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ar2_roots_of_triangle",
+      "kind": "theorem",
+      "module": "HANTimeSeries/AR2.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_22_iff",
+      "kind": "theorem",
+      "module": "HANTimeSeries/AR2.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ar2_sum",
+      "kind": "theorem",
+      "module": "HANTimeSeries/AR2.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ar2_isStableAR_iff",
+      "kind": "theorem",
+      "module": "HANTimeSeries/AR2.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_22",
+      "kind": "theorem",
+      "module": "HANTimeSeries/AR2.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.eq_14_32_stationary",
+      "kind": "theorem",
+      "module": "HANTimeSeries/AR2.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.samuelson_real_iff",
+      "kind": "theorem",
+      "module": "HANTimeSeries/AR2.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.samuelson_real_printed_false",
+      "kind": "theorem",
+      "module": "HANTimeSeries/AR2.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.exercise_14_9_a",
+      "kind": "theorem",
+      "module": "HANTimeSeries/AR2.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.exercise_14_10_a",
+      "kind": "theorem",
+      "module": "HANTimeSeries/AR2.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.trend_sum_eq",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Trends.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.trend_lower",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Trends.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.trend_upper",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Trends.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_36",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Trends.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_36_one",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Trends.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_36_two",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Trends.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ts_olsAssumptions",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_35",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ts_g_memLp_two",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_35_mds",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.arRegX",
+      "kind": "def",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.arRegY",
+      "kind": "def",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ts_arRegX_zero",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ts_arRegX_succ",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ts_linearIndependent_lags",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.tsRegL2",
+      "kind": "def",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ts_regL2_ae",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ts_sigmaXX_gram",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ts_regL2_linearIndependent",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_28",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ts_ar_stat_erg",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ts_arRegX_memLp",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_29",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Estimation.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.maqProc",
+      "kind": "def",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.eq_maq_autocov",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.eq_maq_rho",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.exercise_14_6",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.exercise_14_7",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.exercise_14_7_printed_false",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ma1_rho_inv",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ma1_rho_example",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.ma2_rho_inv",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.arma11_cancel",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.exercise_14_10_printed",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.exercise_14_11",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.exercise_14_11_mu",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.exercise_14_12",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.exercise_14_13_b",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.exercise_14_13_c",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.exercise_14_16",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.mix_summable_iid",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Instances.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.instGauss",
+      "kind": "abbrev",
+      "module": "HANTimeSeries/Instances.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.instU",
+      "kind": "def",
+      "module": "HANTimeSeries/Instances.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.inst_memLp",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Instances.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_15_instance",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Instances.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.inst_gaussian_projErr",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Instances.lean"
+    },
+    {
+      "name": "Hansen.TimeSeries.theorem_14_29_instance",
+      "kind": "theorem",
+      "module": "HANTimeSeries/Instances.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.TimeSeries.mixDisc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_disc_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.IsAlphaBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_isAlphaBound_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_isAlphaBound_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.pastSigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.futSigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_measurable_past": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_measurable_fut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_pastSigma_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_futSigma_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.alphaMix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_le_alphaMix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_isAlphaBound_alphaMix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_alphaMix_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_alphaMix_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_alphaMix_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.IsStrongMixing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_14_alpha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_14_mixing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mixWindow": [],
+    "Hansen.TimeSeries.mix_window_past": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_window_fut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_12_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_12_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mixCov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_cov_comm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mixSign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_abs_sign_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_sign_mul_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_sign_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_integral_mul_condExp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_integral_abs_condExp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_abs_cov_le_condExp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_integral_mul_centred": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_cov_sign_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_cov_bdd_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mixNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_norm_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_integrable_abs_rpow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_cov_add_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_abs_cov_le_L1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_tail_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_trunc_algebra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_cov_bdd_Lr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_memLp_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_integral_abs_le_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_tail_rpow_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_cov_Lr_Lq_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_cov_eq_zero_of_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_cov_Lr_Lq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_condExp_L1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_condExp_L2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_cyl_past": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_cyl_fut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_ergodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_fst_past": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_snd_fut": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_13_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_13_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_13_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_norm_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.eq_14_17_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.eq_14_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_gordinInfo_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_strongMixing_of_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_gordin_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_sqrt_sub_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ar2Coef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.eq_14_33_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ar2_triangle_of_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ar2_roots_of_triangle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_22_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ar2_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ar2_isStableAR_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.eq_14_32_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.samuelson_real_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.samuelson_real_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.exercise_14_9_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.exercise_14_10_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.trend_sum_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.trend_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.trend_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_36": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_36_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_36_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ts_olsAssumptions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_35": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ts_g_memLp_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_35_mds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.arRegX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.arRegY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ts_arRegX_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ts_arRegX_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ts_linearIndependent_lags": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.tsRegL2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ts_regL2_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ts_sigmaXX_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ts_regL2_linearIndependent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_28": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ts_ar_stat_erg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ts_arRegX_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_29": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.maqProc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.eq_maq_autocov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.eq_maq_rho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.exercise_14_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.exercise_14_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.exercise_14_7_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ma1_rho_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ma1_rho_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.ma2_rho_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.arma11_cancel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.exercise_14_10_printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.exercise_14_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.exercise_14_11_mu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.exercise_14_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.exercise_14_13_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.exercise_14_13_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.exercise_14_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.mix_summable_iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.instGauss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.instU": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.inst_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_15_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.inst_gaussian_projErr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.TimeSeries.theorem_14_29_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANTimeSeries/Mixing.lean": "9c62b3d1d94e94afef46d98c9d34c82a45a12a5c125a9176623cfdfbef4f26c0",
+    "HANTimeSeries/MixingInequalities.lean": "eafce02e70105d867f6a1086a0e52f973e0892ff3665329f68fc07e87ba0eb03",
+    "HANTimeSeries/MixingErgodic.lean": "82bc3ecd70ce091476399ae36d3afbd7048ef1433a10db84d47707883df55251",
+    "HANTimeSeries/MixingCLT.lean": "332facdaf985fc7c89e3393cc8fd8f888edf9d42dcbeb378d1800136e89fb79e",
+    "HANTimeSeries/AR2.lean": "7d19713faec91c11095537f8d096e1fbf0428f21a5444da13f2edd48883c318e",
+    "HANTimeSeries/Trends.lean": "da4cd19d6112c6754f25ea22a062ce0898b92d21221d2afc79e4aa91d122ca12",
+    "HANTimeSeries/Estimation.lean": "507adf0cb56500b88bbd2e92d24f5e1fa7543872db534c5db45f7135af4ca7af",
+    "HANTimeSeries/Exercises.lean": "d70c2c06f4b26c2f76b3a92c37616f847f97df1441823877ea7eed3354cf21c8",
+    "HANTimeSeries/Instances.lean": "ddbb868e5d351d544b609f5a5d9db9567095a09baaaa0b5f8556b9ca988754d3",
+    "HANTimeSeries.lean": "df4185df5e47b2a9e97e81da25991c89b084faaf0c58c21498d5bbe373c41814",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "1257c970414016fb906af99d0cb98038a3482261e85f6025544b124a74ca27c8",
+    "lake-manifest.json": "2bf86dc657469b63c1245ebd0549ccb49e0d0f03854d85b847ab4eae2aaf60ea",
+    "proof-manifest.json": "275713e6d6e951a1726d4a1e0bd51224021f7325bc35ca5bf0a180f3f037fdd4",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "db9329acabd362b2f353f79e089c40769dab2e7df936109e7d2884a8cd249e24",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hansen Chapter 14 (Time Series): strong mixing, Davydov's covariance inequalities, the mixing CLT, AR(2) stationarity, time trends, AR and time-series least squares, and the analytic exercises; results already in F5 are cited there.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 14"
+}
