@@ -1,0 +1,2338 @@
+{
+  "checked_at_utc": "2026-12-02T14:16:58.785939+00:00",
+  "theorems": 178,
+  "module_theorems": {
+    "HANAsymptoticLeastSquares/Setup.lean": 15,
+    "HANAsymptoticLeastSquares/Instance.lean": 18,
+    "HANAsymptoticLeastSquares/Consistency.lean": 7,
+    "HANAsymptoticLeastSquares/Normality.lean": 10,
+    "HANAsymptoticLeastSquares/JointDistribution.lean": 18,
+    "HANAsymptoticLeastSquares/VarianceEstimation.lean": 15,
+    "HANAsymptoticLeastSquares/Leverage.lean": 15,
+    "HANAsymptoticLeastSquares/AlternativeHC.lean": 10,
+    "HANAsymptoticLeastSquares/Functions.lean": 9,
+    "HANAsymptoticLeastSquares/Inference.lean": 20,
+    "HANAsymptoticLeastSquares/Edgeworth.lean": 3,
+    "HANAsymptoticLeastSquares/Exercises.lean": 9,
+    "HANAsymptoticLeastSquares/ExercisesB.lean": 15,
+    "HANAsymptoticLeastSquares/ExercisesC.lean": 14
+  },
+  "audited_declarations": 228,
+  "declarations": [
+    {
+      "name": "Hansen.AsymptoticLeastSquares.qXY",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.projCoef",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption71",
+      "kind": "structure",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption71.mk",
+      "kind": "constructor",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption71.sample",
+      "kind": "projection",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption71.y_sq",
+      "kind": "projection",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption71.x_sq",
+      "kind": "projection",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption71.posDef",
+      "kind": "projection",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption72",
+      "kind": "structure",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption72.mk",
+      "kind": "constructor",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption72.sample",
+      "kind": "projection",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption72.y_four",
+      "kind": "projection",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption72.x_four",
+      "kind": "projection",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption72.posDef",
+      "kind": "projection",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.setup_holder_four",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption72.toAssumption71",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption71.meas_y",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption71.meas_x",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.setup_integral_comp",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.setup_err_memLp",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.setup_g_integrable",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.setup_orth",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.setup_olsAssumptions",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.setup_coord_memLp",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.setup_err_memLp_four",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.setup_g_memLp_two",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.setup_assumption26",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.setup_g_randomSample",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.setup_mds",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Setup.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insthLaw",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insthP",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insthX",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insthY",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_isProbabilityMeasure_law",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_isProbabilityMeasure",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_randomSample",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_integral_eq",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_memLp_fst",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_memLp_snd",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_holder_eight",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_integral_mul",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_integral_sq",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_integral_four_pos",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_x_apply",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_sigmaXX",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_qXY",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_projCoef",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_omega",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_omega_pos",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_assumption72",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insto_assumption72",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Instance.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.cons_plim_sxy",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_1",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.cons_olsB_eq",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_3",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.theorem_7_1",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_2",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_4",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.normal_smat_apply",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.theorem_7_2",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_5",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.theorem_7_3",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.normal_avar_posSemidef",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.normal_isOp",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.normal_omega_eq",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_11",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.normal_sandwich_eq",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_9",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jd_homo_two",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jd_homo_two_neg",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jdX1",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jdX2",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jdProb",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jdS2",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jdE",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jd_prob",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_4",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jd_example_x2",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jd_example_moments",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jd_example_qinv",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jd_example_vbeta",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jd_example_corr",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jd_example_printed_false",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jd_homo_cov12",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jd_sandwich_blocks",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jd_offdiag_forms",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_5",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_14",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_15",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_16",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.jd_selector",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/JointDistribution.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.sigma2Hat",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_17",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_18",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.theorem_7_4",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.theorem_7_5",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.omegaHat",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.vHC0",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.vest_vHC0_eq",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.vest_vHom_eq",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.theorem_7_6",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.vest_abs_coord_le",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.vest_abs_mul_coord_le",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_21",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_22",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_23",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.vest_holder_moment",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.vest_tendstoInMeasure_of_abs_le",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_20",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/VarianceEstimation.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.lev_maxNorm_nonneg",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.lev_maxNorm_le",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.lev_maxNorm_zero",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.lev_tendstoInMeasure_of_abs_le_on",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_39",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_40",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.lev_bounded_regressor",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.residMax",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.lev_residMax_le",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.theorem_7_16",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.lev",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.levMax",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.lev_eq_leverage",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.lev_abs_quad_le",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_42",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.lev_levMax_le",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.theorem_7_17",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_24",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Leverage.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.omegaW",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/AlternativeHC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.omegaBar",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/AlternativeHC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.omegaTilde",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/AlternativeHC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.vHC1",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/AlternativeHC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.vHC2",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/AlternativeHC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.vHC3",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/AlternativeHC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.ahc_vHC1_eq",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/AlternativeHC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.ahc_sandwich_eq",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/AlternativeHC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.ahc_vHC2_eq",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/AlternativeHC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.ahc_vHC3_eq",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/AlternativeHC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.ahc_abs_mul_le_sum",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/AlternativeHC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.ahc_entry_bound",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/AlternativeHC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.ahc_weight_bound_one",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/AlternativeHC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.ahc_weight_bound_two",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/AlternativeHC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.ahc_plim_omegaW",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/AlternativeHC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.theorem_7_7",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/AlternativeHC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption73",
+      "kind": "structure",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption73.mk",
+      "kind": "constructor",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption73.meas",
+      "kind": "projection",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption73.measR",
+      "kind": "projection",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption73.deriv",
+      "kind": "projection",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption73.cont",
+      "kind": "projection",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.Assumption73.rank",
+      "kind": "projection",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.func_linear_assumption73",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.theorem_7_8",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.theorem_7_9",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_26",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.func_ratio_vtheta",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.func_measurable_omegaHat",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.func_measurable_vHC0",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.vTheta",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.theorem_7_10",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_29",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Functions.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.seTheta",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.tStat",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.ciTheta",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.waldTheta",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.inf_measurable_vTheta",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.inf_measurable_tStat",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.inf_coord_clt",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.inf_div_sqrt_eq",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.theorem_7_11",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_34",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.inf_continuousAt_abs_cdf",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.inf_mem_ci_iff",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.inf_prob_nonpos",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.theorem_7_12",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.inf_ci_coverage_alpha",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.eq_7_36",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.inf_wald_eq_tsq",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.theorem_7_13",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.inf_homo_posDef",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.theorem_7_14",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.inf_region_coverage",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insth_assumption74",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insto_projCoef",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.insto_homoskedastic",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Inference.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.edge_cramer_printed_false",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Edgeworth.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.edge_two_sided",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Edgeworth.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.edge_one_sided",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Edgeworth.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.ex_integral_coord_inner",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_1",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.ridge",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.ex_ridge_eq",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.ex_plim_sxx_add",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_2",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_3",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_6",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_7_a",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_7_bc",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exb_scalar_clt",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exb_integral_mul_eq_zero",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_8",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_9_a_ols",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_9_a_tilde",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_23",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_11_a",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_12",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_13",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_13_se",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_14",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_14_vtheta",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_16",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_17_a",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_17_c",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesB.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.wY",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.wX",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exc_sxx_wX",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exc_sxy_w",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_20_a",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exc_sigmaXX_w",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exc_qXY_w",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exc_smat_w",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_20",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_25",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_27",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_27_needs_rank",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exc_ratio_plim",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_24",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_15",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_22_a",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.AsymptoticLeastSquares.qXY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.projCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption71": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption71.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption71.sample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption71.y_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption71.x_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption71.posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption72": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption72.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption72.sample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption72.y_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption72.x_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption72.posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.setup_holder_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption72.toAssumption71": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption71.meas_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption71.meas_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.setup_integral_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.setup_err_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.setup_g_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.setup_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.setup_olsAssumptions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.setup_coord_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.setup_err_memLp_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.setup_g_memLp_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.setup_assumption26": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.setup_g_randomSample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.setup_mds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insthLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insthP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insthX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insthY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_isProbabilityMeasure_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_isProbabilityMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_randomSample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_integral_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_memLp_fst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_memLp_snd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_holder_eight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_integral_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_integral_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_integral_four_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_x_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_sigmaXX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_qXY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_projCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_omega": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_omega_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_assumption72": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insto_assumption72": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.cons_plim_sxy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.cons_olsB_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.theorem_7_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.normal_smat_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.theorem_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.theorem_7_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.normal_avar_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.normal_isOp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.normal_omega_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.normal_sandwich_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jd_homo_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jd_homo_two_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jdX1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jdX2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jdProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jdS2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jdE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jd_prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jd_example_x2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jd_example_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jd_example_qinv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jd_example_vbeta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jd_example_corr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jd_example_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jd_homo_cov12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jd_sandwich_blocks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jd_offdiag_forms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.jd_selector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.sigma2Hat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.theorem_7_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.theorem_7_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.omegaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.vHC0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.vest_vHC0_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.vest_vHom_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.theorem_7_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.vest_abs_coord_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.vest_abs_mul_coord_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.vest_holder_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.vest_tendstoInMeasure_of_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.lev_maxNorm_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.lev_maxNorm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.lev_maxNorm_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.lev_tendstoInMeasure_of_abs_le_on": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_39": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_40": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.lev_bounded_regressor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.residMax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.lev_residMax_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.theorem_7_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.lev": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.levMax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.lev_eq_leverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.lev_abs_quad_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_42": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.lev_levMax_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.theorem_7_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.omegaW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.omegaBar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.omegaTilde": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.vHC1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.vHC2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.vHC3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.ahc_vHC1_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.ahc_sandwich_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.ahc_vHC2_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.ahc_vHC3_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.ahc_abs_mul_le_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.ahc_entry_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.ahc_weight_bound_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.ahc_weight_bound_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.ahc_plim_omegaW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.theorem_7_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption73": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption73.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption73.meas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption73.measR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption73.deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption73.cont": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.Assumption73.rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.func_linear_assumption73": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.theorem_7_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.theorem_7_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_26": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.func_ratio_vtheta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.func_measurable_omegaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.func_measurable_vHC0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.vTheta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.theorem_7_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_29": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.seTheta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.tStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.ciTheta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.waldTheta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.inf_measurable_vTheta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.inf_measurable_tStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.inf_coord_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.inf_div_sqrt_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.theorem_7_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_34": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.inf_continuousAt_abs_cdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.inf_mem_ci_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.inf_prob_nonpos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.theorem_7_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.inf_ci_coverage_alpha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.eq_7_36": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.inf_wald_eq_tsq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.theorem_7_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.inf_homo_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.theorem_7_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.inf_region_coverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insth_assumption74": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insto_projCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.insto_homoskedastic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.edge_cramer_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.edge_two_sided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.edge_one_sided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.ex_integral_coord_inner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.ridge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.ex_ridge_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.ex_plim_sxx_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_7_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_7_bc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exb_scalar_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exb_integral_mul_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_9_a_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_9_a_tilde": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_11_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_13_se": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_14_vtheta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_17_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_17_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.wY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.wX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exc_sxx_wX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exc_sxy_w": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_20_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exc_sigmaXX_w": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exc_qXY_w": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exc_smat_w": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_27": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_27_needs_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exc_ratio_plim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_22_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANAsymptoticLeastSquares/Setup.lean": "f473db9fad5428501362d508831223dc9062dd59766571de3e26bcda512ea70d",
+    "HANAsymptoticLeastSquares/Instance.lean": "b0444bffac8d6f684d468713be97c4a9f21b43b9339ba0957e98c9a03d72cfac",
+    "HANAsymptoticLeastSquares/Consistency.lean": "7590692619c81e030533a88de3dc4963869b75f6925a64e2ee645a128cc6ceaf",
+    "HANAsymptoticLeastSquares/Normality.lean": "5aed23896cfb16d2b777905fd37f4c9954f3afca09ef1a0eace650f08959f21d",
+    "HANAsymptoticLeastSquares/JointDistribution.lean": "0d2ddaec09617ab0203fdab60a4d08c15ffab4db2ff3d05839ad6fc861fc7570",
+    "HANAsymptoticLeastSquares/VarianceEstimation.lean": "9f4f7bd8700921ad01b7a7a0921eff1d226cef501108c6b4e51f09fb16e9329b",
+    "HANAsymptoticLeastSquares/Leverage.lean": "42630ddff0997c3719bc3cc6cf77743dc8ae5d9a97ef919de178416f4957324a",
+    "HANAsymptoticLeastSquares/AlternativeHC.lean": "b88eaa5d317632ffe46c0b5ebb0e8a316cb9aa45c7f720cd51dcd38542f4db12",
+    "HANAsymptoticLeastSquares/Functions.lean": "8d65d4a942363e9b7c6d1d9aef6cfa615b5ce2b78a3ec9b78c193deb8d947c53",
+    "HANAsymptoticLeastSquares/Inference.lean": "4c87ff2406e07532f67845a9c6cbb25da8ce1efd6165144ca0a7aab17746b823",
+    "HANAsymptoticLeastSquares/Edgeworth.lean": "4faf2d44e9e6f12e3df26f307d19fd463c30fcbc155460edf10e24e5c4647856",
+    "HANAsymptoticLeastSquares/Exercises.lean": "6dab9dc090b156460297f1b571766e2b0f03df689bbca347a904ce276c663eb4",
+    "HANAsymptoticLeastSquares/ExercisesB.lean": "4767e2efe281ab49955fc8c37002ce9cef3b63803d8ea794b0281eefdf1650a3",
+    "HANAsymptoticLeastSquares/ExercisesC.lean": "9516c1c118aad90cf3a5756a239fc9d11f142c1a9e38db2ef746ac6fcc18630e",
+    "HANAsymptoticLeastSquares.lean": "bd49260545e3b725b5cdd6e5003fb50e1b1c6278b1a2b5552d03b9116520736c",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "1b0826513c4483b360fb4e2128be3b017d8aeaf449e0b9a0fb461f711d8f5f9b",
+    "lake-manifest.json": "2ffe0ac1a7ab403e7d3e0c9bd310a706d310407903c9249e4b316c33c10d7640",
+    "proof-manifest.json": "b1e8dfb8e2416efb93cd95a74e30bcc967de0414427004b1f7f15397d6116d45",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "3b94cab23eb12b29053358beb794ea13c0e6cf090b93e4ec2c3fad358bd6fd96",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hansen Chapter 7: consistency and asymptotic normality of least squares for the projection coefficient under iid sampling, covariance matrix estimation, functions of parameters, t and Wald statistics, and uniform residual and leverage bounds.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 7"
+}

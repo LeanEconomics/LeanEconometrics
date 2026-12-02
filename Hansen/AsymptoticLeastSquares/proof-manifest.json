@@ -1,0 +1,37 @@
+{
+  "library": "HANAsymptoticLeastSquares",
+  "modules": [
+    "HANAsymptoticLeastSquares/Setup.lean",
+    "HANAsymptoticLeastSquares/Instance.lean",
+    "HANAsymptoticLeastSquares/Consistency.lean",
+    "HANAsymptoticLeastSquares/Normality.lean",
+    "HANAsymptoticLeastSquares/JointDistribution.lean",
+    "HANAsymptoticLeastSquares/VarianceEstimation.lean",
+    "HANAsymptoticLeastSquares/Leverage.lean",
+    "HANAsymptoticLeastSquares/AlternativeHC.lean",
+    "HANAsymptoticLeastSquares/Functions.lean",
+    "HANAsymptoticLeastSquares/Inference.lean",
+    "HANAsymptoticLeastSquares/Edgeworth.lean",
+    "HANAsymptoticLeastSquares/Exercises.lean",
+    "HANAsymptoticLeastSquares/ExercisesB.lean",
+    "HANAsymptoticLeastSquares/ExercisesC.lean"
+  ],
+  "theorem_counts": {
+    "HANAsymptoticLeastSquares/Setup.lean": 15,
+    "HANAsymptoticLeastSquares/Instance.lean": 18,
+    "HANAsymptoticLeastSquares/Consistency.lean": 7,
+    "HANAsymptoticLeastSquares/Normality.lean": 10,
+    "HANAsymptoticLeastSquares/JointDistribution.lean": 18,
+    "HANAsymptoticLeastSquares/VarianceEstimation.lean": 15,
+    "HANAsymptoticLeastSquares/Leverage.lean": 15,
+    "HANAsymptoticLeastSquares/AlternativeHC.lean": 10,
+    "HANAsymptoticLeastSquares/Functions.lean": 9,
+    "HANAsymptoticLeastSquares/Inference.lean": 20,
+    "HANAsymptoticLeastSquares/Edgeworth.lean": 3,
+    "HANAsymptoticLeastSquares/Exercises.lean": 9,
+    "HANAsymptoticLeastSquares/ExercisesB.lean": 15,
+    "HANAsymptoticLeastSquares/ExercisesC.lean": 14
+  },
+  "scope": "Hansen Chapter 7: consistency and asymptotic normality of least squares for the projection coefficient under iid sampling, covariance matrix estimation, functions of parameters, t and Wald statistics, and uniform residual and leverage bounds.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 7"
+}
