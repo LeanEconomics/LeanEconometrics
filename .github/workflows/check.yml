@@ -25,6 +25,7 @@ jobs:
           - Hayashi/SerialCorrelation
           - Hayashi/ExtremumEstimators
           - Hayashi/MaximumLikelihoodExamples
+          - Hayashi/UnitRoots
     defaults:
       run:
         working-directory: ${{ matrix.project }}

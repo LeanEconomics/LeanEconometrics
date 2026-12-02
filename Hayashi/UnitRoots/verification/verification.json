@@ -1,0 +1,3703 @@
+{
+  "checked_at_utc": "2026-12-02T09:49:23.707034+00:00",
+  "theorems": 279,
+  "module_theorems": {
+    "HAYUnitRoots/WienerProcess.lean": 36,
+    "HAYUnitRoots/PartialSumProcess.lean": 10,
+    "HAYUnitRoots/SampleMoments.lean": 10,
+    "HAYUnitRoots/Proposition92.lean": 18,
+    "HAYUnitRoots/DickeyFuller.lean": 18,
+    "HAYUnitRoots/DickeyFullerTrend.lean": 34,
+    "HAYUnitRoots/BeveridgeNelson.lean": 14,
+    "HAYUnitRoots/LinearI1.lean": 9,
+    "HAYUnitRoots/Trends.lean": 13,
+    "HAYUnitRoots/ReviewQuestions.lean": 12,
+    "HAYUnitRoots/Exercises.lean": 10,
+    "HAYUnitRoots/AugmentedDF.lean": 15,
+    "HAYUnitRoots/ADFRegression.lean": 4,
+    "HAYUnitRoots/ADFLimit.lean": 10,
+    "HAYUnitRoots/ADFTools.lean": 10,
+    "HAYUnitRoots/ADFLinear.lean": 22,
+    "HAYUnitRoots/ADFDeterministic.lean": 5,
+    "HAYUnitRoots/ADFIntercept.lean": 20,
+    "HAYUnitRoots/ADFExercises.lean": 9
+  },
+  "audited_declarations": 364,
+  "declarations": [
+    {
+      "name": "Hayashi.UnitRoots.pathExt",
+      "kind": "def",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.pathExt_coe",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.continuous_pathExt_uncurry",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.continuous_pathExt",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.abs_pathExt_le",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.pathExt_sub",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.pathExt_smul",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wInt",
+      "kind": "def",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wLinInt",
+      "kind": "def",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wSqInt",
+      "kind": "def",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.continuous_wInt",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.continuous_wLinInt",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.continuous_wSqInt",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wiener_integral_lin",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wiener_integral_r_lin",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wiener_integral_sq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.idPath",
+      "kind": "def",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.pathExt_idPath",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.demeanPath",
+      "kind": "def",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.detrendA",
+      "kind": "def",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.detrendD",
+      "kind": "def",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.detrendPath",
+      "kind": "def",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.detrendA_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.detrendD_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.pathExt_demeanPath",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.pathExt_detrendPath",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wiener_integral_congr",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wInt_demeanPath",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wSqInt_demeanPath",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wInt_detrendPath",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wLinInt_detrendPath",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wSqInt_detrendPath",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wInt_eq_detrendA_add",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.demeanPath_apply",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.detrendPath_apply",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.def_9_3_zero",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.def_9_3_increment",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.def_9_3_one",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.def_9_3_continuous",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wienerMeasure_eval_one_eq_zero",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wiener_eq_zero_of_integral_sq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wienerMeasure_wSqInt_eq_zero",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wienerMeasure_wSqInt_demeanPath_eq_zero",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wienerMeasure_map_half_sub",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wienerMeasure_wSqInt_detrendPath_eq_zero",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/WienerProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.psum_riemann_bound",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/PartialSumProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.psum_polygonal_near",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/PartialSumProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.psum_abs_le_norm",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/PartialSumProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.psum_wInt_sub",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/PartialSumProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.psum_wLinInt_sub",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/PartialSumProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.psum_wSqInt_sub",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/PartialSumProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.psum_sum_abs_sq_le",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/PartialSumProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.fclt_iid",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/PartialSumProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.psum_abs_add_le_maxNorm",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/PartialSumProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.fclt_I1",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/PartialSumProcess.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.urSq",
+      "kind": "def",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.urCross",
+      "kind": "def",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.incrSq",
+      "kind": "def",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.lagMean",
+      "kind": "def",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.demeanSeq",
+      "kind": "def",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.trendSlope",
+      "kind": "def",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.trendIntercept",
+      "kind": "def",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.detrendSeq",
+      "kind": "def",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.smom_sum_id",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.smom_sum_sq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.smom_sum_diff",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.smom_sum_mul_diff",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.smom_sum_diff_mul",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.smom_urCross_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.detrend_normal_one",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.detrend_normal_t",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.demeanSeq_add_const",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.detrendSeq_add_trend",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/SampleMoments.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop92Stats",
+      "kind": "def",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop92Limit",
+      "kind": "def",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.baseStats",
+      "kind": "def",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.pathStats",
+      "kind": "def",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.nuisStat",
+      "kind": "def",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.nuisLimit",
+      "kind": "def",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.p92b",
+      "kind": "def",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.p92dh",
+      "kind": "def",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.p92ah",
+      "kind": "def",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop92Map",
+      "kind": "def",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.continuous_prop92Map",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.continuous_pathStats",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.p92_sum_sq_trend",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.p92_sum_cross_trend",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop92Stats_eq_map",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wInt_smul",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wLinInt_smul",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.wSqInt_smul",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop92Map_limit",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.p92_baseStats_sub_le",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.p92_tendstoInMeasure_const",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.p92_tendsto_nuis",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.p92_congr_eventually",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop92_base_of_fclt",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop_9_2_of_fclt",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop92_rw_incrSq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop92_maxNorm_zero",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop_9_2_randomWalk",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Proposition92.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_measure_eq_zero_tendsto",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_tendstoInMeasure_sub_of_eq_off",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_limit",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfRho",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfS2",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfT",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_3_2",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_3_3",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_s2_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_3_7",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.DFSpace",
+      "kind": "abbrev",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfTMap",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfS2Map",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_continuousAt_s2",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_continuousAt_t",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_measurable_t",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_rho_generic",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_t_generic",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfRhoLimit",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfTLimit",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_measurable_rho",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_measurable_t_stat",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_rho_of_fclt",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_t_of_fclt",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop_9_3_rho",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop_9_3_t",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFuller.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.demean_sum_zero",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.demean_sum_mul_sub",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.demean_sum_mul_self",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.detrend_sum_mul_sub",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.detrend_sum_mul_self",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.detrendSeq_sub_smul",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfRhoMu",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfAlphaMu",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfResidMu",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfS2Mu",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfTMu",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfMu_normal_one",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfMu_normal_y",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.exercise_9_2_a",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.exercise_9_2_e",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfMu_s2_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfTMu_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfRhoMu_add_const",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfResidMu_add_const",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfTMu_add_const",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfRhoTau",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfResidTau",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfS2Tau",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfTTau",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfTau_normal_one",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfTau_normal_y",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.exercise_9_3_a",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.detrendSeq_add_trend_fun",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfRhoTau_add_trend",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfResidTau_add_trend",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfTTau_add_trend",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfTauE",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfMuE",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfTau_s2_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfTTau_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfTrend_measurable",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfRhoMuLimit",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfTMuLimit",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfRhoTauLimit",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dfTTauLimit",
+      "kind": "def",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_rhoMu_of_fclt",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_tMu_of_fclt",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_rhoTau_of_fclt",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_tTau_of_fclt",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.df_rw_hyps",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop_9_4_rho",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop_9_4_t",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop_9_5_rho",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop_9_5_t",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/DickeyFullerTrend.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.IsOneSummable",
+      "kind": "def",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.psiOne",
+      "kind": "def",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.bnAlpha",
+      "kind": "def",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.bn_abs_summable",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.bn_tail_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.exercise_9_7",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_2_5",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.bn_series_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_2_6",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.bn_summable_ae",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_2_6_ae",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop_9_1",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop_9_1_eta",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_2_7",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_2_1_ma1",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_2_1_ar1",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_2_3",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/BeveridgeNelson.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.li1_measurable_asFilt",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/LinearI1.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.li1_memLp_asFilt",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/LinearI1.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.li1_maxNorm_le",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/LinearI1.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.li1_cesaro_shift",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/LinearI1.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.fclt_linearI1",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/LinearI1.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.li1_incrSq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/LinearI1.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop_9_2",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/LinearI1.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_3_2",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/LinearI1.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.li1_instance",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/LinearI1.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.trendsDiff",
+      "kind": "def",
+      "module": "HAYUnitRoots/Trends.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_1_2",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Trends.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_1_4",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Trends.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.trends_footnote_1",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Trends.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_1_1",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Trends.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_1_1_autocov",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Trends.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_1_8_iter",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Trends.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.trends_integrable_iter",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Trends.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_1_8",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Trends.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_1_9",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Trends.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_1_10",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Trends.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_1_13",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Trends.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_3_12",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Trends.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_3_18",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Trends.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_2_2",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_3_1",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_3_3",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_3_4",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_3_5_a",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.rq_sqrt_mul_atBot",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_3_6",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_3_6_counterexample",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.sbStat",
+      "kind": "def",
+      "module": "HAYUnitRoots/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.dwStat",
+      "kind": "def",
+      "module": "HAYUnitRoots/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_3_7_a",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_3_7_a_false",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_3_7_b",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_3_7_c",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.exercise_9_1",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.exS2MuMap",
+      "kind": "def",
+      "module": "HAYUnitRoots/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.exercise_9_2_d",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.phSE",
+      "kind": "def",
+      "module": "HAYUnitRoots/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.phZrho",
+      "kind": "def",
+      "module": "HAYUnitRoots/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.phZt",
+      "kind": "def",
+      "module": "HAYUnitRoots/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.exercise_9_6_a_rho",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.exercise_9_6_a_t",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_2_18",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_2_18_initial",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_2_19",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.ee_9_f",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.ex6_denominators",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.exercise_9_6_b_rho",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/Exercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfZeta",
+      "kind": "def",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfZeta_succ",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_4_5",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_4_5_recover",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_4_1",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfPoly",
+      "kind": "def",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfPoly_one",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.continuous_adfPoly",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_4_2",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adf_phi_one_pos",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_4_5",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_4_18",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_4_22_ratio",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_4_10",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_4_13",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_4_3",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_2_11",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/AugmentedDF.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfDesign",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFRegression.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfRhoHat",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFRegression.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfZetaHat",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFRegression.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfS2",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFRegression.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfTStat",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFRegression.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfG",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFRegression.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfM",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFRegression.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfA",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFRegression.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfB",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFRegression.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfDen",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFRegression.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfNum",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFRegression.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adf_gram_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFRegression.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adf_inv_fin_one",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFRegression.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adf_dot_mulVec",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFRegression.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adf_ols_null",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFRegression.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfl_measurable_inv",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLimit.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfl_continuous_design",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLimit.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfl_measurable_stat",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLimit.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfl_isOpOne_of_plim",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLimit.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfl_sum_isOpOne",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLimit.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfl_inv_nat",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLimit.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfl_mulVec_plim_zero",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLimit.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfl_mulVec_isOpOne",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLimit.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfl_dot_plim_zero",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLimit.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adf_limit",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLimit.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfb_cesaro_shift",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFTools.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfb_erg_lln",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFTools.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfb_mean_zero",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFTools.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfb_isOpOne_fixed",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFTools.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfb_tendsto_inv_sqrt",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFTools.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfb_div_sqrt_ident",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFTools.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfb_tsum_shift",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFTools.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfb_summable_shift",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFTools.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_4_18_general",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFTools.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfb_ar_eq_of_summable",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFTools.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfLag",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfLag_add",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfLevel",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfLags",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfDep",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_asFilt_past",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_measurable_coeffShift",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_ar_ae",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_reg_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_plim_zero_of_abs_le",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_isOpOne_of_abs_le",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_plim_zero_of_sq_le",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_isOpOne_congr",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_isOpOne_const_mul",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_isOpOne_sub",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_bn",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.exercise_9_4",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_lln_uu",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_lln_ue",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_lln_ee",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_endpoint",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_level_mean",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfc_m_isOpOne",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop_9_6",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfGaussP",
+      "kind": "abbrev",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfGaussY",
+      "kind": "abbrev",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adf_instance",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop_9_6_arima110",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFLinear.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfd_mul_design",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFDeterministic.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfDesignD",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFDeterministic.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfRhoD",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFDeterministic.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfZetaD",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFDeterministic.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfTD",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFDeterministic.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfd_schur",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFDeterministic.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfd_gram_det",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFDeterministic.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfd_coef_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFDeterministic.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfd_t_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFDeterministic.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfmMean",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfm_center",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfm_center_mat",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfm_cov",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfm_sum_sq_demean_le",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfm_demean_lin",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfm_isOpOne_congr_eventually",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfm_plim_congr_eventually",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfm_joint",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfi_M_center",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfi_G_center",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfi_q_center",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfi_continuous_designD",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfi_measurable",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfi_mean_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfi_zbar",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfi_A_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfi_B_eq",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop_9_7",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.exercise_9_5",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.prop_9_7_arima110",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFIntercept.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_4_4",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFExercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.example_9_2_rho",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFExercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.example_9_2_t",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFExercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfxTrendD",
+      "kind": "def",
+      "module": "HAYUnitRoots/ADFExercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfx_trendD_det",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFExercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfx_ann_trend",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFExercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.adfx_trend_inv33",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFExercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.eq_9_4_19",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFExercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.exercise_9_6_b_t",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFExercises.lean"
+    },
+    {
+      "name": "Hayashi.UnitRoots.review_9_3_5_b",
+      "kind": "theorem",
+      "module": "HAYUnitRoots/ADFExercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hayashi.UnitRoots.pathExt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.pathExt_coe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.continuous_pathExt_uncurry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.continuous_pathExt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.abs_pathExt_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.pathExt_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.pathExt_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wInt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wLinInt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wSqInt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.continuous_wInt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.continuous_wLinInt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.continuous_wSqInt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wiener_integral_lin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wiener_integral_r_lin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wiener_integral_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.idPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.pathExt_idPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.demeanPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.detrendA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.detrendD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.detrendPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.detrendA_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.detrendD_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.pathExt_demeanPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.pathExt_detrendPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wiener_integral_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wInt_demeanPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wSqInt_demeanPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wInt_detrendPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wLinInt_detrendPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wSqInt_detrendPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wInt_eq_detrendA_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.demeanPath_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.detrendPath_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.def_9_3_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.def_9_3_increment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.def_9_3_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.def_9_3_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wienerMeasure_eval_one_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wiener_eq_zero_of_integral_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wienerMeasure_wSqInt_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wienerMeasure_wSqInt_demeanPath_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wienerMeasure_map_half_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wienerMeasure_wSqInt_detrendPath_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.psum_riemann_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.psum_polygonal_near": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.psum_abs_le_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.psum_wInt_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.psum_wLinInt_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.psum_wSqInt_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.psum_sum_abs_sq_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.fclt_iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.psum_abs_add_le_maxNorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.fclt_I1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.urSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.urCross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.incrSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.lagMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.demeanSeq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.trendSlope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.trendIntercept": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.detrendSeq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.smom_sum_id": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.smom_sum_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.smom_sum_diff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.smom_sum_mul_diff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.smom_sum_diff_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.smom_urCross_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.detrend_normal_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.detrend_normal_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.demeanSeq_add_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.detrendSeq_add_trend": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop92Stats": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop92Limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.baseStats": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.pathStats": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.nuisStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.nuisLimit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.p92b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.p92dh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.p92ah": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop92Map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.continuous_prop92Map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.continuous_pathStats": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.p92_sum_sq_trend": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.p92_sum_cross_trend": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop92Stats_eq_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wInt_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wLinInt_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.wSqInt_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop92Map_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.p92_baseStats_sub_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.p92_tendstoInMeasure_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.p92_tendsto_nuis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.p92_congr_eventually": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop92_base_of_fclt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop_9_2_of_fclt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop92_rw_incrSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop92_maxNorm_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop_9_2_randomWalk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_measure_eq_zero_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_tendstoInMeasure_sub_of_eq_off": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfRho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfS2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_3_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_3_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_s2_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_3_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.DFSpace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfTMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfS2Map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_continuousAt_s2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_continuousAt_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_measurable_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_rho_generic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_t_generic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfRhoLimit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfTLimit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_measurable_rho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_measurable_t_stat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_rho_of_fclt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_t_of_fclt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop_9_3_rho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop_9_3_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.demean_sum_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.demean_sum_mul_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.demean_sum_mul_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.detrend_sum_mul_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.detrend_sum_mul_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.detrendSeq_sub_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfRhoMu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfAlphaMu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfResidMu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfS2Mu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfTMu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfMu_normal_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfMu_normal_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.exercise_9_2_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.exercise_9_2_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfMu_s2_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfTMu_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfRhoMu_add_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfResidMu_add_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfTMu_add_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfRhoTau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfResidTau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfS2Tau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfTTau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfTau_normal_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfTau_normal_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.exercise_9_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.detrendSeq_add_trend_fun": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfRhoTau_add_trend": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfResidTau_add_trend": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfTTau_add_trend": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfTauE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfMuE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfTau_s2_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfTTau_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfTrend_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfRhoMuLimit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfTMuLimit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfRhoTauLimit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dfTTauLimit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_rhoMu_of_fclt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_tMu_of_fclt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_rhoTau_of_fclt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_tTau_of_fclt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.df_rw_hyps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop_9_4_rho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop_9_4_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop_9_5_rho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop_9_5_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.IsOneSummable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.psiOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.bnAlpha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.bn_abs_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.bn_tail_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.exercise_9_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.bn_series_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_2_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.bn_summable_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_2_6_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop_9_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop_9_1_eta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_2_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_2_1_ma1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_2_1_ar1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.li1_measurable_asFilt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.li1_memLp_asFilt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.li1_maxNorm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.li1_cesaro_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.fclt_linearI1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.li1_incrSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop_9_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_3_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.li1_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.trendsDiff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_1_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_1_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.trends_footnote_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_1_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_1_1_autocov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_1_8_iter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.trends_integrable_iter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_1_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_1_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_1_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_1_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_3_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_3_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_3_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_3_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_3_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_3_5_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.rq_sqrt_mul_atBot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_3_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_3_6_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.sbStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.dwStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_3_7_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_3_7_a_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_3_7_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_3_7_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.exercise_9_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.exS2MuMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.exercise_9_2_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.phSE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.phZrho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.phZt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.exercise_9_6_a_rho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.exercise_9_6_a_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_2_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_2_18_initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_2_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.ee_9_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.ex6_denominators": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.exercise_9_6_b_rho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfZeta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfZeta_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_4_5_recover": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_4_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfPoly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfPoly_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.continuous_adfPoly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_4_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adf_phi_one_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_4_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_4_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_4_22_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_4_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_4_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_4_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_2_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfDesign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfRhoHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfZetaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfS2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfTStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfDen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfNum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adf_gram_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adf_inv_fin_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adf_dot_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adf_ols_null": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfl_measurable_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfl_continuous_design": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfl_measurable_stat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfl_isOpOne_of_plim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfl_sum_isOpOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfl_inv_nat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfl_mulVec_plim_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfl_mulVec_isOpOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfl_dot_plim_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adf_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfb_cesaro_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfb_erg_lln": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfb_mean_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfb_isOpOne_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfb_tendsto_inv_sqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfb_div_sqrt_ident": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfb_tsum_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfb_summable_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_4_18_general": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfb_ar_eq_of_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfLag": [],
+    "Hayashi.UnitRoots.adfLag_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfLevel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfLags": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfDep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_asFilt_past": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_measurable_coeffShift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_ar_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_reg_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_plim_zero_of_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_isOpOne_of_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_plim_zero_of_sq_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_isOpOne_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_isOpOne_const_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_isOpOne_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_bn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.exercise_9_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_lln_uu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_lln_ue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_lln_ee": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_level_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfc_m_isOpOne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop_9_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfGaussP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfGaussY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adf_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop_9_6_arima110": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfd_mul_design": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfDesignD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfRhoD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfZetaD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfTD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfd_schur": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfd_gram_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfd_coef_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfd_t_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfmMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfm_center": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfm_center_mat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfm_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfm_sum_sq_demean_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfm_demean_lin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfm_isOpOne_congr_eventually": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfm_plim_congr_eventually": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfm_joint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfi_M_center": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfi_G_center": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfi_q_center": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfi_continuous_designD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfi_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfi_mean_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfi_zbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfi_A_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfi_B_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop_9_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.exercise_9_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.prop_9_7_arima110": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_4_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.example_9_2_rho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.example_9_2_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfxTrendD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfx_trendD_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfx_ann_trend": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.adfx_trend_inv33": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.eq_9_4_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.exercise_9_6_b_t": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.UnitRoots.review_9_3_5_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HAYUnitRoots/WienerProcess.lean": "f6a669fecf109ba2910269fe8feedf26bab87aad8302c8eb9c090607c081aeb9",
+    "HAYUnitRoots/PartialSumProcess.lean": "44e2c9e273db5aa0b05e92d721cfa6bac82c2488bff09c658fa57269a0fdef84",
+    "HAYUnitRoots/SampleMoments.lean": "915421449e23a66f43d9ff8313b26a03c7de6480a078f4bfacf72fcc6c75b2a9",
+    "HAYUnitRoots/Proposition92.lean": "f710670c1e695d08c0e9248e65ac9f41b1f1f704635e767b3bfe1e37191faffc",
+    "HAYUnitRoots/DickeyFuller.lean": "19d072cb0183861f45a92b1506637b6aefe31dec41d50d5355c67234e7d0df4d",
+    "HAYUnitRoots/DickeyFullerTrend.lean": "4dc459ac7c7947e57cb739a6f091cf4cf0ea3fe9a7b85f88443bae47ac5927c3",
+    "HAYUnitRoots/BeveridgeNelson.lean": "2adf53d67a23aa4fbcf564403a23845d4947cbb2280aff77f097db57413c4d24",
+    "HAYUnitRoots/LinearI1.lean": "79cefd721e6ac463c9ebcc0f0253d2163638bd986534544922441c4cbefa7277",
+    "HAYUnitRoots/Trends.lean": "a5b40500f45a590997ee4c9416a595297ce84fae51d3c1b934a88407a424ccc8",
+    "HAYUnitRoots/ReviewQuestions.lean": "1f12f10f3d450ccf4c906454c268c61cab3072c94906225aa21f5f0d69e45e04",
+    "HAYUnitRoots/Exercises.lean": "47d7a70d54b1c3daa917429b9bf10bffa75f175ba918987ff8899f1da1ec6840",
+    "HAYUnitRoots/AugmentedDF.lean": "eae4fabbb7a12f6e3de22091228f3ac863ebeddb38fa0fd4abe267c2e63da5bf",
+    "HAYUnitRoots/ADFRegression.lean": "ca3673184063a49260cbabf97f053de5404ad60caaf99d69f1f0750a0748420f",
+    "HAYUnitRoots/ADFLimit.lean": "c72533e7b2a21ee97074862cf86f4f6014db8901188a62b7ccf46864dbe32245",
+    "HAYUnitRoots/ADFTools.lean": "2a730bb58539ea7474c234ae024f9ddad9d7b9a5f12a5405f645eb53e90d56e3",
+    "HAYUnitRoots/ADFLinear.lean": "c0fdf48d0c86667fa431db093768ca0987f51a483eb06dd82ba7576ad67ac2ec",
+    "HAYUnitRoots/ADFDeterministic.lean": "bf44d44f7b81c5f979fded4fb33697b6d3d610fcb06463c38efd52e68b4a3cfc",
+    "HAYUnitRoots/ADFIntercept.lean": "512fe2c32fdea5dc4a19d53a9ba44494ba0aa6d5b8e4b9f9e55e2312449ee700",
+    "HAYUnitRoots/ADFExercises.lean": "b97d4a75940bf43d5457417a73c6b0f35ccace404f7bbac57d5337570b84ecce",
+    "HAYUnitRoots.lean": "2e724ede64f8bd7aa58834766f552853fc857d87f615382b0f1b37531267bd57",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "5e1ade36e15d259dfd737fcb5732d59d7990de24acf254efec6e4f5a42af37af",
+    "lake-manifest.json": "74d87b02a1044145b4a02fea0b8ffeca439c5456cb44f78ec4a1efe251a89f3d",
+    "proof-manifest.json": "accd4c3d231d6cc1fcb7123247ee607aa3b952d06a8e8fe6a92adc0436ec3686",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "28a8b1da4b47a97b10576a375c9a6d4c82ad68df829dfa69142728a6f1157d97",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hayashi Chapter 9: I(d) processes, the Beveridge-Nelson decomposition, the Wiener-functional limits of Proposition 9.2 via the functional CLT, and the Dickey-Fuller and augmented Dickey-Fuller tests.",
+  "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 9"
+}
