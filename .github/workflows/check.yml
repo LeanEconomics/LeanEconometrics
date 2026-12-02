@@ -37,6 +37,7 @@ jobs:
           - Hansen/Resampling
           - Hansen/MultivariateRegression
           - Hansen/InstrumentalVariables
+          - Hansen/GMM
     defaults:
       run:
         working-directory: ${{ matrix.project }}

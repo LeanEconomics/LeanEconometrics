@@ -1,0 +1,29 @@
+{
+  "library": "HANGMM",
+  "modules": [
+    "HANGMM/Moments.lean",
+    "HANGMM/Linear.lean",
+    "HANGMM/Asymptotics.lean",
+    "HANGMM/Efficiency.lean",
+    "HANGMM/Weight.lean",
+    "HANGMM/Restricted.lean",
+    "HANGMM/Tests.lean",
+    "HANGMM/Nonlinear.lean",
+    "HANGMM/Instance.lean",
+    "HANGMM/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANGMM/Moments.lean": 21,
+    "HANGMM/Linear.lean": 11,
+    "HANGMM/Asymptotics.lean": 8,
+    "HANGMM/Efficiency.lean": 12,
+    "HANGMM/Weight.lean": 16,
+    "HANGMM/Restricted.lean": 17,
+    "HANGMM/Tests.lean": 10,
+    "HANGMM/Nonlinear.lean": 9,
+    "HANGMM/Instance.lean": 7,
+    "HANGMM/Exercises.lean": 23
+  },
+  "scope": "Hansen Chapter 13: moment equation models, linear and nonlinear GMM, efficiency (with the corrected Theorem 13.5), weight and covariance estimation, restricted GMM, distance, overidentification, subset and endogeneity tests, bootstrap recentring and conditional moments.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 13"
+}

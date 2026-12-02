@@ -1,0 +1,1500 @@
+{
+  "checked_at_utc": "2026-12-02T22:40:10.311220+00:00",
+  "theorems": 134,
+  "module_theorems": {
+    "HANGMM/Moments.lean": 21,
+    "HANGMM/Linear.lean": 11,
+    "HANGMM/Asymptotics.lean": 8,
+    "HANGMM/Efficiency.lean": 12,
+    "HANGMM/Weight.lean": 16,
+    "HANGMM/Restricted.lean": 17,
+    "HANGMM/Tests.lean": 10,
+    "HANGMM/Nonlinear.lean": 9,
+    "HANGMM/Instance.lean": 7,
+    "HANGMM/Exercises.lean": 23
+  },
+  "audited_declarations": 145,
+  "declarations": [
+    {
+      "name": "Hansen.GMM.mme_solve",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_solve_mat",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_sum_eq_matrix",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_underidentified",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_mean",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_mean_var",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_linear",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_ols",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_ols_var",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_iv",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_weighted",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_mvls_vec",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_mvls_mat",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_sur",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_generated",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.eq_13_4",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_overid_no_root",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.gmmCrit",
+      "kind": "def",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.IsGMMEst",
+      "kind": "def",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_gmmCrit_nonneg",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_gmmCrit_one",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_gmm_of_mme",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.mme_gmm_iff_mme",
+      "kind": "theorem",
+      "module": "HANGMM/Moments.lean"
+    },
+    {
+      "name": "Hansen.GMM.gmmData",
+      "kind": "def",
+      "module": "HANGMM/Linear.lean"
+    },
+    {
+      "name": "Hansen.GMM.jLin",
+      "kind": "def",
+      "module": "HANGMM/Linear.lean"
+    },
+    {
+      "name": "Hansen.GMM.glin_jLin_eq",
+      "kind": "theorem",
+      "module": "HANGMM/Linear.lean"
+    },
+    {
+      "name": "Hansen.GMM.glin_jLin_jStat",
+      "kind": "theorem",
+      "module": "HANGMM/Linear.lean"
+    },
+    {
+      "name": "Hansen.GMM.glin_gmmData_eq",
+      "kind": "theorem",
+      "module": "HANGMM/Linear.lean"
+    },
+    {
+      "name": "Hansen.GMM.glin_Q_eq",
+      "kind": "theorem",
+      "module": "HANGMM/Linear.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_1",
+      "kind": "theorem",
+      "module": "HANGMM/Linear.lean"
+    },
+    {
+      "name": "Hansen.GMM.glin_identity_weight",
+      "kind": "theorem",
+      "module": "HANGMM/Linear.lean"
+    },
+    {
+      "name": "Hansen.GMM.glin_scale",
+      "kind": "theorem",
+      "module": "HANGMM/Linear.lean"
+    },
+    {
+      "name": "Hansen.GMM.glin_moment_form",
+      "kind": "theorem",
+      "module": "HANGMM/Linear.lean"
+    },
+    {
+      "name": "Hansen.GMM.glin_tsls_scale",
+      "kind": "theorem",
+      "module": "HANGMM/Linear.lean"
+    },
+    {
+      "name": "Hansen.GMM.glin_just",
+      "kind": "theorem",
+      "module": "HANGMM/Linear.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_2",
+      "kind": "theorem",
+      "module": "HANGMM/Linear.lean"
+    },
+    {
+      "name": "Hansen.GMM.eq_13_7",
+      "kind": "theorem",
+      "module": "HANGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.GMM.gdist_transpose_eq",
+      "kind": "theorem",
+      "module": "HANGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.GMM.gdist_QWQ_posDef",
+      "kind": "theorem",
+      "module": "HANGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.GMM.gdist_vbeta_posDef",
+      "kind": "theorem",
+      "module": "HANGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_3",
+      "kind": "theorem",
+      "module": "HANGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.GMM.gdist_fixed_weight",
+      "kind": "theorem",
+      "module": "HANGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.GMM.eq_13_10",
+      "kind": "theorem",
+      "module": "HANGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_8",
+      "kind": "theorem",
+      "module": "HANGMM/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.GMM.geff_sandwich_inv",
+      "kind": "theorem",
+      "module": "HANGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hansen.GMM.geff_sandwich_smul",
+      "kind": "theorem",
+      "module": "HANGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hansen.GMM.geff_just",
+      "kind": "theorem",
+      "module": "HANGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_4",
+      "kind": "theorem",
+      "module": "HANGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_5",
+      "kind": "theorem",
+      "module": "HANGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hansen.GMM.geff_theorem_13_5_assumption",
+      "kind": "theorem",
+      "module": "HANGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_5_eq_iff",
+      "kind": "theorem",
+      "module": "HANGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_5_corrected",
+      "kind": "theorem",
+      "module": "HANGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hansen.GMM.geffQ",
+      "kind": "def",
+      "module": "HANGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hansen.GMM.geff_geffQ_rank",
+      "kind": "theorem",
+      "module": "HANGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_5_printed_false",
+      "kind": "theorem",
+      "module": "HANGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_5_printed_false_just",
+      "kind": "theorem",
+      "module": "HANGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_6",
+      "kind": "theorem",
+      "module": "HANGMM/Efficiency.lean"
+    },
+    {
+      "name": "Hansen.GMM.omegaCen",
+      "kind": "def",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.gwt_gn_apply",
+      "kind": "theorem",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.gwt_centred_core",
+      "kind": "theorem",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.gwt_omegaCen_eq",
+      "kind": "theorem",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.gwt_gn_sub",
+      "kind": "theorem",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.gwt_gn_plim",
+      "kind": "theorem",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.gwt_omega_plim",
+      "kind": "theorem",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.gwt_measurable_gn",
+      "kind": "theorem",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.gwt_measurable_omegaCen",
+      "kind": "theorem",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_7",
+      "kind": "theorem",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.gwt_two_step_tsls",
+      "kind": "theorem",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.gwt_just_identified",
+      "kind": "theorem",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.eq_13_11",
+      "kind": "theorem",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.clusterPart",
+      "kind": "def",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.gwt_cluster_sum",
+      "kind": "theorem",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.gwt_cluster_error",
+      "kind": "theorem",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.clusterS",
+      "kind": "def",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.gwt_clusterS_posSemidef",
+      "kind": "theorem",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.gwt_cluster_efficient",
+      "kind": "theorem",
+      "module": "HANGMM/Weight.lean"
+    },
+    {
+      "name": "Hansen.GMM.grest_rCoef_eq",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_6",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.eq_13_17",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.eq_13_18",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.eq_13_19",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.grest_assumption82",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_9",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.grest_inv_inv",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_10",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.eq_13_21",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.grest_tendsto_of_eqOn",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.grest_gmmJ_eq",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_11",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_11_efficient",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.grest_constrained_regression",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.grest_mvreg_ols",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.grest_mvreg_one_step",
+      "kind": "theorem",
+      "module": "HANGMM/Restricted.lean"
+    },
+    {
+      "name": "Hansen.GMM.distStat",
+      "kind": "def",
+      "module": "HANGMM/Tests.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_13",
+      "kind": "theorem",
+      "module": "HANGMM/Tests.lean"
+    },
+    {
+      "name": "Hansen.GMM.gtst_dist_nonneg",
+      "kind": "theorem",
+      "module": "HANGMM/Tests.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_12",
+      "kind": "theorem",
+      "module": "HANGMM/Tests.lean"
+    },
+    {
+      "name": "Hansen.GMM.cuJ",
+      "kind": "def",
+      "module": "HANGMM/Tests.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_14",
+      "kind": "theorem",
+      "module": "HANGMM/Tests.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_15",
+      "kind": "theorem",
+      "module": "HANGMM/Tests.lean"
+    },
+    {
+      "name": "Hansen.GMM.gtst_C_just",
+      "kind": "theorem",
+      "module": "HANGMM/Tests.lean"
+    },
+    {
+      "name": "Hansen.GMM.selA",
+      "kind": "def",
+      "module": "HANGMM/Tests.lean"
+    },
+    {
+      "name": "Hansen.GMM.gtst_selA_rank",
+      "kind": "theorem",
+      "module": "HANGMM/Tests.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_16",
+      "kind": "theorem",
+      "module": "HANGMM/Tests.lean"
+    },
+    {
+      "name": "Hansen.GMM.theorem_13_17",
+      "kind": "theorem",
+      "module": "HANGMM/Tests.lean"
+    },
+    {
+      "name": "Hansen.GMM.gtst_endog_rank_printed",
+      "kind": "theorem",
+      "module": "HANGMM/Tests.lean"
+    },
+    {
+      "name": "Hansen.GMM.prop_13_1",
+      "kind": "theorem",
+      "module": "HANGMM/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.GMM.prop_13_1_efficient",
+      "kind": "theorem",
+      "module": "HANGMM/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.GMM.prop_13_1_instance",
+      "kind": "theorem",
+      "module": "HANGMM/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.GMM.gnl_boot_recentred",
+      "kind": "theorem",
+      "module": "HANGMM/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.GMM.gnl_boot_recentred_mean",
+      "kind": "theorem",
+      "module": "HANGMM/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.GMM.gnl_boot_linear",
+      "kind": "theorem",
+      "module": "HANGMM/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.GMM.gnl_cond_to_uncond",
+      "kind": "theorem",
+      "module": "HANGMM/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.GMM.gnl_optimal_instrument_linear",
+      "kind": "theorem",
+      "module": "HANGMM/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.GMM.gnl_optimal_gls",
+      "kind": "theorem",
+      "module": "HANGMM/Nonlinear.lean"
+    },
+    {
+      "name": "Hansen.GMM.hinst_theorem_13_3",
+      "kind": "theorem",
+      "module": "HANGMM/Instance.lean"
+    },
+    {
+      "name": "Hansen.GMM.hinst_theorem_13_6",
+      "kind": "theorem",
+      "module": "HANGMM/Instance.lean"
+    },
+    {
+      "name": "Hansen.GMM.hinst_theorem_13_14",
+      "kind": "theorem",
+      "module": "HANGMM/Instance.lean"
+    },
+    {
+      "name": "Hansen.GMM.hinst_theorem_13_15",
+      "kind": "theorem",
+      "module": "HANGMM/Instance.lean"
+    },
+    {
+      "name": "Hansen.GMM.hinst_restricted",
+      "kind": "theorem",
+      "module": "HANGMM/Instance.lean"
+    },
+    {
+      "name": "Hansen.GMM.hinst_theorem_13_11",
+      "kind": "theorem",
+      "module": "HANGMM/Instance.lean"
+    },
+    {
+      "name": "Hansen.GMM.hinst_just",
+      "kind": "theorem",
+      "module": "HANGMM/Instance.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_1",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_4_b",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_4_c",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_4_d",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_10",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_11",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_12_a",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_13_a",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_16_b",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_16_c",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_17",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_17_valid",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_19",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_22",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_23",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_24",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_25",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_26_b",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_26_c",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_2",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_3",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_14",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    },
+    {
+      "name": "Hansen.GMM.exercise_13_15",
+      "kind": "theorem",
+      "module": "HANGMM/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.GMM.mme_solve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_solve_mat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_sum_eq_matrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_underidentified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_mean_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_ols_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_iv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_weighted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_mvls_vec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_mvls_mat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_sur": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_generated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.eq_13_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_overid_no_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gmmCrit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.IsGMMEst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_gmmCrit_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_gmmCrit_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_gmm_of_mme": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.mme_gmm_iff_mme": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gmmData": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.jLin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.glin_jLin_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.glin_jLin_jStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.glin_gmmData_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.glin_Q_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.glin_identity_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.glin_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.glin_moment_form": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.glin_tsls_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.glin_just": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.eq_13_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gdist_transpose_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gdist_QWQ_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gdist_vbeta_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gdist_fixed_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.eq_13_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.geff_sandwich_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.geff_sandwich_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.geff_just": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.geff_theorem_13_5_assumption": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_5_eq_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_5_corrected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.geffQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.geff_geffQ_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_5_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_5_printed_false_just": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.omegaCen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gwt_gn_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gwt_centred_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gwt_omegaCen_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gwt_gn_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gwt_gn_plim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gwt_omega_plim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gwt_measurable_gn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gwt_measurable_omegaCen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gwt_two_step_tsls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gwt_just_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.eq_13_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.clusterPart": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gwt_cluster_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gwt_cluster_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.clusterS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gwt_clusterS_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gwt_cluster_efficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.grest_rCoef_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.eq_13_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.eq_13_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.eq_13_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.grest_assumption82": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.grest_inv_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.eq_13_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.grest_tendsto_of_eqOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.grest_gmmJ_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_11_efficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.grest_constrained_regression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.grest_mvreg_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.grest_mvreg_one_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.distStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gtst_dist_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.cuJ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gtst_C_just": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.selA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gtst_selA_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.theorem_13_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gtst_endog_rank_printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.prop_13_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.prop_13_1_efficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.prop_13_1_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gnl_boot_recentred": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gnl_boot_recentred_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gnl_boot_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gnl_cond_to_uncond": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gnl_optimal_instrument_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.gnl_optimal_gls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.hinst_theorem_13_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.hinst_theorem_13_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.hinst_theorem_13_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.hinst_theorem_13_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.hinst_restricted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.hinst_theorem_13_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.hinst_just": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_4_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_4_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_4_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_12_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_13_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_16_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_16_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_17_valid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_26_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_26_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.GMM.exercise_13_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANGMM/Moments.lean": "74abfe45d1d85586bbd006231ac916be18d6d2a705abe88e57c58131366f397d",
+    "HANGMM/Linear.lean": "cb3606958d9a7634ec5bc0f274edf350b3576243a7f034b0922bd3804b9d96fb",
+    "HANGMM/Asymptotics.lean": "02e65baed4e6a2bb6bdab6f0b7a8f06e9b42dd2274602efaea0d9626188c9a12",
+    "HANGMM/Efficiency.lean": "17d95bd0660a262e8463293b9df0a91dcc40222ebd755c9745d583561edd9fc6",
+    "HANGMM/Weight.lean": "36fa90c188b28238837c30b3ed5b16b1a9dbd9eaf88442bd9e020b6ea0d71188",
+    "HANGMM/Restricted.lean": "f4b8fcf4458cd53ebdfe0e72e5ba5fbad548bf5bcba93bcaba75022d1e353bf4",
+    "HANGMM/Tests.lean": "8012c8aec9c38c2012b5a0d6f6104cc66d607fe0fcddfa1df4221bec033a0031",
+    "HANGMM/Nonlinear.lean": "5422c340a14a0e3c488af21691576062da43520fdf9b2cc1f13c3c931f38b58b",
+    "HANGMM/Instance.lean": "61868309282df8af6f0b6ba8109090558e9c8bd3b33ba894b08a9e09521bb662",
+    "HANGMM/Exercises.lean": "22e628bebdc07fe0ab9094bd8c52d3cf38a96a0d8428d272633941ec8e67eb03",
+    "HANGMM.lean": "cbf21d9ae1a8fad3ba21585b9019ea47a26e431d38f7ef618c80961f6c944fd4",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "3f9d883b96ca354df0856730b89d50ff35951b64397caaae67219065aa09e3ab",
+    "lake-manifest.json": "75e6e93cec66868f3570af84527e083b9bebcfd10a59a3c5976e8e9bf23e1b4b",
+    "proof-manifest.json": "ce15d32f7cfc0460dce1ac259c19512bf8fb843960f8b218be52a39aa34cb0d2",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "1daf8d8cf839b733b67c6000787135557a296301f241bd40977976f97f32c2b1",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hansen Chapter 13: moment equation models, linear and nonlinear GMM, efficiency (with the corrected Theorem 13.5), weight and covariance estimation, restricted GMM, distance, overidentification, subset and endogeneity tests, bootstrap recentring and conditional moments.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 13"
+}
