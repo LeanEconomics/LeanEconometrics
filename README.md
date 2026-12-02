@@ -43,6 +43,7 @@ pinned revision (see [PROVENANCE.md](PROVENANCE.md)).
 
 | Project | Chapter | Checked results | Start here |
 | --- | --- | --- | --- |
+| [Hansen/ConditionalExpectation](Hansen/ConditionalExpectation/README.md) | 2 Conditional Expectation and Projection | 204 theorems: the CEF as Mathlib's conditional expectation with its Doob–Dynkin function m(x); Theorems 2.1–2.14 (law of iterated expectations, conditioning theorem, CEF error, variance monotonicity, best predictor, law of total variance, the linear projection with Theorem 2.9 in all six parts, potential outcomes and the conditional independence assumption); partitioned projections, omitted-variable bias, best linear approximation, regression to the mean, reverse regression, censoring and identification; Gaussian and nonlinear-CEF instances; Exercises 2.1–2.22 except 2.20; fourteen printed errors corrected, including the log-approximation ranges and Theorem 2.3's moment condition | [Chapter overview](Hansen/ConditionalExpectation/README.md) |
 
 ## Checking a project
 

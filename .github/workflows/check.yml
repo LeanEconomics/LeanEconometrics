@@ -27,6 +27,7 @@ jobs:
           - Hayashi/MaximumLikelihoodExamples
           - Hayashi/UnitRoots
           - Hayashi/Cointegration
+          - Hansen/ConditionalExpectation
     defaults:
       run:
         working-directory: ${{ matrix.project }}

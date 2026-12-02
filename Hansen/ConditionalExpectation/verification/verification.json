@@ -1,0 +1,2501 @@
+{
+  "checked_at_utc": "2026-12-02T11:35:46.311972+00:00",
+  "theorems": 204,
+  "module_theorems": {
+    "HANConditionalExpectation/CEF.lean": 43,
+    "HANConditionalExpectation/LogsPercentages.lean": 9,
+    "HANConditionalExpectation/Identification.lean": 9,
+    "HANConditionalExpectation/LinearProjection.lean": 25,
+    "HANConditionalExpectation/Partitioned.lean": 25,
+    "HANConditionalExpectation/Applications.lean": 20,
+    "HANConditionalExpectation/Examples.lean": 33,
+    "HANConditionalExpectation/Exercises.lean": 40
+  },
+  "audited_declarations": 246,
+  "declarations": [
+    {
+      "name": "Hansen.ConditionalExpectation.cef",
+      "kind": "def",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cef_exists_fn",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cefFn",
+      "kind": "def",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cefFn_stronglyMeasurable",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cef_eq_cefFn_comp",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cefErr",
+      "kind": "def",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cef_stronglyMeasurable",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cef_comp_stronglyMeasurable",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cef_comap_fst_le",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_1",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_2_sigma",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_2",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_3_cond",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_3",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cef_cef",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cefErr_integrable",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_4_1",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_4_2",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_4_3",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_4_4",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.eq_2_9",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cef_intercept_only",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cef_orth_sigma",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cef_mse_decomp_sigma",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_7_sigma",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_7",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cef_best_predictor_unique",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_5",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cef_var_err_sigma",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_6_sigma",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_6",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cvar",
+      "kind": "def",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.def_2_2",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cvar_cefErr",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_8",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cef_sigma2_eq_integral_cvar",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cef_within_group",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.eq_2_11",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.eq_2_11_repr",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.IsHomoskedastic",
+      "kind": "def",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.IsHeteroskedastic",
+      "kind": "def",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.eq_2_14_deriv_one",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.eq_2_14_deriv_two",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.linear_cef_deriv",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.linear_cef_binary",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.dummy_one",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.dummy_two",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.dummy_categorical",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.dummy_categorical_sigma",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/CEF.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.eq_2_2",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LogsPercentages.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.log_one_add_sub_le",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LogsPercentages.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.eq_2_3",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LogsPercentages.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.log_one_point_one_lt",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LogsPercentages.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.log_approx_printed_false",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LogsPercentages.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.log_approx_corrected",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LogsPercentages.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.pct_approx_printed_false",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LogsPercentages.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.pct_approx_corrected",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LogsPercentages.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.geometric_mean_log_diff",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LogsPercentages.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_13_exists",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Identification.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_13_unique",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Identification.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.IsIdentifiedOn",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Identification.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.mean_identified",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Identification.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_14",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Identification.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.cdfY",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Identification.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.censor",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Identification.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.censored_cdf",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Identification.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.censored_cdf_printed_false",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Identification.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.censored_mean_not_identified",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Identification.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.censored_mean_no_censoring",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Identification.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.quantileY",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Identification.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.censored_quantile_identified",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Identification.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.qXX",
+      "kind": "def",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.qXY",
+      "kind": "def",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.qYY",
+      "kind": "def",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.mspe",
+      "kind": "def",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.IsLinearProjCoef",
+      "kind": "def",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.projCoef",
+      "kind": "def",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.blp",
+      "kind": "def",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.projErr",
+      "kind": "def",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.Assumption21",
+      "kind": "structure",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.Assumption21.mk",
+      "kind": "constructor",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.Assumption21.memLp_Y",
+      "kind": "projection",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.Assumption21.memLp_X",
+      "kind": "projection",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.Assumption21.posDef",
+      "kind": "projection",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.qXX_transpose",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.lp_dot_symm",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.lp_memLp_dot",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.lp_integral_dot_mul",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.lp_integral_mul_dot",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.eq_2_19",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.qXX_quad",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.qXX_posSemidef",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.qXX_posDef_iff",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.minimization_box_complete",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.minimization_box",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.minimization_box_foc",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_9_1",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.eq_2_21",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_9_2",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_9_3",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.lp_cross_moment",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_9_4",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_9_5",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_9_6",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.eq_2_28_cov",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.eq_2_36",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.eq_2_29_not_identified",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.mspeAffine",
+      "kind": "def",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.mspeAffine_eq_lp_mse",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_10",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/LinearProjection.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.qXZ",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.catX",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.qXX_catX",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.qXY_catX",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.catX_dot",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.qXZ_catX_mulVec",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.assumption21_sub",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.assumption21_left",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.assumption21_right",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.part_det_ne_zero_of_posDef",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.part_dets",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.eq_2_43",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.part_inv_mulVec_inl",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.part_inv_mulVec_inr",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.eq_2_43_beta",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.part_integral_mul_dot",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.part_proj_of_orth",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.part_long_orth",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ovb_short_long",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ovb_gamma_col",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ovb_iff",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ovb_three_short",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ovb_three_medium",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.coef_decomposition",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.approxErr",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.eq_2_47_moment",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.approxErr_eq",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.eq_2_46_48",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Partitioned.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.rtm_quad",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.regression_to_mean_abs",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.regression_to_mean_eq_one",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.regression_to_mean_weights",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.regression_var_decomp",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.regression_var_lt_iff",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.reverse_regression",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.reverse_regression_not_inverse",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.indep_cef_mul",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_11_mean",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_11_var",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.causalEffect",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ace",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ace_of_indep",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.aceX",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ciaRegression",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_12",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.jgProb",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.jgWage",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.jg_footnotes",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.jg_table_2_3",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.jg_regression_vs_ace",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.jg_conditional_ace",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.jg_table_2_4",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.jg_table_2_4_counts",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.jg_cia",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Applications.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.gauss_integrable_pow",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.gauss_memLp_pow",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.gauss_mean",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.gauss_sq",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.gauss_cube",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.gauss_ae_sq_ne_one",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.gauss_ae_ne_zero",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.gauss_fourth_gt_one",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.gauss_mul_self",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.prod_indepFun_fst_snd",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.prod_integral_fst",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.prod_integral_snd",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.prod_memLp_fst",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.prod_memLp_snd",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.gaussX",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.gaussX_qXX",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.assumption21_gaussian",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.gaussian_blp",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.gaussian_cef_eq_blp",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.lineX",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.lineX_measurable",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.lineX_qXX",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.nonlinear_cef_assumption21",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.nonlinear_cef_blp",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.nonlinear_cef_cef",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.nonlinear_cef_err",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.nonlinear_cef_ne_blp",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.mean_indep_not_indep",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.prod_cef_mul",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.heteroskedastic_instance",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.homoskedastic_instance",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.theorem_2_3_printed_false",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.regression_fallacy",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ovb_example_posDef",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ovb_cannot_rank",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Examples.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_1_sigma",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_1",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_2",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_3",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex24Prob",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_4",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_5",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_6",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_7",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex28_hasSum_mean",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex28_hasSum_fact2",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex28_mean",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex28_sq",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_8",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_9",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_10",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_11",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_12",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_13",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex214pos",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex214neg",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex214e",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex214_pos_add_neg",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex214_pos_mul_neg",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex214_pos_sq",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex214_neg_sq",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex214_measurable",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex214G",
+      "kind": "abbrev",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex214P",
+      "kind": "abbrev",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex214_cef",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex214_int",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex214_mom",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex214_low",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_14",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_15",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.ex216f",
+      "kind": "def",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_16_marginal",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_16_first",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_16_moments",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_16",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_17",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_18_a",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_18_b",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_19",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_21_a",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_21_b",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ConditionalExpectation.exercise_2_22",
+      "kind": "theorem",
+      "module": "HANConditionalExpectation/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.ConditionalExpectation.cef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cef_exists_fn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cefFn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cefFn_stronglyMeasurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cef_eq_cefFn_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cefErr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cef_stronglyMeasurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cef_comp_stronglyMeasurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cef_comap_fst_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_2_sigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_3_cond": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cef_cef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cefErr_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_4_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_4_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_4_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_4_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.eq_2_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cef_intercept_only": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cef_orth_sigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cef_mse_decomp_sigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_7_sigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cef_best_predictor_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cef_var_err_sigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_6_sigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cvar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.def_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cvar_cefErr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cef_sigma2_eq_integral_cvar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cef_within_group": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.eq_2_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.eq_2_11_repr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.IsHomoskedastic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.IsHeteroskedastic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.eq_2_14_deriv_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.eq_2_14_deriv_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.linear_cef_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.linear_cef_binary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.dummy_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.dummy_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.dummy_categorical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.dummy_categorical_sigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.eq_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.log_one_add_sub_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.eq_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.log_one_point_one_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.log_approx_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.log_approx_corrected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.pct_approx_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.pct_approx_corrected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.geometric_mean_log_diff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_13_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_13_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.IsIdentifiedOn": [],
+    "Hansen.ConditionalExpectation.mean_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.cdfY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.censor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.censored_cdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.censored_cdf_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.censored_mean_not_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.censored_mean_no_censoring": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.quantileY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.censored_quantile_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.qXX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.qXY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.qYY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.mspe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.IsLinearProjCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.projCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.blp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.projErr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.Assumption21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.Assumption21.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.Assumption21.memLp_Y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.Assumption21.memLp_X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.Assumption21.posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.qXX_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.lp_dot_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.lp_memLp_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.lp_integral_dot_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.lp_integral_mul_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.eq_2_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.qXX_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.qXX_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.qXX_posDef_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.minimization_box_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.minimization_box": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.minimization_box_foc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_9_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.eq_2_21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_9_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_9_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.lp_cross_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_9_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_9_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_9_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.eq_2_28_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.eq_2_36": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.eq_2_29_not_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.mspeAffine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.mspeAffine_eq_lp_mse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.qXZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.catX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.qXX_catX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.qXY_catX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.catX_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.qXZ_catX_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.assumption21_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.assumption21_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.assumption21_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.part_det_ne_zero_of_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.part_dets": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.eq_2_43": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.part_inv_mulVec_inl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.part_inv_mulVec_inr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.eq_2_43_beta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.part_integral_mul_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.part_proj_of_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.part_long_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ovb_short_long": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ovb_gamma_col": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ovb_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ovb_three_short": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ovb_three_medium": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.coef_decomposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.approxErr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.eq_2_47_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.approxErr_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.eq_2_46_48": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.rtm_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.regression_to_mean_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.regression_to_mean_eq_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.regression_to_mean_weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.regression_var_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.regression_var_lt_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.reverse_regression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.reverse_regression_not_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.indep_cef_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_11_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_11_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.causalEffect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ace_of_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.aceX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ciaRegression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.jgProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.jgWage": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.jg_footnotes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.jg_table_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.jg_regression_vs_ace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.jg_conditional_ace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.jg_table_2_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.jg_table_2_4_counts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.jg_cia": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.gauss_integrable_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.gauss_memLp_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.gauss_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.gauss_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.gauss_cube": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.gauss_ae_sq_ne_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.gauss_ae_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.gauss_fourth_gt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.gauss_mul_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.prod_indepFun_fst_snd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.prod_integral_fst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.prod_integral_snd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.prod_memLp_fst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.prod_memLp_snd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.gaussX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.gaussX_qXX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.assumption21_gaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.gaussian_blp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.gaussian_cef_eq_blp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.lineX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.lineX_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.lineX_qXX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.nonlinear_cef_assumption21": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.nonlinear_cef_blp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.nonlinear_cef_cef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.nonlinear_cef_err": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.nonlinear_cef_ne_blp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.mean_indep_not_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.prod_cef_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.heteroskedastic_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.homoskedastic_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.theorem_2_3_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.regression_fallacy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ovb_example_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ovb_cannot_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_1_sigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex24Prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex28_hasSum_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex28_hasSum_fact2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex28_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex28_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex214pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex214neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex214e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex214_pos_add_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex214_pos_mul_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex214_pos_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex214_neg_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex214_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex214G": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex214P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex214_cef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex214_int": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex214_mom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex214_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.ex216f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_16_marginal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_16_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_16_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_18_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_18_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_21_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_21_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ConditionalExpectation.exercise_2_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANConditionalExpectation/CEF.lean": "6177690d653d9b885181e9fc635a50b7701029675c47b4042a0b5e3674cef762",
+    "HANConditionalExpectation/LogsPercentages.lean": "606adda5062363f3332ec27b35924b5f410c27e4c49740c8bb8cba87be988530",
+    "HANConditionalExpectation/Identification.lean": "37feb7427cd40de11a4ca35d853240e423de3dfe8fa0ea3d92fc572404d5e485",
+    "HANConditionalExpectation/LinearProjection.lean": "0e6b37e5e953ed0ba0b8457a6338aada4ee9bbe9cdc6b864c8932abd7c4d8463",
+    "HANConditionalExpectation/Partitioned.lean": "ad6de4091ecb9c87c40528785e159dc81f17272f65ccca8b7ffbcbc1ea04f7b0",
+    "HANConditionalExpectation/Applications.lean": "3a4087296e6cc08025c43e7dd243a869b07ffcc197376bf7e4dc69aa5fca92f3",
+    "HANConditionalExpectation/Examples.lean": "48ded0c8442dc1777ebab4b6262a1c5914d648d595e7411c7d5543b4d51c8c38",
+    "HANConditionalExpectation/Exercises.lean": "9bd1186792c24a7609f27e742b37b8a7fd951a8131e8bfd2099a1493176db725",
+    "HANConditionalExpectation.lean": "c453ea500652e1e731dfe0c086deccb48fdddd1704dcb44b33afa2dabf686f35",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "9082c7aafe1b405c84521b865ea66a88aff9e0ab225222fcbe539a9b177bc3f6",
+    "lake-manifest.json": "9ee7a50569e50cc619fa7e43478da83a6ccf221b1c241b3f1e23f84800e39f5b",
+    "proof-manifest.json": "dc66a8e69feb9e3f223b17ec49a18b435819fd2b159277a5cdef8e17e2481195",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "7ed26906007db0071309fe7a9ca5843c8cd0b483a968538bc4c8dbb6e1e99e02",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hansen Chapter 2: the conditional expectation function, the law of iterated expectations, best prediction, conditional variance, the linear projection model, omitted-variable bias and potential outcomes.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 2"
+}

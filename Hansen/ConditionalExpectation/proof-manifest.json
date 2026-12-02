@@ -1,0 +1,25 @@
+{
+  "library": "HANConditionalExpectation",
+  "modules": [
+    "HANConditionalExpectation/CEF.lean",
+    "HANConditionalExpectation/LogsPercentages.lean",
+    "HANConditionalExpectation/Identification.lean",
+    "HANConditionalExpectation/LinearProjection.lean",
+    "HANConditionalExpectation/Partitioned.lean",
+    "HANConditionalExpectation/Applications.lean",
+    "HANConditionalExpectation/Examples.lean",
+    "HANConditionalExpectation/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANConditionalExpectation/CEF.lean": 43,
+    "HANConditionalExpectation/LogsPercentages.lean": 9,
+    "HANConditionalExpectation/Identification.lean": 9,
+    "HANConditionalExpectation/LinearProjection.lean": 25,
+    "HANConditionalExpectation/Partitioned.lean": 25,
+    "HANConditionalExpectation/Applications.lean": 20,
+    "HANConditionalExpectation/Examples.lean": 33,
+    "HANConditionalExpectation/Exercises.lean": 40
+  },
+  "scope": "Hansen Chapter 2: the conditional expectation function, the law of iterated expectations, best prediction, conditional variance, the linear projection model, omitted-variable bias and potential outcomes.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 2"
+}
