@@ -1,0 +1,1770 @@
+{
+  "checked_at_utc": "2026-12-02T20:37:33.336341+00:00",
+  "theorems": 143,
+  "module_theorems": {
+    "HANMultivariateRegression/Systems.lean": 22,
+    "HANMultivariateRegression/Wishart.lean": 31,
+    "HANMultivariateRegression/SUR.lean": 15,
+    "HANMultivariateRegression/MLE.lean": 9,
+    "HANMultivariateRegression/ReducedRank.lean": 11,
+    "HANMultivariateRegression/PCA.lean": 5,
+    "HANMultivariateRegression/Factors.lean": 12,
+    "HANMultivariateRegression/ApproxFactors.lean": 14,
+    "HANMultivariateRegression/Asymptotics.lean": 11,
+    "HANMultivariateRegression/Exercises.lean": 13
+  },
+  "audited_declarations": 172,
+  "declarations": [
+    {
+      "name": "Hansen.MultivariateRegression.sysXi",
+      "kind": "def",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sysX",
+      "kind": "def",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sysY",
+      "kind": "def",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sysLSv",
+      "kind": "def",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sysLS",
+      "kind": "def",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.eqOLS",
+      "kind": "def",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sysSigmaHat",
+      "kind": "def",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.obsBlock",
+      "kind": "def",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_xi_apply",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_gram_eq_sum",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_moment_eq_sum",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_gram_blockDiag",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_moment_block",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_mulVec_apply",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.eq_11_4",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_common_kron",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.eq_11_6",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.eq_11_6_sys",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_gram_transpose",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_centred",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_unbiased",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_sandwich_sum",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_var",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_var_homo",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_common_sandwich_apply",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_common_gram_inv",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_common_gram_det",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_mulVec_row",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_var_common",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sys_var_common_homo",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Systems.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wshMat",
+      "kind": "def",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wshCol",
+      "kind": "def",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wshRest",
+      "kind": "def",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wshQuad",
+      "kind": "def",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_stat_eq",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_gram_det_iff",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_sum_split",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_mulVec_split",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_rest_det",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_det_of_quad",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_inv_entry",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_hh_norm",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_householder",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_map_prod_section",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_select_law",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_measurable_col",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_measurable_rest",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_split",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_measurable_inv",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_measurable_quad",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_quad_fixed",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_quad_law",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_quad_split",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_ae_det",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_core",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_mat_kron",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_congr",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_11",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_11_book",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_inv_smul",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.wsh_mean_law",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_12",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.def_11_2",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_10",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_12_printed_false",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Wishart.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sysGLSv",
+      "kind": "def",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sur_moment_sum",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.eq_11_17",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.eq_11_16",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sur_inv_mulVec_of",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sur_resid_apply",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sur_ols_normal",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sur_eq_ols_common",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sur_eq_ols_diag",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sur_diag_scaling",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sur_diag_printed_false",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sysE",
+      "kind": "def",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sur_quad_sysE",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sur_integrable_sandwich",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sur_pointwise_nonneg",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sur_hint_ineq",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_5",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/SUR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sysResid",
+      "kind": "def",
+      "module": "HANMultivariateRegression/MLE.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sysRSS",
+      "kind": "def",
+      "module": "HANMultivariateRegression/MLE.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sysLogLik",
+      "kind": "def",
+      "module": "HANMultivariateRegression/MLE.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.sysG",
+      "kind": "def",
+      "module": "HANMultivariateRegression/MLE.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.mle_trace_vecMulVec",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/MLE.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.mle_rss_trace",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/MLE.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.mle_loglik_trace",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/MLE.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.mle_normal_eq",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/MLE.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.mle_rss_decomp",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/MLE.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.mle_beta_step",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/MLE.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.mle_sigma_step",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/MLE.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.mle_eq_iterated_sur",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/MLE.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.mle_common",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/MLE.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.rrS",
+      "kind": "def",
+      "module": "HANMultivariateRegression/ReducedRank.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.rrA",
+      "kind": "def",
+      "module": "HANMultivariateRegression/ReducedRank.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.rrLogLik",
+      "kind": "def",
+      "module": "HANMultivariateRegression/ReducedRank.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.rr_A_isHermitian",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ReducedRank.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.rr_sub_eq",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ReducedRank.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.eq_11_20_det",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ReducedRank.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.rr_det_normalised",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ReducedRank.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_7_min",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ReducedRank.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.rr_submatrix_sandwich",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ReducedRank.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_7_argmin",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ReducedRank.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.rr_genEig_lt_one",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ReducedRank.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.rr_det_pos",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ReducedRank.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_7_loglik",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ReducedRank.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_7_printed_const_false",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ReducedRank.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.IsPCWeight",
+      "kind": "def",
+      "module": "HANMultivariateRegression/PCA.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.pca_var_linear",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/PCA.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.pca_bound",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/PCA.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_8",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/PCA.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.pca_var_U",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/PCA.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.pca_shares",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/PCA.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.factor_block_sandwich",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Factors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.eq_11_24",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Factors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.factor_cov_FX",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Factors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.factor_rotation",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Factors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.factor_bartlett_eq",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Factors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.factor_bartlett_var",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Factors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.factor_sigma_transpose",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Factors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.factor_proj_coef",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Factors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.factor_regscore_bias",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Factors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.factor_regscore_mse",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Factors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.factor_woodbury",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Factors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.factor_mse_compare",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Factors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.afmCrit",
+      "kind": "def",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.afmSigma",
+      "kind": "def",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.afm_sigma_isHermitian",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.afm_proj",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.afm_sum_quad",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.afm_concentrated",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_9_lower",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.afm_H_facts",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_9",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.afm_factor_eq",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.afm_factor_var",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.afm_symm_dot",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.afm_quad_bound",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.Assumption111",
+      "kind": "structure",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.Assumption111.mk",
+      "kind": "constructor",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.Assumption111.bounded",
+      "kind": "projection",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.Assumption111.growing",
+      "kind": "projection",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.afm_assumption111_instance",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.afm_var_tendsto",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.eq_11_26",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/ApproxFactors.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.msys_stationary",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.msys_sandwich_one",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.msys_Q_transpose",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_1",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.msys_est_ols",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_2",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_3",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_4",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.theorem_11_6",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.msys_sur_instance",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.msys_ols_instance",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.ex_tower",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.exercise_11_1",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.exComX",
+      "kind": "def",
+      "module": "HANMultivariateRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.ex_comX_sandwich",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.exercise_11_2",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.exercise_11_3",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.exercise_11_5",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.ex_kron_sandwich",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.exercise_11_6",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.exercise_11_14_tsls",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.exercise_11_14_moment",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.exercise_11_14_c",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.exercise_11_15_a",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateRegression.exercise_11_15_c",
+      "kind": "theorem",
+      "module": "HANMultivariateRegression/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.MultivariateRegression.sysXi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sysX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sysY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sysLSv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sysLS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.eqOLS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sysSigmaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.obsBlock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_xi_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_gram_eq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_moment_eq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_gram_blockDiag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_moment_block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_mulVec_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.eq_11_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_common_kron": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.eq_11_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.eq_11_6_sys": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_gram_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_centred": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_unbiased": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_sandwich_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_var_homo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_common_sandwich_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_common_gram_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_common_gram_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_mulVec_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_var_common": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sys_var_common_homo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wshMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wshCol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wshRest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wshQuad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_stat_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_gram_det_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_sum_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_mulVec_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_rest_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_det_of_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_inv_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_hh_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_householder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_map_prod_section": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_select_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_measurable_col": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_measurable_rest": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_measurable_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_measurable_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_quad_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_quad_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_quad_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_ae_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_mat_kron": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_11_book": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_inv_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.wsh_mean_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.def_11_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_12_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sysGLSv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sur_moment_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.eq_11_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.eq_11_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sur_inv_mulVec_of": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sur_resid_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sur_ols_normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sur_eq_ols_common": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sur_eq_ols_diag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sur_diag_scaling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sur_diag_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sysE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sur_quad_sysE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sur_integrable_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sur_pointwise_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sur_hint_ineq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sysResid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sysRSS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sysLogLik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.sysG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.mle_trace_vecMulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.mle_rss_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.mle_loglik_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.mle_normal_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.mle_rss_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.mle_beta_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.mle_sigma_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.mle_eq_iterated_sur": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.mle_common": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.rrS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.rrA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.rrLogLik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.rr_A_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.rr_sub_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.eq_11_20_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.rr_det_normalised": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_7_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.rr_submatrix_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_7_argmin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.rr_genEig_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.rr_det_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_7_loglik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_7_printed_const_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.IsPCWeight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.pca_var_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.pca_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.pca_var_U": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.pca_shares": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.factor_block_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.eq_11_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.factor_cov_FX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.factor_rotation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.factor_bartlett_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.factor_bartlett_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.factor_sigma_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.factor_proj_coef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.factor_regscore_bias": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.factor_regscore_mse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.factor_woodbury": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.factor_mse_compare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.afmCrit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.afmSigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.afm_sigma_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.afm_proj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.afm_sum_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.afm_concentrated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_9_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.afm_H_facts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.afm_factor_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.afm_factor_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.afm_symm_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.afm_quad_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.Assumption111": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.Assumption111.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.Assumption111.bounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.Assumption111.growing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.afm_assumption111_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.afm_var_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.eq_11_26": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.msys_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.msys_sandwich_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.msys_Q_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.msys_est_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.theorem_11_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.msys_sur_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.msys_ols_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.ex_tower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.exercise_11_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.exComX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.ex_comX_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.exercise_11_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.exercise_11_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.exercise_11_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.ex_kron_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.exercise_11_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.exercise_11_14_tsls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.exercise_11_14_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.exercise_11_14_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.exercise_11_15_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateRegression.exercise_11_15_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANMultivariateRegression/Systems.lean": "cd2631f1fa636d1282adcd2e808cbd5d429cf429aa55a8e2a95ee5ca62031762",
+    "HANMultivariateRegression/Wishart.lean": "0bd7b69527be3de557ef14e12efd6c27ac63cb572b3e45703d04c9c167cc154b",
+    "HANMultivariateRegression/SUR.lean": "8f2369419c8996748321bca555692bcdc0cfb8ba1352109590465d90e3d3304f",
+    "HANMultivariateRegression/MLE.lean": "c5c22d15d7928f7fc1e63e814b537796d7389a77c5a75596fc2bb1883130984a",
+    "HANMultivariateRegression/ReducedRank.lean": "3c14372289e83b1984fd9bf21a1650f3725d74163dce8f1ed1d2ee799cc08391",
+    "HANMultivariateRegression/PCA.lean": "6124b6c6252d2434a951f7337cc0779da0f8b5a8e4d3dbd20504d80bf0c3a457",
+    "HANMultivariateRegression/Factors.lean": "be6fee0a7581006c4bcd27eabe52a498e90fb2f5c2a3115f0139f3fc2efe7cac",
+    "HANMultivariateRegression/ApproxFactors.lean": "6e8daa33642b52a7bb6151d1ff45e88087d38b8ab9bdfe998e8b5f30ff96c002",
+    "HANMultivariateRegression/Asymptotics.lean": "a2a364e56ff8b13a71d5f06d84c61b2b66ec1e947a81009cd40ae226a256a0dc",
+    "HANMultivariateRegression/Exercises.lean": "9b2f4523bc533ec9d29c622d092268d92ccd902233b8be5a8a6bccd8d9a12fe1",
+    "HANMultivariateRegression.lean": "e15584da829456a8e72133588edbb6dd5520b23bd5839e766eb862f02644fe8a",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "849e2f2a1a2d55d971439c2bbf492a55109109a9f90ef367bc39c68760f46404",
+    "lake-manifest.json": "88e3f9ee47ede5b9cab0fc88ffa3ae2790428e35fb88531f21b6cc9ea2701a95",
+    "proof-manifest.json": "1d66d4d921cbc8d608e301851cf9b9536829ab195305caf17c41b39502baa079",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "f7d2bc71723c37b85a3e781a6796d79175623e911ca958d7438e641c9cc3dcbc",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hansen Chapter 11: systems of regressions, seemingly unrelated regression, Gaussian maximum likelihood, reduced-rank regression, principal components, factor models and multivariate normal sampling theory.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 11"
+}

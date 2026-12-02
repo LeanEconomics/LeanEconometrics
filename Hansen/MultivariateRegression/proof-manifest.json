@@ -1,0 +1,29 @@
+{
+  "library": "HANMultivariateRegression",
+  "modules": [
+    "HANMultivariateRegression/Systems.lean",
+    "HANMultivariateRegression/Wishart.lean",
+    "HANMultivariateRegression/SUR.lean",
+    "HANMultivariateRegression/MLE.lean",
+    "HANMultivariateRegression/ReducedRank.lean",
+    "HANMultivariateRegression/PCA.lean",
+    "HANMultivariateRegression/Factors.lean",
+    "HANMultivariateRegression/ApproxFactors.lean",
+    "HANMultivariateRegression/Asymptotics.lean",
+    "HANMultivariateRegression/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANMultivariateRegression/Systems.lean": 22,
+    "HANMultivariateRegression/Wishart.lean": 31,
+    "HANMultivariateRegression/SUR.lean": 15,
+    "HANMultivariateRegression/MLE.lean": 9,
+    "HANMultivariateRegression/ReducedRank.lean": 11,
+    "HANMultivariateRegression/PCA.lean": 5,
+    "HANMultivariateRegression/Factors.lean": 12,
+    "HANMultivariateRegression/ApproxFactors.lean": 14,
+    "HANMultivariateRegression/Asymptotics.lean": 11,
+    "HANMultivariateRegression/Exercises.lean": 13
+  },
+  "scope": "Hansen Chapter 11: systems of regressions, seemingly unrelated regression, Gaussian maximum likelihood, reduced-rank regression, principal components, factor models and multivariate normal sampling theory.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 11"
+}

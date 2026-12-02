@@ -35,6 +35,7 @@ jobs:
           - Hansen/RestrictedEstimation
           - Hansen/HypothesisTesting
           - Hansen/Resampling
+          - Hansen/MultivariateRegression
     defaults:
       run:
         working-directory: ${{ matrix.project }}
