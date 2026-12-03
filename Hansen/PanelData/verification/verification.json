@@ -1,0 +1,4160 @@
+{
+  "checked_at_utc": "2026-12-03T08:23:23.621027+00:00",
+  "theorems": 303,
+  "module_theorems": {
+    "HANPanelData/Basics.lean": 26,
+    "HANPanelData/RandomEffects.lean": 30,
+    "HANPanelData/FixedEffects.lean": 38,
+    "HANPanelData/Differencing.lean": 31,
+    "HANPanelData/Between.lean": 20,
+    "HANPanelData/TimeInvariant.lean": 16,
+    "HANPanelData/Exercises.lean": 13,
+    "HANPanelData/Asymptotics.lean": 44,
+    "HANPanelData/Instrumental.lean": 20,
+    "HANPanelData/Dynamic.lean": 65
+  },
+  "audited_declarations": 411,
+  "declarations": [
+    {
+      "name": "Hansen.PanelData.pnlStack",
+      "kind": "def",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnlStackV",
+      "kind": "def",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_card",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_stack_gram",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_stack_mulVec",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_stack_mulVec_right",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_blk_mul_stack",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_blk_mulVec_stack",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_stack_gram_blk",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_stack_mulVec_blk",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_blk_inv",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_pool_eq",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnlD",
+      "kind": "def",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_D_gram",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_D_gram_det",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_D_gram_inv",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_projMat_D_apply",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_annMat_D",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_19",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_within_apply",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_20",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_22",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_time_invariant",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnlFE",
+      "kind": "def",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_fe_eq_ols",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_35",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.pnl_dummy_only",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.theorem_17_1",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_51",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_52",
+      "kind": "theorem",
+      "module": "HANPanelData/Basics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rndOmega",
+      "kind": "def",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_D_mulVec",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_D_mul_transpose",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_cov",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_onesMat_eq",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_omega_posDef",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_blk_posDef",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_instance",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_errorMoments",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rndLaw",
+      "kind": "abbrev",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_cov_instance",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_equicorr",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_gls_eq",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_11",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_12",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_13",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_gls_pool_eq",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_12_printed_false",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rndP",
+      "kind": "def",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_Q_add_P",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_P_idem",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_Q_mul_P",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_P_mul_Q",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_P_transpose",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_P_mulVec",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_QP_mul",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rndRho",
+      "kind": "def",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_rho_sq",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_rho_pos",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_46",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_47",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_45",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_trans_one",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.rnd_trans_zero",
+      "kind": "theorem",
+      "module": "HANPanelData/RandomEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxeModel",
+      "kind": "def",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_affine",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_unbiased",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxeVfe",
+      "kind": "def",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_gram",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_ginv_transpose",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_24",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_27",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_28",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_37",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_memLp_dot",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_E_bilin",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_sw_instance",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_cluster_instance",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxeCluster",
+      "kind": "def",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxeCluster39",
+      "kind": "def",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxeCluster40",
+      "kind": "def",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_resid_true",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_cluster_unbiased",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxeSand",
+      "kind": "def",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_quad_diag",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_gram_rows",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_56",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_sand_const",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_sand_expand",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_sand_lin",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_sand_congr",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_sand_expect",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_restrict",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_61",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_57",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_62",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_59",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxeWhite",
+      "kind": "def",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxeSW",
+      "kind": "def",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_white_bias",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_58",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxeSWu",
+      "kind": "def",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_colsum",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_pair",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_Q_card_one",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_60",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_3",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxeEx3A",
+      "kind": "def",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxeEx3P",
+      "kind": "def",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_3_printed_false",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxeFour",
+      "kind": "def",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_four_integral",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxeEx2X",
+      "kind": "def",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxeEx2e",
+      "kind": "def",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fxe_ex2_point",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_2",
+      "kind": "theorem",
+      "module": "HANPanelData/FixedEffects.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_proj",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_blk_mulVec_stack",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_gls_any",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_gls_any_gls",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_model",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_errorMoments",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_fe_efficient",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.difD",
+      "kind": "def",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_D_mulVec",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_D_one",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_29",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.difEst",
+      "kind": "def",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_30",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_31",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_var",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_M_eq",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_gls_eq_fe",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_fe_efficient_diff",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.difX0",
+      "kind": "def",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_instance",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_two",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_6",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.difC",
+      "kind": "def",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.difA",
+      "kind": "def",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_row_sum",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_card_Ioi",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_pos",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_C_sq",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_111",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_row_one",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_fod_one",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_row_orth",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_fod_orth",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_fod_M",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_fod_var",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dif_fod_model",
+      "kind": "theorem",
+      "module": "HANPanelData/Differencing.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btwXbar",
+      "kind": "def",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btwYbar",
+      "kind": "def",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_41",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_gram",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_gram_one",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_cross",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btwBE",
+      "kind": "def",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_be_eq",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btwBEw",
+      "kind": "def",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_obs",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_wls",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_balanced",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btwDbar",
+      "kind": "def",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_Dbar_mulVec",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_Dbar_cov",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_var_ebar",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_ebar_moments",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_var",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_var_balanced",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btwTbar",
+      "kind": "def",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_sigma_b",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_Tbar_balanced",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btwS2b",
+      "kind": "def",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_42",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btwS2u",
+      "kind": "def",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btwS2uPos",
+      "kind": "def",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_44",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_s2b_unbiased",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.btw_instance",
+      "kind": "theorem",
+      "module": "HANPanelData/Between.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tivZ",
+      "kind": "def",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tivS",
+      "kind": "def",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tiv_Z_mul_S",
+      "kind": "theorem",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tiv_ZZ",
+      "kind": "theorem",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tiv_tsls_col",
+      "kind": "theorem",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_53",
+      "kind": "theorem",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tivX0",
+      "kind": "def",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tiv_instance",
+      "kind": "theorem",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tivTW",
+      "kind": "def",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tiv_TW_add",
+      "kind": "theorem",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_65",
+      "kind": "theorem",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_66",
+      "kind": "theorem",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tiv_Xdot_Z",
+      "kind": "theorem",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tiv_Xdot_X",
+      "kind": "theorem",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tiv_Dt_mulVec",
+      "kind": "theorem",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tiv_iv",
+      "kind": "theorem",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tiv_two_step",
+      "kind": "theorem",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tivX1",
+      "kind": "def",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tiv_two_step_instance",
+      "kind": "theorem",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_14",
+      "kind": "theorem",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.tiv_ht_trans",
+      "kind": "theorem",
+      "module": "HANPanelData/TimeInvariant.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_1_a",
+      "kind": "theorem",
+      "module": "HANPanelData/Exercises.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_1_b",
+      "kind": "theorem",
+      "module": "HANPanelData/Exercises.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_4",
+      "kind": "theorem",
+      "module": "HANPanelData/Exercises.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_5",
+      "kind": "theorem",
+      "module": "HANPanelData/Exercises.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_7",
+      "kind": "theorem",
+      "module": "HANPanelData/Exercises.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_8",
+      "kind": "theorem",
+      "module": "HANPanelData/Exercises.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_10",
+      "kind": "theorem",
+      "module": "HANPanelData/Exercises.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_11_a",
+      "kind": "theorem",
+      "module": "HANPanelData/Exercises.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_11_b",
+      "kind": "theorem",
+      "module": "HANPanelData/Exercises.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_12_a",
+      "kind": "theorem",
+      "module": "HANPanelData/Exercises.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_12_b",
+      "kind": "theorem",
+      "module": "HANPanelData/Exercises.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_12_c",
+      "kind": "theorem",
+      "module": "HANPanelData/Exercises.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_13_x",
+      "kind": "def",
+      "module": "HANPanelData/Exercises.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_13_X",
+      "kind": "def",
+      "module": "HANPanelData/Exercises.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_13_W",
+      "kind": "def",
+      "module": "HANPanelData/Exercises.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_13",
+      "kind": "theorem",
+      "module": "HANPanelData/Exercises.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asyQT",
+      "kind": "def",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asyOmegaT",
+      "kind": "def",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asyY",
+      "kind": "def",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asyFE",
+      "kind": "def",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_Fv_within",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_fe_eq",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_inv_smul_mulVec",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_fe_eq_pnlFE",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_memLp_mul",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_memLp_mulVec",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_memLp_Fv",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_integrable_mul",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_54",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption172",
+      "kind": "structure",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption172.mk",
+      "kind": "constructor",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption172.two_le",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption172.iid",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption172.meas_x",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption172.meas_e",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption172.orth",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption172.posDef",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption172.e_four",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption172.x_four",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_measurable_within",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_orth",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_integrable_FF",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_memLp_score",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_consistent",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.theorem_17_2",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asyM",
+      "kind": "def",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_M_eq",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_S_annihD_S",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_M_transpose",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_M_idem",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_Fv_M",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asyQTu",
+      "kind": "def",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asyOmegaTu",
+      "kind": "def",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asyFEu",
+      "kind": "def",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption173",
+      "kind": "structure",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption173.mk",
+      "kind": "constructor",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption173.iid",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption173.meas_x",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption173.meas_e",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption173.meas_s",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption173.s01",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption173.mean_indep",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption173.posDef",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption173.e_four",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption173.x_four",
+      "kind": "projection",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_memLp_sel",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_measurable_SX",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_no_select",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_memLp_annihD",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_measurable_diag",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_unbModel",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.theorem_17_3",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asyInstX",
+      "kind": "def",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asyInstE",
+      "kind": "def",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_inst_within",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_inst_QT",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_inst_orth",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_inst_e_four",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_inst_x_four",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_inst_meas_x",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_inst_meas_e",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_assumption172_instance",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_M_one",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_assumption173_instance",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asyFD",
+      "kind": "def",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_orth_lin",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_fd_eq",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.exercise_17_9",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_fd_orth_of_strict",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asyFdX",
+      "kind": "def",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asyFdE",
+      "kind": "def",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_fd_DX",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_fd_De",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.asy_fd_weaker",
+      "kind": "theorem",
+      "module": "HANPanelData/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_69",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_tsls_annih",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_within",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_within_eq",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_Zdot_D",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_just_solves",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fivQZZ",
+      "kind": "def",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fivQZX",
+      "kind": "def",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fivOmega",
+      "kind": "def",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fivSZX",
+      "kind": "def",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fivSZZ",
+      "kind": "def",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fivSZY",
+      "kind": "def",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fivEst",
+      "kind": "def",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption174",
+      "kind": "structure",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption174.mk",
+      "kind": "constructor",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption174.two_le",
+      "kind": "projection",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption174.iid",
+      "kind": "projection",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption174.meas_x",
+      "kind": "projection",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption174.meas_z",
+      "kind": "projection",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption174.meas_e",
+      "kind": "projection",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption174.orth",
+      "kind": "projection",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption174.posDef",
+      "kind": "projection",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption174.rank",
+      "kind": "projection",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption174.e_four",
+      "kind": "projection",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption174.x_two",
+      "kind": "projection",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.Assumption174.z_four",
+      "kind": "projection",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_orth",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_moment",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_SZY",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_decomp",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_measurable_ZX",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_plim_SZX",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_plim_W",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_Q_det",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_consistent",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_measurable_SZX",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.theorem_17_4",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_homoskedastic",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_assumption174_of_172",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.fiv_assumption174_instance",
+      "kind": "theorem",
+      "module": "HANPanelData/Instrumental.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_path_shift",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_83",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_int_mul",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_int2",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_int3",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_int2c",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_int_mul_sub",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_one_sub_sq_ne",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_var",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_autocov",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_cov",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_diff_rec",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_84",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_dY2",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_dY2_stat",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_t3_cross",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_abs_lt",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_t3_var",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_Q2",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_fe_plim",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_85",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dynS",
+      "kind": "def",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_sum_pow_reflect",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_S_eq",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_S_closed",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_sum_id",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_bound",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_Q_quad",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_feA_stat",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dynA",
+      "kind": "def",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dynNickell",
+      "kind": "def",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_nickell_eq",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_nickell_two",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_86_corrected",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dynPrinted",
+      "kind": "def",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_86_printed_false",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_int_sub_mul_sub",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_dY_d\u03b5",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_dY_lag_d\u03b5",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_90_moments",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_88",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dynAH",
+      "kind": "def",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_ah_consistent",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_Du",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_97_Yu",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_97_Ysq",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_gamma_num",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_97",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_97_unit_root",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_97_large_effect",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.def_17_2_dX_d\u03b5",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.def_17_2_lag",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.def_17_2_strict",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_100_path",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_dYu",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_100",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_101_of_stationary",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.eq_17_102",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_int4c",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dynInstW",
+      "kind": "def",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dynInstU",
+      "kind": "def",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dynInstEta",
+      "kind": "def",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_inst_E",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_inst_mom",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_inst_W",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_inst_ww",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_inst_w\u03b7",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_inst_\u03b7\u03b7_uu",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_inst_meas",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_inst_Y0\u03b7",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_inst_rel",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dyn_instance",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dynExX",
+      "kind": "def",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.dynExE",
+      "kind": "def",
+      "module": "HANPanelData/Dynamic.lean"
+    },
+    {
+      "name": "Hansen.PanelData.def_17_2_example",
+      "kind": "theorem",
+      "module": "HANPanelData/Dynamic.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.PanelData.pnlStack": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnlStackV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_stack_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_stack_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_stack_mulVec_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_blk_mul_stack": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_blk_mulVec_stack": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_stack_gram_blk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_stack_mulVec_blk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_blk_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_pool_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnlD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_D_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_D_gram_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_D_gram_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_projMat_D_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_annMat_D": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_within_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_22": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_time_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnlFE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_fe_eq_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_35": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.pnl_dummy_only": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.theorem_17_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_51": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_52": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rndOmega": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_D_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_D_mul_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_onesMat_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_omega_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_blk_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_errorMoments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rndLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_cov_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_equicorr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_gls_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_gls_pool_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_12_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rndP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_Q_add_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_P_idem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_Q_mul_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_P_mul_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_P_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_P_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_QP_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rndRho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_rho_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_rho_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_46": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_47": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_45": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_trans_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.rnd_trans_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxeModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_unbiased": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxeVfe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_ginv_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_24": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_27": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_28": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_37": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_memLp_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_E_bilin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_sw_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_cluster_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxeCluster": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxeCluster39": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxeCluster40": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_resid_true": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_cluster_unbiased": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxeSand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_quad_diag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_gram_rows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_56": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_sand_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_sand_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_sand_lin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_sand_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_sand_expect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_restrict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_61": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_57": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_62": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_59": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxeWhite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxeSW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_white_bias": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_58": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxeSWu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_colsum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_Q_card_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_60": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxeEx3A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxeEx3P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_3_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxeFour": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_four_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxeEx2X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxeEx2e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fxe_ex2_point": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_proj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_blk_mulVec_stack": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_gls_any": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_gls_any_gls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_model": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_errorMoments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_fe_efficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.difD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_D_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_D_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_29": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.difEst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_30": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_31": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_M_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_gls_eq_fe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_fe_efficient_diff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.difX0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.difC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.difA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_row_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_card_Ioi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_C_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_111": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_row_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_fod_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_row_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_fod_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_fod_M": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_fod_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dif_fod_model": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btwXbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btwYbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_41": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_gram_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_cross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btwBE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_be_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btwBEw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_obs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_wls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_balanced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btwDbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_Dbar_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_Dbar_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_var_ebar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_ebar_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_var_balanced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btwTbar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_sigma_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_Tbar_balanced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btwS2b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_42": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btwS2u": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btwS2uPos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_44": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_s2b_unbiased": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.btw_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tivZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tivS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tiv_Z_mul_S": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tiv_ZZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tiv_tsls_col": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_53": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tivX0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tiv_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tivTW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tiv_TW_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_65": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_66": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tiv_Xdot_Z": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tiv_Xdot_X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tiv_Dt_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tiv_iv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tiv_two_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tivX1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tiv_two_step_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.tiv_ht_trans": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_11_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_11_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_12_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_12_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_12_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_13_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_13_X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_13_W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asyQT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asyOmegaT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asyY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asyFE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_Fv_within": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_fe_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_inv_smul_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_fe_eq_pnlFE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_memLp_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_memLp_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_memLp_Fv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_integrable_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_54": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption172": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption172.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption172.two_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption172.iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption172.meas_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption172.meas_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption172.orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption172.posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption172.e_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption172.x_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_measurable_within": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_integrable_FF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_memLp_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.theorem_17_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asyM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_M_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_S_annihD_S": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_M_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_M_idem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_Fv_M": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asyQTu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asyOmegaTu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asyFEu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption173": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption173.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption173.iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption173.meas_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption173.meas_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption173.meas_s": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption173.s01": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption173.mean_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption173.posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption173.e_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption173.x_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_memLp_sel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_measurable_SX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_no_select": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_memLp_annihD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_measurable_diag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_unbModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.theorem_17_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asyInstX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asyInstE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_inst_within": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_inst_QT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_inst_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_inst_e_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_inst_x_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_inst_meas_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_inst_meas_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_assumption172_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_M_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_assumption173_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asyFD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_orth_lin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_fd_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.exercise_17_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_fd_orth_of_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asyFdX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asyFdE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_fd_DX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_fd_De": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.asy_fd_weaker": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_69": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_tsls_annih": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_within": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_within_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_Zdot_D": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_just_solves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fivQZZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fivQZX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fivOmega": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fivSZX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fivSZZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fivSZY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fivEst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption174": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption174.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption174.two_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption174.iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption174.meas_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption174.meas_z": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption174.meas_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption174.orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption174.posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption174.rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption174.e_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption174.x_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.Assumption174.z_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_SZY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_measurable_ZX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_plim_SZX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_plim_W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_Q_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_measurable_SZX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.theorem_17_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_homoskedastic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_assumption174_of_172": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.fiv_assumption174_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_path_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_83": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_int_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_int2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_int3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_int2c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_int_mul_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_one_sub_sq_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_autocov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_diff_rec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_84": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_dY2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_dY2_stat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_t3_cross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_abs_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_t3_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_Q2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_fe_plim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_85": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dynS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_sum_pow_reflect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_S_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_S_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_sum_id": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_Q_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_feA_stat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dynA": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dynNickell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_nickell_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_nickell_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_86_corrected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dynPrinted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_86_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_int_sub_mul_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_dY_d\u03b5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_dY_lag_d\u03b5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_90_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_88": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dynAH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_ah_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_Du": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_97_Yu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_97_Ysq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_gamma_num": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_97": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_97_unit_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_97_large_effect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.def_17_2_dX_d\u03b5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.def_17_2_lag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.def_17_2_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_100_path": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_dYu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_100": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_101_of_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.eq_17_102": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_int4c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dynInstW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dynInstU": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dynInstEta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_inst_E": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_inst_mom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_inst_W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_inst_ww": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_inst_w\u03b7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_inst_\u03b7\u03b7_uu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_inst_meas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_inst_Y0\u03b7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_inst_rel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dyn_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dynExX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.dynExE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.PanelData.def_17_2_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANPanelData/Basics.lean": "c987e459b2986e3c6f6f2d1604dfc432a21bb91b0e81ba9fb6e33f681951abaa",
+    "HANPanelData/RandomEffects.lean": "64b0f9a68e7fc6649274c4a3c7ba1ad1632a7bee58f108f2f3b6b7545e32602c",
+    "HANPanelData/FixedEffects.lean": "f60bacbf2d5206f3d0990cad5f55ffe4fe9e40fef9b60b6082112f71bb978a12",
+    "HANPanelData/Differencing.lean": "c89182a55231a0f6ecfc9e212b4c861cbf3dd611e1b2904ae15bc4ce2ee9e176",
+    "HANPanelData/Between.lean": "e4333800342f270fff09735900a5566ff27d596cced34a7cecf0ad4e33a9fe2f",
+    "HANPanelData/TimeInvariant.lean": "6370bb54f6f6f56f0d1dabd8e7ce2495cffe326137601ff9be783882a543f5f6",
+    "HANPanelData/Exercises.lean": "384d658cd66a70620fbd1594206f49964d64c4ed5f488389bdd0e99d1c09777d",
+    "HANPanelData/Asymptotics.lean": "749a61bb1851e8bf2cceac64b2b747db8e4941fb546535a78dbe3956f96eb9a0",
+    "HANPanelData/Instrumental.lean": "4d1a7edbf7bff564ad2e09d959b93f8c163bfa60c261e5c01f69f3e6e4388453",
+    "HANPanelData/Dynamic.lean": "73017c146baaff1aecfbf91acbf44affa2e67647939afb2b33b0bbc51bd99bed",
+    "HANPanelData.lean": "8f47f9178d01d61725915f4a00577a0931f29626dba60282b1904cb42ab35d8f",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "f79986d2745a6ea8ca7b3a90fad1464d1225d728dbfbcf0c2e5a16428a7504c5",
+    "lake-manifest.json": "6cfcf62bdae4b893fffcc895ca097c0ee4764219cac1595785263d8c16f38d68",
+    "proof-manifest.json": "92ba8bebe4ed0b74ee2da0b37cc01449778121db018cfaa055f6d89a69c764b0",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "f80fbb9126d304d5badd541e21ff53bfb4b3997aba0de9abbe506ded35f79838",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Chapter 17 (Panel Data) of Hansen, Econometrics (2022): pooled, random-effects, fixed-effects, first-difference, between and FGLS estimators, fixed-T asymptotics, Stock-Watson covariance, FE-IV, Hausman-Taylor and dynamic panels, with the analytic exercises",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Hansen, Econometrics (2022), Chapter 17"
+}

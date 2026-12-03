@@ -41,6 +41,7 @@ jobs:
           - Hansen/TimeSeries
           - Hansen/MultivariateTimeSeries
           - Hansen/NonStationaryTimeSeries
+          - Hansen/PanelData
     defaults:
       run:
         working-directory: ${{ matrix.project }}

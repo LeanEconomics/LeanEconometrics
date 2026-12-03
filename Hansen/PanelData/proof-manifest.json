@@ -1,0 +1,29 @@
+{
+  "library": "HANPanelData",
+  "modules": [
+    "HANPanelData/Basics.lean",
+    "HANPanelData/RandomEffects.lean",
+    "HANPanelData/FixedEffects.lean",
+    "HANPanelData/Differencing.lean",
+    "HANPanelData/Between.lean",
+    "HANPanelData/TimeInvariant.lean",
+    "HANPanelData/Exercises.lean",
+    "HANPanelData/Asymptotics.lean",
+    "HANPanelData/Instrumental.lean",
+    "HANPanelData/Dynamic.lean"
+  ],
+  "theorem_counts": {
+    "HANPanelData/Basics.lean": 26,
+    "HANPanelData/RandomEffects.lean": 30,
+    "HANPanelData/FixedEffects.lean": 38,
+    "HANPanelData/Differencing.lean": 31,
+    "HANPanelData/Between.lean": 20,
+    "HANPanelData/TimeInvariant.lean": 16,
+    "HANPanelData/Exercises.lean": 13,
+    "HANPanelData/Asymptotics.lean": 44,
+    "HANPanelData/Instrumental.lean": 20,
+    "HANPanelData/Dynamic.lean": 65
+  },
+  "scope": "Chapter 17 (Panel Data) of Hansen, Econometrics (2022): pooled, random-effects, fixed-effects, first-difference, between and FGLS estimators, fixed-T asymptotics, Stock-Watson covariance, FE-IV, Hausman-Taylor and dynamic panels, with the analytic exercises",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Hansen, Econometrics (2022), Chapter 17"
+}
