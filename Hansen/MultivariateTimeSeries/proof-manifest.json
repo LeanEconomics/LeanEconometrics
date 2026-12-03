@@ -1,0 +1,27 @@
+{
+  "library": "HANMultivariateTimeSeries",
+  "modules": [
+    "HANMultivariateTimeSeries/Projection.lean",
+    "HANMultivariateTimeSeries/MovingAverage.lean",
+    "HANMultivariateTimeSeries/VAR.lean",
+    "HANMultivariateTimeSeries/Structural.lean",
+    "HANMultivariateTimeSeries/Predictive.lean",
+    "HANMultivariateTimeSeries/Exercises.lean",
+    "HANMultivariateTimeSeries/Regression.lean",
+    "HANMultivariateTimeSeries/Asymptotics.lean",
+    "HANMultivariateTimeSeries/MixingCLT.lean"
+  ],
+  "theorem_counts": {
+    "HANMultivariateTimeSeries/Projection.lean": 13,
+    "HANMultivariateTimeSeries/MovingAverage.lean": 23,
+    "HANMultivariateTimeSeries/VAR.lean": 10,
+    "HANMultivariateTimeSeries/Structural.lean": 50,
+    "HANMultivariateTimeSeries/Predictive.lean": 11,
+    "HANMultivariateTimeSeries/Exercises.lean": 46,
+    "HANMultivariateTimeSeries/Regression.lean": 20,
+    "HANMultivariateTimeSeries/Asymptotics.lean": 28,
+    "HANMultivariateTimeSeries/MixingCLT.lean": 17
+  },
+  "scope": "Hansen Chapter 15 (Multivariate Time Series): multivariate projection, vector linear processes, the MA/AR recursion, impulse responses, VAR stationarity, identification, least squares and its asymptotics (MDS and strong mixing), predictive regressions and local projections, orthogonalised and structural VARs, long-run restrictions, proxy SVARs, dynamic factor algebra, and the analytic exercises.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 15, pp. 512-548"
+}

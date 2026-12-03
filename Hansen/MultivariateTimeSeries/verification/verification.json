@@ -1,0 +1,2694 @@
+{
+  "checked_at_utc": "2026-12-03T01:16:58.894559+00:00",
+  "theorems": 218,
+  "module_theorems": {
+    "HANMultivariateTimeSeries/Projection.lean": 13,
+    "HANMultivariateTimeSeries/MovingAverage.lean": 23,
+    "HANMultivariateTimeSeries/VAR.lean": 10,
+    "HANMultivariateTimeSeries/Structural.lean": 50,
+    "HANMultivariateTimeSeries/Predictive.lean": 11,
+    "HANMultivariateTimeSeries/Exercises.lean": 46,
+    "HANMultivariateTimeSeries/Regression.lean": 20,
+    "HANMultivariateTimeSeries/Asymptotics.lean": 28,
+    "HANMultivariateTimeSeries/MixingCLT.lean": 17
+  },
+  "audited_declarations": 265,
+  "declarations": [
+    {
+      "name": "Hansen.MultivariateTimeSeries.mvPastSpan",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Projection.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mvproj_complete",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Projection.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mvProjErr",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Projection.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mvproj_pastSpan_mono",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Projection.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mvproj_mem_pastSpan",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Projection.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mvproj_err_orth",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Projection.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mvproj_err_mem",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Projection.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mvproj_err_uncorr",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Projection.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mvproj_err_norm_le",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Projection.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mvproj_err_orth_of",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Projection.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mvproj_coord_covStat",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Projection.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.theorem_15_1",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Projection.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.IsMultWhiteNoise",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Projection.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mwn_cov",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Projection.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mwn_isVecWhiteNoise",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Projection.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mwn_instance",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Projection.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.vlinProc",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.vlinMap",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.vlin_measurable_map",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.vlin_eq_map",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.theorem_15_4",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.maCoef",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.maCoefL",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.arPoly",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.theorem_15_5",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ma_coeff_mul_range",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ma_coeff_mul_range'",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ma_mul_left",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ma_mul_left_inv",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ma_coefL_eq",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ma_mul_right",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ma_coef_succ_right",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.varLag",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ma_coef_eq_varPsi",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ma_coef_three",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ma_coef_three_printed_false",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.irf_tsum_change",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.maForecast",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.irf_forecast_split",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.irf_projection",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.irf_eq_theta",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.cirf",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.cirf_levels",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.cirf_response",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.cirf_tendsto_longRun",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.longRun_from_one",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.longRun_from_one_ne",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MovingAverage.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.var_companion_row",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/VAR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.var_companion_row_zero",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/VAR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.var_companion_eigen",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/VAR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.var_stable_of_roots",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/VAR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.var1_stable",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/VAR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.var_ma_solves",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/VAR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.varMean",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/VAR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.varSol",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/VAR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.var_solution",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/VAR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.theorem_15_7",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/VAR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.var1_psi",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/VAR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.theorem_15_6",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/VAR.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.eq_15_15",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_cov_transform",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_orth_shocks",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.eq_15_16",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_chol_unique",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.eq_15_17",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_ae_iff",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_recursive_three",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_recursive_three_printed_false",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_sqrt_mul_orth",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_sqrt_not_unique",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.oirf",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_oirf_apply",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_wold_shocks",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_oirf_response",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.coirf",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_coirf_eq",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_coirf_from_one",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_coirf_from_one_ne",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.fevTotal",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.fevContrib",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.fevd",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.eq_15_20",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_fevd_nonneg",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_fevd_le_one",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_fevd_sum_one",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_fev_pos",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_var_orth",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.eq_15_18",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.eq_15_23",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_eq_15_23_alg",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_order_count",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_order_rotation",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_order_not_sufficient",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_bp_eqs",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_bp_identified",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_keating_eqs",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_keating_identified",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_keating_printed_false",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_keating_a31_zero",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.eq_15_25",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_lr_exists",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_lr_unique",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_lr_B",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_lr_printed_false",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_sirf_sum",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_sirf_from_one",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_sirf_from_one_ne",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.eq_15_29",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_proxy_iv",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_proxy_col",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_recursive_last",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.eq_15_35",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.dfmH",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.svar_dfm_lag",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.eq_15_36",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Structural.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.predStack",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Predictive.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.predTop",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Predictive.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.pred_companion_step",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Predictive.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.pred_companion_iter",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Predictive.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.predB",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Predictive.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.pred_B_zero",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Predictive.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.pred_top_pow",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Predictive.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.theorem_15_12",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Predictive.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.pred_two",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Predictive.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.pred_two_last",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Predictive.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.pred_two_printed_false",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Predictive.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.theorem_15_12_orth",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Predictive.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.pred_local_projection",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Predictive.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.pred_chang_sakata",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Predictive.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ex15_eig_two",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ex15_quad_stable",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ex15_stable_two",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_1_a_eigen",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_1_a",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_1_b",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_1_c",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_1_a_stationary",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_1_c_stationary",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_1_b_no_stationary_solution",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ex15_2_lags",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_2",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_2_stationary",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_3",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_4",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_4_cov",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_5",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_6",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ex15_sel",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_7_companion",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_7_irf",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ex15_noGrangerCause",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_8",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_9",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_10",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_11_two",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_11_three_coef",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_11_three",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ex15_cholTwo",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_12_a",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_12_a_printed",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_12_b",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_12_c",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_12_e_reorder",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ex15_sqrt_036",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_12_d",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_12_e",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_12_f",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_17_a",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ex15_17_eqs",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ex15_18_eqs",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_17_b",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_17_b_a31_zero",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.ex15_simultaneous",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_17_c",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_18_a",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_18_b",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_18_b_a31_zero",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_20_a",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.exercise_15_20_b",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.regDep",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.regErr",
+      "kind": "abbrev",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.regSigma",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.regCoef",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.regSigmaHat",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.regXmap",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_varRegressors_eq",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_measurable_Xmap",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_measurable_X",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_X_some",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_X_none",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_window",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_window_stat",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_data_eq",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_measurable_data",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_data_stat",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_data_stat_erg",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_meW_stat_erg",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_X_memLp",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_lp_sum",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_gram",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_relation_apply",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.theorem_15_8",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.eq_15_7",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.reg_systems_ols",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.theorem_15_9",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Regression.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asyAhat",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asyOmega",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_sigmaXZ",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_smat",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_meEst_eq",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_data_identDistrib",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_integrable",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_orth",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_meAssumptions",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_assumption44",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_g_memLp",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_assumption45",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.theorem_15_10",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_assumption47",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_homoskedastic",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asyXtX",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asyVhom",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asyGhat",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asyVrobust",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asyOmegaNW",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asyVNW",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_inv_smul",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_XtX_eq",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_vhom_consistent",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_meSxz_transpose",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_sandwich_one",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_vrobust_eq",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_vrobust_consistent",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asyK",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_card_coef",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asyAIC",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_aic_div",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_aic_stata",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asyInstY",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asyInstFiltration",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_inst_meas",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_inst_err",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_inst_X",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_instance",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.asy_instance_applies",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/Asymptotics.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mcltLRV",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mclt_cross_bound",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mclt_summable",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mclt_posSemidef",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mclt_quad",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mclt_vector",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mclt_inst_summable",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mclt_vector_instance",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mclt_vector_instance_applies",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mclt_lgmm_normal",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mclt_holder",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mcltGmap",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mcltG",
+      "kind": "def",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mclt_measurable_Gmap",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mclt_G_apply",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mclt_G_nat",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.mclt_G_window",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.theorem_15_11",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.theorem_15_11_instance",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    },
+    {
+      "name": "Hansen.MultivariateTimeSeries.theorem_15_11_instance_applies",
+      "kind": "theorem",
+      "module": "HANMultivariateTimeSeries/MixingCLT.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.MultivariateTimeSeries.mvPastSpan": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mvproj_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mvProjErr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mvproj_pastSpan_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mvproj_mem_pastSpan": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mvproj_err_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mvproj_err_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mvproj_err_uncorr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mvproj_err_norm_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mvproj_err_orth_of": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mvproj_coord_covStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.theorem_15_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.IsMultWhiteNoise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mwn_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mwn_isVecWhiteNoise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mwn_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.vlinProc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.vlinMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.vlin_measurable_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.vlin_eq_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.theorem_15_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.maCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.maCoefL": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.arPoly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.theorem_15_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ma_coeff_mul_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ma_coeff_mul_range'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ma_mul_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ma_mul_left_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ma_coefL_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ma_mul_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ma_coef_succ_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.varLag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ma_coef_eq_varPsi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ma_coef_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ma_coef_three_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.irf_tsum_change": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.maForecast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.irf_forecast_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.irf_projection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.irf_eq_theta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.cirf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.cirf_levels": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.cirf_response": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.cirf_tendsto_longRun": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.longRun_from_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.longRun_from_one_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.var_companion_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.var_companion_row_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.var_companion_eigen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.var_stable_of_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.var1_stable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.var_ma_solves": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.varMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.varSol": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.var_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.theorem_15_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.var1_psi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.theorem_15_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.eq_15_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_cov_transform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_orth_shocks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.eq_15_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_chol_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.eq_15_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_ae_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_recursive_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_recursive_three_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_sqrt_mul_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_sqrt_not_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.oirf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_oirf_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_wold_shocks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_oirf_response": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.coirf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_coirf_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_coirf_from_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_coirf_from_one_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.fevTotal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.fevContrib": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.fevd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.eq_15_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_fevd_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_fevd_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_fevd_sum_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_fev_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_var_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.eq_15_18": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.eq_15_23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_eq_15_23_alg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_order_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_order_rotation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_order_not_sufficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_bp_eqs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_bp_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_keating_eqs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_keating_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_keating_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_keating_a31_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.eq_15_25": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_lr_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_lr_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_lr_B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_lr_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_sirf_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_sirf_from_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_sirf_from_one_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.eq_15_29": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_proxy_iv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_proxy_col": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_recursive_last": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.eq_15_35": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.dfmH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.svar_dfm_lag": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.eq_15_36": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.predStack": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.predTop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.pred_companion_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.pred_companion_iter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.predB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.pred_B_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.pred_top_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.theorem_15_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.pred_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.pred_two_last": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.pred_two_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.theorem_15_12_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.pred_local_projection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.pred_chang_sakata": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ex15_eig_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ex15_quad_stable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ex15_stable_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_1_a_eigen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_1_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_1_a_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_1_c_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_1_b_no_stationary_solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ex15_2_lags": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_2_stationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_4_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ex15_sel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_7_companion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_7_irf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ex15_noGrangerCause": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_11_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_11_three_coef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_11_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ex15_cholTwo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_12_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_12_a_printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_12_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_12_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_12_e_reorder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ex15_sqrt_036": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_12_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_12_e": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_12_f": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_17_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ex15_17_eqs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ex15_18_eqs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_17_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_17_b_a31_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.ex15_simultaneous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_17_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_18_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_18_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_18_b_a31_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_20_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.exercise_15_20_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.regDep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.regErr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.regSigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.regCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.regSigmaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.regXmap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_varRegressors_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_measurable_Xmap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_measurable_X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_X_some": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_X_none": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_window_stat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_data_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_measurable_data": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_data_stat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_data_stat_erg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_meW_stat_erg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_X_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_lp_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_relation_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.theorem_15_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.eq_15_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.reg_systems_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.theorem_15_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asyAhat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asyOmega": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_sigmaXZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_smat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_meEst_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_data_identDistrib": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_meAssumptions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_assumption44": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_g_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_assumption45": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.theorem_15_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_assumption47": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_homoskedastic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asyXtX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asyVhom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asyGhat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asyVrobust": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asyOmegaNW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asyVNW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_inv_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_XtX_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_vhom_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_meSxz_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_sandwich_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_vrobust_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_vrobust_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asyK": [],
+    "Hansen.MultivariateTimeSeries.asy_card_coef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asyAIC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_aic_div": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_aic_stata": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asyInstY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asyInstFiltration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_inst_meas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_inst_err": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_inst_X": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.asy_instance_applies": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mcltLRV": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mclt_cross_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mclt_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mclt_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mclt_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mclt_vector": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mclt_inst_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mclt_vector_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mclt_vector_instance_applies": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mclt_lgmm_normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mclt_holder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mcltGmap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mcltG": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mclt_measurable_Gmap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mclt_G_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mclt_G_nat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.mclt_G_window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.theorem_15_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.theorem_15_11_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultivariateTimeSeries.theorem_15_11_instance_applies": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANMultivariateTimeSeries/Projection.lean": "1eb0830b7312dc906a625faa5f909e5af60fb7412eba29a8190437fd8ec30dd7",
+    "HANMultivariateTimeSeries/MovingAverage.lean": "e609841ed4073c1a6f30d40f7120dc516ef5ec312d3ea507427fcba9a675e7b7",
+    "HANMultivariateTimeSeries/VAR.lean": "95d71a087b0137850dedb0ea6c8e265206feda50bf8a2d55d9b86f5f7080f7fc",
+    "HANMultivariateTimeSeries/Structural.lean": "14106d6f259fd576b65121658b32c01ce0fae551190a8aadd541d09e0b6a7871",
+    "HANMultivariateTimeSeries/Predictive.lean": "eca232b3217a28cce17e766492ef5986e2f5da1e33bba1d128d4903a05f1406a",
+    "HANMultivariateTimeSeries/Exercises.lean": "6b30d8a3768e0a6aea3b4a001d22aaeb1858124d1739d86bfb9bdc156a8ebd6c",
+    "HANMultivariateTimeSeries/Regression.lean": "75dbb89f2fffb2933f3ec2d64539c9711d7801c5f4c02432faa70fef7320f4d9",
+    "HANMultivariateTimeSeries/Asymptotics.lean": "123e0db7daa71f02b9ae7936c6ebffe65b2965a93eb3fbab18b3d72dfcb33fc5",
+    "HANMultivariateTimeSeries/MixingCLT.lean": "76b288208ed96c34e1012872e9096eb12ecc486768cbf4dab587a4bf9fc5c727",
+    "HANMultivariateTimeSeries.lean": "360b82232fbba010e2b958cd4b17eef40e15d378e4585e2b00453bb5c94d6423",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "03af7142e326f9af7a90efc782aa746fe91d7f28774b5651da8822d8f0510ea8",
+    "lake-manifest.json": "795bf7286673e8add54402b4a01d319d7678d7815792553e0b12f3139274d629",
+    "proof-manifest.json": "c286c5454bbd43fe09a47dc01afa174c1011b09695a6d441104c805633195b1d",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "538c297f5a3da5c65cc8e652c377b9abd7a52a29c489b28742c0ccfa8369c8b8",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hansen Chapter 15 (Multivariate Time Series): multivariate projection, vector linear processes, the MA/AR recursion, impulse responses, VAR stationarity, identification, least squares and its asymptotics (MDS and strong mixing), predictive regressions and local projections, orthogonalised and structural VARs, long-run restrictions, proxy SVARs, dynamic factor algebra, and the analytic exercises.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 15, pp. 512-548"
+}

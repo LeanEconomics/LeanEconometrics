@@ -39,6 +39,7 @@ jobs:
           - Hansen/InstrumentalVariables
           - Hansen/GMM
           - Hansen/TimeSeries
+          - Hansen/MultivariateTimeSeries
     defaults:
       run:
         working-directory: ${{ matrix.project }}
