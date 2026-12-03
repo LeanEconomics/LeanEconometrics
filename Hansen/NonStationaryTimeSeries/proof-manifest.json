@@ -1,0 +1,35 @@
+{
+  "library": "HANNonStationaryTimeSeries",
+  "modules": [
+    "HANNonStationaryTimeSeries/PartialSums.lean",
+    "HANNonStationaryTimeSeries/BeveridgeNelson.lean",
+    "HANNonStationaryTimeSeries/FunctionalCLT.lean",
+    "HANNonStationaryTimeSeries/Trends.lean",
+    "HANNonStationaryTimeSeries/Covariances.lean",
+    "HANNonStationaryTimeSeries/KPSS.lean",
+    "HANNonStationaryTimeSeries/StochasticIntegral.lean",
+    "HANNonStationaryTimeSeries/Cointegration.lean",
+    "HANNonStationaryTimeSeries/Johansen.lean",
+    "HANNonStationaryTimeSeries/DickeyFuller.lean",
+    "HANNonStationaryTimeSeries/Instances.lean",
+    "HANNonStationaryTimeSeries/Exercises.lean",
+    "HANNonStationaryTimeSeries/Spurious.lean"
+  ],
+  "theorem_counts": {
+    "HANNonStationaryTimeSeries/PartialSums.lean": 11,
+    "HANNonStationaryTimeSeries/BeveridgeNelson.lean": 9,
+    "HANNonStationaryTimeSeries/FunctionalCLT.lean": 8,
+    "HANNonStationaryTimeSeries/Trends.lean": 42,
+    "HANNonStationaryTimeSeries/Covariances.lean": 5,
+    "HANNonStationaryTimeSeries/KPSS.lean": 21,
+    "HANNonStationaryTimeSeries/StochasticIntegral.lean": 34,
+    "HANNonStationaryTimeSeries/Cointegration.lean": 35,
+    "HANNonStationaryTimeSeries/Johansen.lean": 13,
+    "HANNonStationaryTimeSeries/DickeyFuller.lean": 39,
+    "HANNonStationaryTimeSeries/Instances.lean": 8,
+    "HANNonStationaryTimeSeries/Exercises.lean": 29,
+    "HANNonStationaryTimeSeries/Spurious.lean": 60
+  },
+  "scope": "Hansen Chapter 16: partial-sum processes and the functional CLT, the Beveridge-Nelson decomposition, demeaned/detrended limits, stochastic integrals and Ito's formula, Dickey-Fuller and ADF limits, KPSS, spurious regression, cointegration (Granger representation), Johansen reduced-rank MLE and the trace test (scalar case).",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Hansen, Econometrics (2022), Chapter 16"
+}
