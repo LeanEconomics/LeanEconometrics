@@ -1,0 +1,1282 @@
+{
+  "checked_at_utc": "2026-12-06T21:35:08.878459+00:00",
+  "theorems": 88,
+  "module_theorems": {
+    "HANDifferenceInDifferences/Basics.lean": 8,
+    "HANDifferenceInDifferences/TwoWay.lean": 18,
+    "HANDifferenceInDifferences/MultipleUnits.lean": 6,
+    "HANDifferenceInDifferences/Identification.lean": 19,
+    "HANDifferenceInDifferences/Trends.lean": 11,
+    "HANDifferenceInDifferences/Inference.lean": 8,
+    "HANDifferenceInDifferences/Exercises.lean": 18
+  },
+  "audited_declarations": 125,
+  "declarations": [
+    {
+      "name": "Hansen.DifferenceInDifferences.bscCellMean",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Basics.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.bsc_sum_dev_cell",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Basics.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.bsc_ols_of_cellMeans",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Basics.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.bscDummy",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Basics.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.bsc_dummy_false",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Basics.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.bsc_dummy_true",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Basics.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.bscRow",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Basics.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.bsc_design_det",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Basics.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.eq_18_1",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Basics.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.bsc_table_656",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Basics.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.bsc_table_18_1",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Basics.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.twoResid",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.twoSSR",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.twoIsLS",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.twoNormal",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_sum_fiber",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_foc",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_isLS_iff",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_theta_eq",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_resid_unique",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.twoTreat",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.twoDt",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.twoAlpha",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.twoGamma",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_Dt_span",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_Dt_indiv",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_Dt_time",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_fiber_fst",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_fiber_snd",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_fiber_state",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_orth_individual",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.eq_18_3",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_eq_18_3_instance",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_ols_isLS",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_eq_18_1_eq_18_3",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.twoUbInd",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.twoUbSt",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.twoUbTm",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.twoUbD",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.twoUbY",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.twoUbR",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_unbalanced",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.two_orth_individual_printed_false",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/TwoWay.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.mltComb",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/MultipleUnits.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.mlt_comb_eval",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/MultipleUnits.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.mlt_treated_dependent",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/MultipleUnits.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.mlt_treated_independent",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/MultipleUnits.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.mlt_control_dependent",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/MultipleUnits.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.mlt_control_independent",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/MultipleUnits.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.mlt_card_erase",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/MultipleUnits.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idnWt",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.didW",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_dev_eq",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_sum_wt",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_didW_eq",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_int_comb",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_memLp",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_cov_zero",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_model_within",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idnZ",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idnQt",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idnQ",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idnC",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idnProjCoef",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idnGamma",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_projCoef_unique",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_Q_posDef",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_Z_memLp",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_C_decomp",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.theorem_18_1",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idnCxP",
+      "kind": "abbrev",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idnCxW",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idnCxD",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idnCxX",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idnCxE",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idnCxY",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_cx_int",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_cx_DW",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_cx_XW",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_cx_EW",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_cx_Qt",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.theorem_18_1_printed_false",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.idn_theorem_18_1_instance",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Identification.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.trdFit",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Trends.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.trd_kernel",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Trends.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.trd_theta_identified",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Trends.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.trd_T2_not_identified",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Trends.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.trd_identified",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Trends.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.trd_T3_instance",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Trends.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.trd_T4_instance",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Trends.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.trd_affine_not_identified",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Trends.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.trd_overidentified",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Trends.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.trd_count_two",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Trends.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.trdX\u2081",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Trends.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.trd_within_fwl",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Trends.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.trd_within_fwl_instance",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Trends.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.inf_moulton",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Inference.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.inf_moulton_printed_false",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Inference.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.infOmega",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Inference.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.inf_omega_eq",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Inference.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.inf_rank_le",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Inference.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.inf_det_eq_zero_of_card_lt",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Inference.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.inf_score_zero",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Inference.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.inf_cluster_singular",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Inference.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.inf_single_cluster",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Inference.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.exercise_18_1_a",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.exercise_18_1_b",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.exercise_18_1_c",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.exCell",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.exRow",
+      "kind": "def",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.ex_design_det",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.ex_cellMean_nj",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.exercise_18_2_a",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.exercise_18_2_b",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.exercise_18_2_c",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.ex_cellMean_add",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.exercise_18_2_d",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.ex_tw_row",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.ex_tw_col",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.ex_tw_orth",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.exercise_18_3",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.exercise_18_4_treated",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.exercise_18_4_control",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.exercise_18_5_a",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    },
+    {
+      "name": "Hansen.DifferenceInDifferences.exercise_18_5_bc",
+      "kind": "theorem",
+      "module": "HANDifferenceInDifferences/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.DifferenceInDifferences.bscCellMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.bsc_sum_dev_cell": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.bsc_ols_of_cellMeans": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.bscDummy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.bsc_dummy_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.bsc_dummy_true": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.bscRow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.bsc_design_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.eq_18_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.bsc_table_656": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.bsc_table_18_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.twoResid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.twoSSR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.twoIsLS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.twoNormal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_sum_fiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_foc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_isLS_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_theta_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_resid_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.twoTreat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.twoDt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.twoAlpha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.twoGamma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_Dt_span": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_Dt_indiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_Dt_time": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_fiber_fst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_fiber_snd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_fiber_state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_orth_individual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.eq_18_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_eq_18_3_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_ols_isLS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_eq_18_1_eq_18_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.twoUbInd": [
+      "propext"
+    ],
+    "Hansen.DifferenceInDifferences.twoUbSt": [
+      "propext"
+    ],
+    "Hansen.DifferenceInDifferences.twoUbTm": [
+      "propext"
+    ],
+    "Hansen.DifferenceInDifferences.twoUbD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.twoUbY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.twoUbR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_unbalanced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.two_orth_individual_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.mltComb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.mlt_comb_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.mlt_treated_dependent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.mlt_treated_independent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.mlt_control_dependent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.mlt_control_independent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.mlt_card_erase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idnWt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.didW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_dev_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_sum_wt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_didW_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_int_comb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_cov_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_model_within": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idnZ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idnQt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idnQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idnC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idnProjCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idnGamma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_projCoef_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_Q_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_Z_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_C_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.theorem_18_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idnCxP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idnCxW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idnCxD": [
+      "propext"
+    ],
+    "Hansen.DifferenceInDifferences.idnCxX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idnCxE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idnCxY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_cx_int": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_cx_DW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_cx_XW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_cx_EW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_cx_Qt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.theorem_18_1_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.idn_theorem_18_1_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.trdFit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.trd_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.trd_theta_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.trd_T2_not_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.trd_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.trd_T3_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.trd_T4_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.trd_affine_not_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.trd_overidentified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.trd_count_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.trdX\u2081": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.trd_within_fwl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.trd_within_fwl_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.inf_moulton": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.inf_moulton_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.infOmega": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.inf_omega_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.inf_rank_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.inf_det_eq_zero_of_card_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.inf_score_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.inf_cluster_singular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.inf_single_cluster": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.exercise_18_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.exercise_18_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.exercise_18_1_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.exCell": [],
+    "Hansen.DifferenceInDifferences.exRow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.ex_design_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.ex_cellMean_nj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.exercise_18_2_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.exercise_18_2_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.exercise_18_2_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.ex_cellMean_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.exercise_18_2_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.ex_tw_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.ex_tw_col": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.ex_tw_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.exercise_18_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.exercise_18_4_treated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.exercise_18_4_control": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.exercise_18_5_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.DifferenceInDifferences.exercise_18_5_bc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANDifferenceInDifferences/Basics.lean": "371b51dd799c8d94726797407b3b8427f5d3c6a3efae5b64f42c56b4f010e281",
+    "HANDifferenceInDifferences/TwoWay.lean": "3f80b8b911770c3cef81487f3357298730316e0a7876bc10c34758d81e340379",
+    "HANDifferenceInDifferences/MultipleUnits.lean": "da518d4f748d7131d8fdad951d9099f8523ef939fb8128179720db8404773aa8",
+    "HANDifferenceInDifferences/Identification.lean": "c474c175ac38bf40e77403d070f1aa01879d653f2bec7f907d23580d43cad1ba",
+    "HANDifferenceInDifferences/Trends.lean": "9b6695f157d3ef2ad5708837bfbd15e88c0df440b370dbfb9b7cf2a26102369e",
+    "HANDifferenceInDifferences/Inference.lean": "78ed872e3458aafe17d4b7929f93ea01230f7d1733173856f701f7bfbd5d1ac1",
+    "HANDifferenceInDifferences/Exercises.lean": "056e8e4966aa0aa29c92cd84952e1e88b5e9b93d0ca4e262765f09cad114d9da",
+    "HANDifferenceInDifferences.lean": "bb2c0f9b9819d121645ad060af011ea3fba1e4521c1a57d811ba482d4c53646d",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "8737214d16d52c7541549a991fa3c99999ab9e44a38c04d7d62fc32eac907cc6",
+    "lake-manifest.json": "205209ef21f872368446b253474032d580020189f7de2746a64b8051f0aa54ba",
+    "proof-manifest.json": "ce8c4f56a38c313490c5473c397aefd3c8203d3a8bf417a87c47e1d76351f516",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "2f19dba9e9ce51791837d6cc178aafa1e5ccc1d1f88e90f5ada1e256dbd4ab9e",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Chapter 18 (Difference in Differences) of Hansen, Econometrics (2022): the saturated 2x2 regression and its equivalence with two-way fixed effects, Theorem 18.1 (corrected) via Theorem 2.12, the exclusion-test rank counts, unit-specific trends, the Moulton factor and cluster-robust variance with few treated clusters, with the analytic exercises",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Hansen, Econometrics (2022), Chapter 18"
+}

@@ -1,0 +1,23 @@
+{
+  "library": "HANDifferenceInDifferences",
+  "modules": [
+    "HANDifferenceInDifferences/Basics.lean",
+    "HANDifferenceInDifferences/TwoWay.lean",
+    "HANDifferenceInDifferences/MultipleUnits.lean",
+    "HANDifferenceInDifferences/Identification.lean",
+    "HANDifferenceInDifferences/Trends.lean",
+    "HANDifferenceInDifferences/Inference.lean",
+    "HANDifferenceInDifferences/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANDifferenceInDifferences/Basics.lean": 8,
+    "HANDifferenceInDifferences/TwoWay.lean": 18,
+    "HANDifferenceInDifferences/MultipleUnits.lean": 6,
+    "HANDifferenceInDifferences/Identification.lean": 19,
+    "HANDifferenceInDifferences/Trends.lean": 11,
+    "HANDifferenceInDifferences/Inference.lean": 8,
+    "HANDifferenceInDifferences/Exercises.lean": 18
+  },
+  "scope": "Chapter 18 (Difference in Differences) of Hansen, Econometrics (2022): the saturated 2x2 regression and its equivalence with two-way fixed effects, Theorem 18.1 (corrected) via Theorem 2.12, the exclusion-test rank counts, unit-specific trends, the Moulton factor and cluster-robust variance with few treated clusters, with the analytic exercises",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Hansen, Econometrics (2022), Chapter 18"
+}

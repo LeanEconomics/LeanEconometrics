@@ -1,0 +1,7 @@
+import HANDifferenceInDifferences.Basics
+import HANDifferenceInDifferences.TwoWay
+import HANDifferenceInDifferences.MultipleUnits
+import HANDifferenceInDifferences.Identification
+import HANDifferenceInDifferences.Trends
+import HANDifferenceInDifferences.Inference
+import HANDifferenceInDifferences.Exercises
