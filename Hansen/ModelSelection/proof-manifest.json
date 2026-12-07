@@ -1,0 +1,35 @@
+{
+  "library": "HANModelSelection",
+  "modules": [
+    "HANModelSelection/Criteria.lean",
+    "HANModelSelection/Schwarz.lean",
+    "HANModelSelection/WMSE.lean",
+    "HANModelSelection/KLIC.lean",
+    "HANModelSelection/Mallows.lean",
+    "HANModelSelection/CrossValidation.lean",
+    "HANModelSelection/Consistency.lean",
+    "HANModelSelection/FIC.lean",
+    "HANModelSelection/JamesStein.lean",
+    "HANModelSelection/MallowsOptimality.lean",
+    "HANModelSelection/NoncentralDensity.lean",
+    "HANModelSelection/Averaging.lean",
+    "HANModelSelection/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANModelSelection/Criteria.lean": 20,
+    "HANModelSelection/Schwarz.lean": 3,
+    "HANModelSelection/WMSE.lean": 18,
+    "HANModelSelection/KLIC.lean": 12,
+    "HANModelSelection/Mallows.lean": 11,
+    "HANModelSelection/CrossValidation.lean": 8,
+    "HANModelSelection/Consistency.lean": 12,
+    "HANModelSelection/FIC.lean": 9,
+    "HANModelSelection/JamesStein.lean": 26,
+    "HANModelSelection/MallowsOptimality.lean": 12,
+    "HANModelSelection/NoncentralDensity.lean": 10,
+    "HANModelSelection/Averaging.lean": 20,
+    "HANModelSelection/Exercises.lean": 14
+  },
+  "scope": "Hansen, Econometrics (2022), Chapter 28 (Model Selection, Stein Shrinkage, and Model Averaging): selection criteria and their LR form, WMSE and linear shrinkage, KLIC and the exact AIC results, Mallows and cross-validation, consistent selection, the FIC, the James-Stein estimator via Stein's lemma, the noncentral chi-square density recursion and series, model averaging weights and criteria, and the analytic exercises",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 28, pp. 870-921"
+}
