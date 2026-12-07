@@ -1,0 +1,23 @@
+{
+  "library": "HANNonlinearLeastSquares",
+  "modules": [
+    "HANNonlinearLeastSquares/Models.lean",
+    "HANNonlinearLeastSquares/Consistency.lean",
+    "HANNonlinearLeastSquares/Normality.lean",
+    "HANNonlinearLeastSquares/Covariance.lean",
+    "HANNonlinearLeastSquares/Panel.lean",
+    "HANNonlinearLeastSquares/Threshold.lean",
+    "HANNonlinearLeastSquares/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANNonlinearLeastSquares/Models.lean": 23,
+    "HANNonlinearLeastSquares/Consistency.lean": 11,
+    "HANNonlinearLeastSquares/Normality.lean": 17,
+    "HANNonlinearLeastSquares/Covariance.lean": 10,
+    "HANNonlinearLeastSquares/Panel.lean": 3,
+    "HANNonlinearLeastSquares/Threshold.lean": 22,
+    "HANNonlinearLeastSquares/Exercises.lean": 26
+  },
+  "scope": "Hansen Chapter 23 (Nonlinear Least Squares): the Box-Cox, CES and regression kink models with their limits and derivatives, concentration, identification (23.5), Theorems 23.1-23.2 as corollaries of Theorems 22.3-22.4 with non-vacuity instances, the homoskedastic case, the proof steps of Section 23.10 with the corrected Hessian (23.10), covariance estimation (23.6) with the corrected Box-Cox linearised regressor, nonlinear panel transformations (23.7)-(23.8), threshold and kink algebra, the limit law of the threshold test and its quantiles, test-inversion intervals, the sup-F duality and bootstrap invariance, and the analytic parts of Exercises 23.1-23.7 and 23.10; threshold asymptotic distribution theory deferred.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 23"
+}

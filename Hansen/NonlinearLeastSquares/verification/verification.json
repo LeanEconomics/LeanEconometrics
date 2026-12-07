@@ -1,0 +1,1404 @@
+{
+  "checked_at_utc": "2026-12-07T09:38:57.837631+00:00",
+  "theorems": 112,
+  "module_theorems": {
+    "HANNonlinearLeastSquares/Models.lean": 23,
+    "HANNonlinearLeastSquares/Consistency.lean": 11,
+    "HANNonlinearLeastSquares/Normality.lean": 17,
+    "HANNonlinearLeastSquares/Covariance.lean": 10,
+    "HANNonlinearLeastSquares/Panel.lean": 3,
+    "HANNonlinearLeastSquares/Threshold.lean": 22,
+    "HANNonlinearLeastSquares/Exercises.lean": 26
+  },
+  "audited_declarations": 136,
+  "declarations": [
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCox",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCox_zero",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCox_of_ne",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCox_one",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCox_eq_exp",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCox_continuousAt_zero",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCox_hasDerivAt",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCox_deriv_alt",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCox_exp_bound",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCox_hasDerivAt_zero",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.ces",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.ces_inner_pos",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.eq_23_3",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.eq_23_3_cobbDouglas",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.ces_linear",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.ces_tendsto_cobbDouglas",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.ces_tendsto_leontief",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.ces_sigma_gt_one",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.ces_sigma_lt_one",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.kinkFn",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.kink_linear",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.kink_continuous",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.kink_slope_left",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.kink_slope_right",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.concentration",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.concentration_converse",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Models.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nllsRho",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nlls_Sn",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nlls_ols",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.eq_23_5_decomp",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.eq_23_5",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.eq_23_5_identified",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.theorem_23_1_cr",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.theorem_23_1",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nlls_inst_estimator",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nlls_inst_identified",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nlls_inst_bound",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.theorem_23_1_instance",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nllsQ",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nllsOmega",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nllsDrho",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nllsD2rho",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nlls_score_apply",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nlls_jac",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nlls_hasFDerivAt_rho",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nlls_hasFDerivAt_score",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nlls_holder",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nlls_clm_aesm",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nlls_coord_le",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.theorem_23_2",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.theorem_23_2_homoskedastic",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.theorem_23_2_omega_homo",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.theorem_23_2_psi",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.theorem_23_2_cs",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.theorem_23_2_S",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.eq_23_10_pointwise",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.eq_23_10",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.eq_23_10_printed_false",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nllsInstDm",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.theorem_23_2_instance",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCoxReg",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Covariance.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCox_mtheta_b0",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Covariance.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCox_mtheta_b1",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Covariance.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCox_mtheta_lam",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Covariance.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCox_mtheta_lam_zero",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Covariance.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCox_mtheta_printed_false",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Covariance.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nllsQhat",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Covariance.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nllsOmegaHat",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Covariance.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nllsOmegaHat_eq",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Covariance.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nllsVhat",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Covariance.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nllsVhat0",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Covariance.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nllsQhat_posSemidef",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Covariance.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nllsOmegaHat_posSemidef",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Covariance.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nllsVhat_posSemidef",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Covariance.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nllsVhat0_posSemidef",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Covariance.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.withinTr",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Panel.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.eq_23_7",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Panel.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.eq_23_7_not_within_regressor",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Panel.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.eq_23_8",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Panel.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.thresholdFn",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.threshold_full",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.simpleThr",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.threshold_continuousAt_iff",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.threshold_printed_false",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.kink_eq_threshold",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.xiCdf",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.xiCdf_zero",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.xiCdf_mono",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.xiCdf_lt_one",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.xiCdf_tendsto_one",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.xiQuantile",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.xi_sqrt_bounds",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.xiQuantile_spec",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.xiQuantile_pos",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.xiQuantile_unique",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.xi_exp_upper",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.xi_c95",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.xi_c99",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.ci_threshold_eq",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.fStat",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.fStat_affine",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.fStat_max",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.fStat_iSup",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.ssrMin",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.ssrMin\u2082",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.ssrMin_shift",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.ssrMin\u2082_shift",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.fStat_shift_invariant",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Threshold.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_1_a",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_1_decomp",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_1_b",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_1_c",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_1_c_none",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_2_jensen",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.boxCox_tendsto_atBot",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_2_degenerate",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_3_a",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_3_b_reparam",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_3_b",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_4_a",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_4_a_zero",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_4_b",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_5_logpdf",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_5_profile",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.nllsLogLik",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_5",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_6_a",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_7",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_7_ci",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.stLogistic",
+      "kind": "def",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.stLogistic_hasDerivAt",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_10_deriv",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.stLogistic_bounds",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.stLogistic_decay",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_10_below",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonlinearLeastSquares.exercise_23_10_above",
+      "kind": "theorem",
+      "module": "HANNonlinearLeastSquares/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.NonlinearLeastSquares.boxCox": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.boxCox_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.boxCox_of_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.boxCox_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.boxCox_eq_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.boxCox_continuousAt_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.boxCox_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.boxCox_deriv_alt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.boxCox_exp_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.boxCox_hasDerivAt_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.ces": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.ces_inner_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.eq_23_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.eq_23_3_cobbDouglas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.ces_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.ces_tendsto_cobbDouglas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.ces_tendsto_leontief": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.ces_sigma_gt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.ces_sigma_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.kinkFn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.kink_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.kink_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.kink_slope_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.kink_slope_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.concentration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.concentration_converse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nllsRho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nlls_Sn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nlls_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.eq_23_5_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.eq_23_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.eq_23_5_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.theorem_23_1_cr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.theorem_23_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nlls_inst_estimator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nlls_inst_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nlls_inst_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.theorem_23_1_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nllsQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nllsOmega": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nllsDrho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nllsD2rho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nlls_score_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nlls_jac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nlls_hasFDerivAt_rho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nlls_hasFDerivAt_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nlls_holder": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nlls_clm_aesm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nlls_coord_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.theorem_23_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.theorem_23_2_homoskedastic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.theorem_23_2_omega_homo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.theorem_23_2_psi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.theorem_23_2_cs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.theorem_23_2_S": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.eq_23_10_pointwise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.eq_23_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.eq_23_10_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nllsInstDm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.theorem_23_2_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.boxCoxReg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.boxCox_mtheta_b0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.boxCox_mtheta_b1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.boxCox_mtheta_lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.boxCox_mtheta_lam_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.boxCox_mtheta_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nllsQhat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nllsOmegaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nllsOmegaHat_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nllsVhat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nllsVhat0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nllsQhat_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nllsOmegaHat_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nllsVhat_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nllsVhat0_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.withinTr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.eq_23_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.eq_23_7_not_within_regressor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.eq_23_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.thresholdFn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.threshold_full": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.simpleThr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.threshold_continuousAt_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.threshold_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.kink_eq_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.xiCdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.xiCdf_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.xiCdf_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.xiCdf_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.xiCdf_tendsto_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.xiQuantile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.xi_sqrt_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.xiQuantile_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.xiQuantile_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.xiQuantile_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.xi_exp_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.xi_c95": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.xi_c99": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.ci_threshold_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.fStat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.fStat_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.fStat_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.fStat_iSup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.ssrMin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.ssrMin\u2082": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.ssrMin_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.ssrMin\u2082_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.fStat_shift_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_1_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_1_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_1_c_none": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_2_jensen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.boxCox_tendsto_atBot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_2_degenerate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_3_b_reparam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_4_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_4_a_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_4_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_5_logpdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_5_profile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.nllsLogLik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_6_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_7_ci": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.stLogistic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.stLogistic_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_10_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.stLogistic_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.stLogistic_decay": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_10_below": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonlinearLeastSquares.exercise_23_10_above": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANNonlinearLeastSquares/Models.lean": "a859b1d979aeeec456522f2aac0d2946e84f27c28aeb35622c4451db370741b5",
+    "HANNonlinearLeastSquares/Consistency.lean": "e7a9f9fad819dcbb2a8da3cd1f411b5a0f5204da760ae090fc2c82ec65d41cb1",
+    "HANNonlinearLeastSquares/Normality.lean": "3394cad648f826054ff81076f873c3cfb240ff6ef29ec648c67f82142a79b97a",
+    "HANNonlinearLeastSquares/Covariance.lean": "f6e8b32576b62df6c6a5ab2292b6d543675b0770501425b95c531980ce5721f0",
+    "HANNonlinearLeastSquares/Panel.lean": "857cd05e34fbc34bd046cf1c6d97405319bc69ffdc501c1a4d00dc45a714d501",
+    "HANNonlinearLeastSquares/Threshold.lean": "a9ad6c4cf2b9d726e8406c8a0e6e6c017d4b3db499bc511db1e17b2c72679c48",
+    "HANNonlinearLeastSquares/Exercises.lean": "d8178d527e2763508962ee35e0d0d32863e71b4e4693a467fd76ce6bf7b1b20b",
+    "HANNonlinearLeastSquares.lean": "3b6ed2c9cc2d61e1d2a474dc878fb33da563a8dddb232185d5d58df25afd8504",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "a48c19e09aef440f0c0590355b95876f78517fbe1a38aae094d8631e46093bd6",
+    "lake-manifest.json": "b34ab1025bee68a6fca5ac62cd677018dbc244ddfa6a0b91dc0c3de7d684cecd",
+    "proof-manifest.json": "f83f31934ccb0e0422d8866aa2008779710c5b192baefc28198f7124cdb9db88",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "e50c049f03c6ce2736f68c83dab54ec33cacfbcaa49cc8dcadc5ae239354f106",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hansen Chapter 23 (Nonlinear Least Squares): the Box-Cox, CES and regression kink models with their limits and derivatives, concentration, identification (23.5), Theorems 23.1-23.2 as corollaries of Theorems 22.3-22.4 with non-vacuity instances, the homoskedastic case, the proof steps of Section 23.10 with the corrected Hessian (23.10), covariance estimation (23.6) with the corrected Box-Cox linearised regressor, nonlinear panel transformations (23.7)-(23.8), threshold and kink algebra, the limit law of the threshold test and its quantiles, test-inversion intervals, the sup-F duality and bootstrap invariance, and the analytic parts of Exercises 23.1-23.7 and 23.10; threshold asymptotic distribution theory deferred.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 23"
+}
