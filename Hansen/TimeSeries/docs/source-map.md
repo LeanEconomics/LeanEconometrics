@@ -74,7 +74,7 @@ Hölder `integral_mul_le_Lp_mul_Lq_of_nonneg`, `exists_measure_symmDiff_lt_of_ge
 | (14.14)–(14.16) | `var[S_n]` formulas and Cesàro limit | F5 `eq_14_8`, `eq_6_5_2`, `prop_6_8_b`, `vlin_prop_6_8_b` |
 | p. 460 | `Σ‖Γ(ℓ)‖ ≤ 8(E‖u‖^r)^{2/r}Σα(ℓ)^{1−2/r}` | `eq_14_17_bound` (scalar) |
 | (14.17) | long-run variance converges | `eq_14_17` (Hansen's condition) |
-| Thm 14.15 | mixing CLT | `theorem_14_15` (scalar; summability `Σα^{1/2−1/r}`, corrections 6); instance `theorem_14_15_instance` |
+| Thm 14.15 | mixing CLT | `theorem_14_15` (scalar; summability `Σα^{1/2−1/r}`, corrections 6); instance `theorem_14_15_instance`; vector form HAN15 `mclt_vector` |
 | pp. 504–505 | proof via MDS approximation (14.74)–(14.78) | replaced by Gordin's CLT (F5 `prop_6_10`) with `mix_gordin_bound`, `mix_gordinInfo_le`, `mix_sqrt_sub_le`, `mix_strongMixing_of_summable` |
 
 ## §§14.14–14.21 (pp. 460–466)
@@ -122,19 +122,19 @@ Hölder `integral_mul_le_Lp_mul_Lq_of_nonneg`, `exists_measure_symmDiff_lt_of_ge
 | p. 478 | MA(2): inverting a factor leaves `ρ(1)`, `ρ(2)` unchanged | `ma2_rho_inv` |
 | p. 479 | ARMA(1,1) cancelling roots, `α = −θ` ⇒ `Y_t = e_t` | `arma11_cancel` |
 | (14.45)–(14.46) | AR(p) regression, projection coefficient | `arRegX`, `arRegY`; HAN7 `projCoef` |
-| Thm 14.27 | true AR(p) with `σ² > 0`: `Q > 0` | through Thm 14.28 when `Y_t` is not purely deterministic; the AR(p)-specific derivation (`σ²` of the MDS error is the projection error variance) is not formalised (open); i.i.d. errors: HAY6 `arest_sigmaXX_posDef` |
+| Thm 14.27 | true AR(p) with `σ² > 0`: `Q > 0` | through Thm 14.28 when `Y_t` is not purely deterministic; MDS errors: the projection error is `e_t ≠ 0`, HAN15 `tsc_ar_projErr` (module `TimeSeriesCompletions`), then `theorem_14_28`; i.i.d. errors: HAY6 `arest_sigmaXX_posDef` |
 | Thm 14.28, proof p. 507 | non-deterministic ⇒ `Q > 0` | `theorem_14_28`, `ts_linearIndependent_lags`, `tsRegL2`, `ts_regL2_ae`, `ts_sigmaXX_gram`, `ts_regL2_linearIndependent` (corrections 10) |
 | (14.47), Thm 14.29 | `α̂ →p α`, `σ̂² →p σ²` | `theorem_14_29`, `ts_ar_stat_erg`, `ts_arRegX_memLp`; instance `theorem_14_29_instance`, `inst_gaussian_projErr` |
-| Thm 14.30 | AR(p) with MDS errors: `√n(α̂ − α) →d N(0, Q⁻¹ΣQ⁻¹)` | the regression form is `theorem_14_35_mds`; the AR(p) inputs (`E Y⁴ < ∞` from `E e⁴ < ∞` by Minkowski, `Q > 0` for MDS errors) are not formalised (open); i.i.d. errors: HAY6 `prop_6_7` |
-| Thm 14.31, p. 482 | homoskedastic: `V⁰ = σ²Q⁻¹`; AR(1) `1 − α₁²` | i.i.d. errors: HAY6 `prop_6_7`, `review_6_4_1_a`; MDS form not formalised (open) |
-| Thm 14.32 | misspecified AR under mixing | not formalised (open: needs the vector mixing CLT for `X_te_t`; see corrections 6) |
+| Thm 14.30 | AR(p) with MDS errors: `√n(α̂ − α) →d N(0, Q⁻¹ΣQ⁻¹)` | HAN15 `theorem_14_30` (module `TimeSeriesCompletions`; general form `tsc_ar_mds`; Minkowski `tsc_asFilt_memLp`; `Q > 0` via `tsc_ar_projErr`), from `theorem_14_35_mds`; i.i.d. errors: HAY6 `prop_6_7` |
+| Thm 14.31, p. 482 | homoskedastic: `V⁰ = σ²Q⁻¹`; AR(1) `1 − α₁²` | MDS form: HAN15 `theorem_14_31`, `tsc_ar_mds_homoskedastic` (module `TimeSeriesCompletions`); i.i.d. errors: HAY6 `prop_6_7`, `review_6_4_1_a` |
+| Thm 14.32 | misspecified AR under mixing | HAN15 `theorem_14_32` (module `TimeSeriesCompletions`, via HAN15 `mclt_vector`; condition `Σα^{1/2−2/r}`, non-determinism added: HAN15 corrections D8) |
 | (14.48), Thm 14.33 | `V̂ →p V`, `t`-ratios | F5 `theorem_14_33` (corrected, F5 correction 33; corrections 1); `t`-ratio not formalised (open) |
 | §14.35, (14.49)–(14.50) | `Ω̂_M`, Newey–West, PSD | F5 `eq_14_49`, `eq_14_49_consistent`, `eq_14_50`, `nw_posSemidef_hansen`, `nw_hansen_omega_one` |
 | Thm 14.34 | Newey–West consistency, `M³/n = O(1)` | F5 `theorem_14_34` under a summable fourth-order dependence bound; deriving that bound from α-mixing is not formalised (open: needs fourth-order cumulant bounds; pairwise Davydov bounds on `cov(u_tu_{t−i}, u_{t−d}u_{t−d−i})` are not uniform in `i`) |
 | (14.51) | Andrews' rule | not formalised (numerical rule) |
 | §§14.36–14.38 | tests of no serial correlation, omitted serial correlation, AIC | algebra of AR(p)·AR(q) composition: `exercise_14_12`, F5 `eq_6_1_13`; test procedures and AIC not formalised (procedures) |
 | §14.39, §14.43, Tables 14.1–14.3 | illustrations | not formalised (empirical) |
-| (14.54)–(14.55), Thm 14.35 | time-series regression: unique `β`, consistency, (14.56) | `theorem_14_35`, `ts_olsAssumptions`, `theorem_14_35_mds`, `ts_g_memLp_two` (corrections 11); mixing alternative not formalised (open) |
+| (14.54)–(14.55), Thm 14.35 | time-series regression: unique `β`, consistency, (14.56) | `theorem_14_35`, `ts_olsAssumptions`, `theorem_14_35_mds`, `ts_g_memLp_two` (corrections 11); mixing alternative: HAN15 `theorem_14_35_mixing` (module `TimeSeriesCompletions`) |
 | §14.41 | static, DL, AR-DL models, long-run multiplier | definitions (special cases of (14.54)); not formalised separately |
 | §14.42, Thm 14.36 | `n^{−1−r}Σ t^r → 1/(1 + r)` | `theorem_14_36`, `trend_lower`, `trend_upper`, `trend_sum_eq` (corrections 12) |
 | p. 492 | `n^{−2}Σt → 1/2`, `n^{−3}Σt² → 1/3` | `theorem_14_36_one`, `theorem_14_36_two` |

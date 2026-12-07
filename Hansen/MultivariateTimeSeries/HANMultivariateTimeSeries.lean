@@ -7,3 +7,4 @@ import HANMultivariateTimeSeries.Exercises
 import HANMultivariateTimeSeries.Regression
 import HANMultivariateTimeSeries.Asymptotics
 import HANMultivariateTimeSeries.MixingCLT
+import HANMultivariateTimeSeries.TimeSeriesCompletions

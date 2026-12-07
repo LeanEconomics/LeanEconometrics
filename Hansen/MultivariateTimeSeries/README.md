@@ -18,12 +18,14 @@ MDS errors (Theorems 15.9–15.10), a vector strong-mixing CLT and the misspecif
 (Theorem 15.11), predictive regressions and local projections (Theorem 15.12), orthogonalised
 shocks, Cholesky uniqueness, forecast error decompositions, structural VAR identification
 (Blanchard–Perotti, Keating), long-run restrictions, proxy SVARs, dynamic factor algebra, and the
-analytic exercises. The printed errors are corrected, with Lean counterexamples where the
+analytic exercises. It also completes Hansen's Chapter 14 where the vector mixing CLT or extra
+work was needed (Theorems 14.30–14.32 and the mixing part of Theorem 14.35; HAN14 cannot import
+this project). The printed errors are corrected, with Lean counterexamples where the
 printed claim is false (notably: cumulative and long-run responses must sum from `ℓ = 0`, and
 Keating's system needs `a_41 ≠ −1` besides `a_31 ≠ 0`), as recorded in
 [corrections](docs/corrections.md); items not formalised (the vector Wold decomposition,
 Theorem 15.13) are listed with reasons in the [source map](docs/source-map.md). The library
-contains **218 theorems**.
+contains **239 theorems**.
 
 * **Projection** (§15.3): `theorem_15_1`, `IsMultWhiteNoise`, `mwn_isVecWhiteNoise`.
 * **Moving averages and impulse responses** (§§15.4–15.5): `theorem_15_4`, `theorem_15_5`,
@@ -38,9 +40,13 @@ contains **218 theorems**.
 * **Structural VARs** (§§15.18–15.30): `svar_chol_unique`, `oirf`, `svar_fevd_sum_one`,
   `svar_recursive_last`, `eq_15_23`, `svar_bp_identified`, `svar_keating_identified`,
   `svar_keating_printed_false`, `eq_15_25`, `svar_lr_unique`, `svar_proxy_iv`, `eq_15_36`.
+* **Chapter 14 completions** (§§14.31–14.33, 14.40): `theorem_14_30`, `theorem_14_31`,
+  `theorem_14_32`, `theorem_14_35_mixing`, `tsc_ols_normal_of_clt`, `tsc_asFilt_memLp`
+  (Minkowski), `tsc_ar_projErr` (MDS errors ⇒ not purely deterministic), `tsc_ar_mds`.
 * **Exercises**: `exercise_15_1_a`–`exercise_15_20_b`.
 * **Non-vacuity**: `mwn_instance`, `asy_instance`, `mclt_vector_instance`,
-  `theorem_15_11_instance` (the i.i.d. Gaussian process on `ℤ`).
+  `theorem_15_11_instance`, `theorem_14_32_instance`, `theorem_14_35_mixing_instance`,
+  `theorem_14_31_instance` (the i.i.d. Gaussian process on `ℤ`).
 
 ## Library map
 
@@ -55,6 +61,7 @@ contains **218 theorems**.
 | `HANMultivariateTimeSeries/Regression.lean` | 20 | (15.5)–(15.8), Theorems 15.8–15.9 |
 | `HANMultivariateTimeSeries/Asymptotics.lean` | 28 | Theorem 15.10, (15.9)–(15.11), AIC, instance |
 | `HANMultivariateTimeSeries/MixingCLT.lean` | 17 | vector mixing CLT, Theorem 15.11 |
+| `HANMultivariateTimeSeries/TimeSeriesCompletions.lean` | 21 | Hansen Theorems 14.30–14.32, 14.35 (mixing part), Minkowski for linear processes, instances |
 
 ## Build and verify
 

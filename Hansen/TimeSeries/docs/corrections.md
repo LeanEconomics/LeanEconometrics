@@ -40,7 +40,8 @@ errors, each checked on the page image (pp. 473, 483, 508).
    Hansen's exact condition is Ibragimov's (1962) theorem, whose proof (blocking, or the
    Dedecker–Rio projective criterion) is not formalised. The convergence of the long-run variance
    (14.17) is proved under Hansen's own condition (`eq_14_17`, from `eq_14_17_bound`). The vector
-   case (Cramér–Wold) is not stated.
+   case (Cramér–Wold) is proved in HAN15 (`Hansen.MultivariateTimeSeries`, `mclt_vector`), which
+   imports this project.
 7. **Theorem 14.13 (p. 459)** is proved for any two sub-σ-fields with a discrepancy bound
    (`mix_cov_bdd_le`, `mix_cov_Lr_Lq`, `mix_condExp_L1`) and stated for the pair process in
    Hansen's form (`theorem_14_13_1`–`theorem_14_13_3`). Hansen's truncation levels
@@ -60,8 +61,10 @@ errors, each checked on the page image (pp. 473, 483, 508).
     nonzero coefficient would lie in the closed span of its past (`ts_linearIndependent_lags`).
 11. **Theorem 14.35 (p. 490).** The information set of the MDS part is a filtration `ℱ` in F5's
     indexing (`ℱ t` = information before date `t`): `X_t` is `ℱ t`-measurable, `e_t` is
-    `ℱ (t+1)`-measurable, `E[e_t | ℱ t] = 0`. The mixing alternative of (14.56) is not formalised (it
-    needs the vector mixing CLT under Hansen's condition, item 6).
+    `ℱ (t+1)`-measurable, `E[e_t | ℱ t] = 0`. The mixing alternative of (14.56) needs the vector
+    mixing CLT and is proved in HAN15 (`theorem_14_35_mixing`, module `TimeSeriesCompletions`,
+    under the stronger condition of item 6 with moment order `r/2`; HAN15 corrections D8), as are
+    Theorems 14.30–14.32 (`theorem_14_30`, `theorem_14_31`, `theorem_14_32`).
 12. **Theorem 14.36 (p. 492)** is proved by comparison with `∫₀ⁿ xʳ dx` and `∫₁^{n+1} xʳ dx`
     rather than as a Riemann sum.
 13. **Theorem 14.22 (p. 473)** inherits F5's setting for Theorem 14.23 (a strictly stationary

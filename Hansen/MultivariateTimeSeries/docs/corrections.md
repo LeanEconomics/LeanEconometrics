@@ -86,6 +86,17 @@ the [source map](source-map.md). All printed errors below were checked on the pa
   `Σ α(ℓ)^{1/2−2/r} < ∞`, stronger than Hansen's `Σ α(ℓ)^{1−4/r} < ∞` (HAN14 corrections item 6);
   `Σ > 0` is assumed (for `Q > 0` via Theorem 15.8); ergodicity is derived from mixing; `Ω` may
   be singular.
+- D8 (Hansen Chapter 14 completions, `TimeSeriesCompletions`). (a) Theorems 14.32 and 14.35
+  (mixing part) use `Σ_ℓ α(ℓ)^{1/2−2/r} < ∞` in place of Hansen's `Σ_ℓ α(ℓ)^{1−4/r} < ∞` (stronger,
+  as in D6: HAN14's scalar CLT applied with moment order `r/2` of `X_te_t`); ergodicity is a
+  conclusion (mixing ⇒ ergodic), not a hypothesis. (b) **Theorem 14.32 as printed omits "not purely
+  deterministic"**: a constant `Y_t` satisfies every printed hypothesis but `Q` is singular and `α`,
+  `V` are undefined. The hypothesis of Theorem 14.29 (every projection error (14.18) nonzero) is
+  added, giving `Q > 0` by Theorem 14.28. (c) `Ω` is `mcltLRV` of the score, `Σ_{j ∈ ℤ}Γ(j)`, which
+  is Hansen's sum with `ℓ = −j` since the score has mean zero; it may be singular. (d) In Theorems
+  14.30–14.31 Hansen's `ℱ_{t−1}` is a filtration on `ℤ` to which `e_t` is adapted (Hansen: `X_t` is
+  part of `ℱ_{t−1}`); `E[e_t | ℱ_{t−1}] = 0` is used at every date `t ∈ ℤ`, for the orthogonality of
+  `e_t` to the whole past of `Y` (non-determinism). Hansen's "E e_t² > 0" is stated at `t = 0`.
 - D7 (Theorem 15.3, 15.2). The vector Wold decomposition is not formalised (the scalar Wold
   decomposition is not formalised in F5/HAN14 either); Theorem 15.3 is cited by Hansen to
   Meyer and Kreiss (2015).

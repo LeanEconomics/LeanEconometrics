@@ -31,6 +31,9 @@ Exercises 14.7 and 14.10 and the Samuelson real-root condition, as recorded in
   `exercise_14_10_a`.
 * **Estimation** (§§14.29–14.31, 14.40): `theorem_14_28`, `theorem_14_29`, `theorem_14_35`,
   `theorem_14_35_mds`.
+* **Proved in HAN15** (they need its vector mixing CLT; `Hansen/MultivariateTimeSeries`, module
+  `TimeSeriesCompletions`): Theorems 14.30–14.32 and the mixing part of Theorem 14.35
+  (`theorem_14_30`, `theorem_14_31`, `theorem_14_32`, `theorem_14_35_mixing`).
 * **Time trends** (§14.42): `theorem_14_36`, `theorem_14_36_one`, `theorem_14_36_two`.
 * **Moving averages and exercises**: `eq_maq_rho`, `ma1_rho_inv`, `ma2_rho_inv`,
   `exercise_14_6`, `exercise_14_7`, `exercise_14_11`–`exercise_14_13_c`, `exercise_14_16`.

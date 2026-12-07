@@ -13,7 +13,9 @@ Dependencies used: F1 (`decomp_cholesky`, `decomp_cholesky_three`), F4, F5 (proj
 `theorem_14_11`), HAY2 (`sigmaXX`, `olsB`, `eq_2_9_6`), HAY6 (`varRegressors`, `eq_6_4_9`,
 `eq_6_4_10`), HAY4 through HAY6 (`prop_4_1`, `mgmm_normal`, `eq_4_5_9`, `lgmm_normal`), HAN7
 (`projCoef`), HAN11 (`theorem_11_1`, `theorem_11_3`), HAN14 (`theorem_14_35`, `alphaMix`,
-`theorem_14_12_summable`, `theorem_14_15`, `mix_ergodic`, `instGauss`).
+`theorem_14_12_summable`, `theorem_14_15`, `mix_ergodic`, `instGauss`, `theorem_14_28`,
+`theorem_14_35_mds`, `ts_olsAssumptions`, `ts_ar_stat_erg`), HAY2 also `eq_2_9_6`, `eq_2_6_5`,
+`Assumption27`, and F5 also `theorem_14_23`, `theorem_14_24`, `gordinInfo`, `gar_indep_past`.
 
 ## §§15.1–15.3 Models and projection (pp. 512–513) — `Projection`
 
@@ -104,6 +106,25 @@ Dependencies used: F1 (`decomp_cholesky`, `decomp_cholesky_three`), F4, F5 (proj
 | (15.26)–(15.31), §15.29 | proxy SVAR: IV identification of `a_21`, `a_31`; column of `A⁻¹` up to scale | `eq_15_29`, `svar_proxy_iv`, `svar_proxy_col` |
 | (15.32)–(15.36), §15.30 | dynamic factor model: stacking and static form | `eq_15_35`, `dfmH`, `svar_dfm_lag`, `eq_15_36` (corrections 8); state-space estimation not formalised |
 | §15.31 | technical proofs | Thm 15.6: `theorem_15_6`; Thm 15.8: `theorem_15_8`; Thm 15.12: `theorem_15_12` |
+
+## Chapter 14 completions (Hansen §§14.31–14.33, 14.40, pp. 480–482, 490) — `TimeSeriesCompletions`
+
+HAN14 (`Hansen.TimeSeries`) cannot import this project, so the Chapter 14 results that need the
+vector mixing CLT (and Theorems 14.30–14.31, which need more than HAN14 has) are proved here; HAN14's
+source map points to these rows. Departures: corrections D8.
+
+| Source | Claim | Lean |
+| --- | --- | --- |
+| p. 481 | `E Y_t⁴ < ∞` from `E e_t⁴ < ∞` by Minkowski (`Σ|b_j| < ∞`) | `tsc_asFilt_memLp` (any `q ≥ 1`) |
+| Thm 14.27, p. 479 (MDS errors) | true AR(p) with `E[e_t | ℱ_{t−1}] = 0`, `σ² > 0`: not purely deterministic, `Q > 0` | `tsc_ar_projErr` (projection error = `e_t`), `tsc_mds_orth`; `Q > 0` via HAN14 `theorem_14_28` |
+| (14.38), Thm 14.23 | AR(p) error, coefficients, stationary solution | `tscArErr`, `tscArCoef`, `tsc_inner_arCoef`, `tscArSol`, `tsc_arSol_hyps` (F5 `theorem_14_23`, `theorem_14_24`) |
+| pp. 480–481 | `X_te_t` is an MDS; `n^{−1/2}ΣX_te_t →d N(0, Σ)`; `α` = projection coefficient | `tsc_ar_mds` (general adapted stationary ergodic solution; via HAN14 `theorem_14_35_mds`), `tscLagFiltration` |
+| **Thm 14.30**, p. 481 | `√n(α̂ − α) →d N(0, Q⁻¹ΣQ⁻¹)` | `theorem_14_30` |
+| p. 481, **Thm 14.31** | homoskedastic MDS: `Σ = Qσ²`, `V⁰ = σ²Q⁻¹` | `theorem_14_31`, `tsc_ar_mds_homoskedastic` (HAY2 `eq_2_6_5`) |
+| p. 482 | AR(1) without intercept: `V⁰ = 1 − α₁²` | not restated (i.i.d. errors: HAY6 `review_6_4_1_a`) |
+| non-vacuity (14.30–14.31) | Gaussian i.i.d. errors, natural filtration, `Y_t = Y_{t−1}/2 + e_t` | `tscInfoFiltration`, `theorem_14_31_instance`, `theorem_14_31_instance_applies` |
+| §14.33, **Thm 14.32**, p. 482 | misspecified AR(p) under mixing: `Ω` convergent, `√n(α̂ − α) →d N(0, Q⁻¹ΩQ⁻¹)` | `theorem_14_32` (`tscArX`, `tsc_arX_nat`, `tscArMap`, `tsc_measurable_arMap`, `tsc_ar_window`, `tsc_ar_hyps`, `tscScore`); instance `theorem_14_32_instance`, `theorem_14_32_instance_applies` |
+| **Thm 14.35**, p. 490, mixing part | time-series regression under mixing, `Ω = Σ_ℓ E[X_{t−ℓ}X_t'e_te_{t−ℓ}]` | `theorem_14_35_mixing` (via `mclt_vector` and `tsc_ols_normal_of_clt`); instance `theorem_14_35_mixing_instance` |
 
 ## §15.32 Exercises (pp. 545–548) — `Exercises`
 
