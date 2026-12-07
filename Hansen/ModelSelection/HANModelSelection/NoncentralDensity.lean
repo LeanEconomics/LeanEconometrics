@@ -27,7 +27,7 @@ Proved:
   (`theorem_28_17_series_printed_false`).
 
 That (28.37) is the density of the noncentral law `χ²_K(λ)` of F3 (`ncChiSq`), Bock's identities
-(28.38)–(28.39) and Theorem 28.10 built on them are not formalised (see the source map).
+(28.38)–(28.40) and Theorem 28.10 built on them are in `Bock`.
 -/
 
 namespace Hansen.ModelSelection

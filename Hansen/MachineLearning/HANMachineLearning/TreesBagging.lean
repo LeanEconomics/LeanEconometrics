@@ -32,8 +32,7 @@ Proved:
 Not formalised: the CART growth and pruning algorithms, honest trees, the Wager–Athey asymptotic
 normality of random forests and the consistency of the infinitesimal jackknife (cited by Hansen
 without proof), stacking (= Jackknife Model Averaging, Hansen Ch 28 `avg_jma`). The bagging
-example's `E[θ̂_pms] = θ(1 − F₃(c, θ²))` rests on Bock's identity (28.38), which is open in the
-Ch 28 project (see the source map).
+example's `E[θ̂_pms] = θ(1 − F₃(c, θ²))` (Bock's identity) is in `BaggingBock`.
 -/
 
 namespace Hansen.MachineLearning

@@ -162,8 +162,8 @@ with the proof X.
 
 | Source | Claim | Lean |
 | --- | --- | --- |
-| p. 891 | post-model-selection estimator `θ̂ 1{θ̂'θ̂ > c}` | not formalised |
-| Theorem 28.10 | `mse = K + (2λ − K)F_{K+2}(c, λ) − λF_{K+4}(c, λ)` | not formalised: rests on Bock's identities (28.38)–(28.39), see Theorem 28.17 (open) |
+| p. 891 | post-model-selection estimator `θ̂ 1{θ̂'θ̂ > c}` | `pmsEst` |
+| Theorem 28.10 | `mse = K + (2λ − K)F_{K+2}(c, λ) − λF_{K+4}(c, λ)` | `theorem_28_10` (standardised `bock_pms_mse`), from `eq_28_38`, `eq_28_39` |
 | p. 891 | limiting cases `λ = 0`, `c = 0`, `c → ∞`, `λ → ∞` | not formalised (consequences of Theorem 28.10) |
 | Figure 28.1, pp. 891–892 | MSE curves | figure; not formalised |
 | §28.17, Figure 28.2 | post-selection coverage (simulation) | simulation; not formalised |
@@ -184,19 +184,19 @@ with the proof X.
 | p. 897 | "improvements are greatest when `λ` is small" | `js_nc_inv`, `js_lintegral_inv_le` (`E[χ²_K(λ)⁻¹] ≤ E[χ²_K⁻¹]`, from F3 `nc_mono`) |
 | p. 897 | feasible `θ̃_JS` with `V̂` | definition; finite-sample/asymptotic justification not formalised |
 | §28.21 | interpretation (Cramér–Rao, hard vs soft thresholding) | narrative; not formalised |
-| §28.22 | positive-part estimator, `(a)₊`, `(a)₁` forms | not formalised |
-| Theorem 28.13, (28.26) | positive part dominates | not formalised (open: needs the sign argument `E[ψ(X'X)X'θ] ≥ 0`, e.g. via Bock's (28.38)) |
+| §28.22 | positive-part estimator, `(a)₊`, `(a)₁` forms | `steinRulePlus`; `(a)₁` form `sr_one_sub_min` |
+| Theorem 28.13, (28.26) | positive part dominates | `theorem_28_13` (general `V` by whitening; any `c > 0`, Hansen's `c = K − 2`), standardised `pp_std`; ingredients `pp_pointwise`, `ppPsi`, `ppGain`, `pp_integrable_risk`, the sign argument `bock_sign` and F3 `ncm_Ioo_pos`; instance `theorem_28_12_instance` |
 | Figure 28.3 | WMSE curves | figure; not formalised |
 
 ## §28.23–28.25 Shrinkage towards restrictions, group James–Stein, illustrations (pp. 898–904)
 
 | Source | Claim | Lean |
 | --- | --- | --- |
-| p. 899 | `θ̂_R = θ̂ − VR(R'VR)⁻¹(R'θ̂ − r)`; positive-part estimator | not formalised |
-| Theorem 28.14 | shrinkage towards `q > 2` restrictions dominates | not formalised (open; positive part as Theorem 28.13) |
+| p. 899 | `θ̂_R = θ̂ − VR(R'VR)⁻¹(R'θ̂ − r)`; positive-part estimator | `mdRestricted`, `jsRestrictPlus` (unadjusted `jsRestrict`) |
+| Theorem 28.14 | shrinkage towards `q > 2` restrictions dominates | `theorem_28_14`: `wmse θ̃⁺ < wmse θ̃ < K = wmse θ̂` (corrections 17); whitening `sr_whiten`, standardised `sr_theorem_28_14_std`; projected-subvector law `sr_core` (`sr_map_orth`, `sr_marginal`, `sr_marginal_fin`, `sr_map_sub`, `sr_integrable_plus`); instance `theorem_28_12_instance` |
 | (28.27), (28.28) | feasible version; `J = n(σ̂²_R − σ̂²)/s²` | (28.28) is `q·F` for the homoskedastic Wald `F`: Hayashi `eq_1_4_9_eq_1_4_11`; not restated |
 | §28.24 | group James–Stein | `js_group` (unadjusted blocks; WMSE additivity), departure D7 |
-| Theorem 28.15 | group positive-part estimator dominates | not formalised in the positive-part form (open with Theorem 28.13) |
+| Theorem 28.15 | group positive-part estimator dominates | `theorem_28_15` (positive-part blocks; unadjusted blocks `js_group`) |
 | §28.25, Figures 28.4–28.5 | empirical illustrations | empirical; not formalised |
 
 ## §28.26–28.30 Model averaging (pp. 904–912) — `Averaging`
@@ -239,12 +239,12 @@ with the proof X.
 | proof of Theorem 28.7 | `B = limsup(c(n, K₁) − c(n, K₂))` | corrected in `theorem_28_7`; `theorem_28_7_proof_printed_false` |
 | proof of Theorem 28.8 | `LR = O_p(1)` argument | `ic_beaten_overfit` |
 | proof of Theorem 28.9 | `Rₙ(K)`, `C*ₙ(K)`, Boole + Whittle bounds, (28.36), final step | `mallows_Rn`, `mallows_Cstar_sub_R`, `li_Cstar_sub_R`, `li_model_bound`, `li_sum_tendsto`, `eq_28_36`, `theorem_28_9`; `M_K = I_K − P_K` slip (corrections 12) |
-| (28.37) | noncentral density as a Poisson mixture | `ncDens`, `poisW`, `chiDens`, `nc_summable`; that it is the density of F3's `ncChiSq` is not formalised |
+| (28.37) | noncentral density as a Poisson mixture | `ncDens`, `poisW`, `chiDens`, `nc_summable`; it is the density of F3's `ncChiSq`: `eq_28_37` (F3 `ncm_density`, `ncm_eq_mix`; `bock_chiDens_eq`) |
 | Theorem 28.16 | `f_K(x, λ) = (K/x)f_{K+2} + (λ/x)f_{K+4}` | `theorem_28_16` (with `nc_chiDens_succ`, `nc_chiDens_le`) |
-| Theorem 28.17, (28.38)–(28.39) | Bock's identities | not formalised (open) |
-| (28.40)–(28.41) | `E[Zg(Z²)] = μE[g(Q₃)]` | not formalised (open) |
+| Theorem 28.17, (28.38)–(28.39) | Bock's identities | `eq_28_38` (bounded measurable `h`; measure form `bock_measure`, tools `bockMeas`, `bock_integral`, `bock_integrable_iff`, `bock_lintegral`, `bock_isFinite`, `bock_integrable_coord`, `bock_coord_exp`, `bock_exp`, `bock_mgf_succ`, `bock_integrable_bdd`), sign form `bock_sign`, `eq_28_39` (corrections 16); proved by moment generating functions instead of Hansen's series (departure D10) |
+| (28.40)–(28.41) | `E[Zg(Z²)] = μE[g(Q₃)]` | `eq_28_40` (the case `K = 1` of `eq_28_38`); the change of variables (28.41) is not needed |
 | p. 919 | `eˣ − e⁻ˣ = √πxΣ(x²/2)ⁱ/(i!Γ(i + 3/2))` — corrected `(x²/4)ⁱ` | `theorem_28_17_series`, `nc_legendre`, `nc_series_term`; `theorem_28_17_series_printed_false`, `theorem_28_17_series_printed_false_at` (corrections 8) |
-| proof of Theorem 28.10 | from (28.38)–(28.39) | not formalised (open) |
+| proof of Theorem 28.10 | from (28.38)–(28.39) | `bock_pms_mse` |
 
 ## §28.33 Exercises (pp. 920–921) — `Exercises`
 
@@ -257,7 +257,7 @@ with the proof X.
 | Exercise 28.5 | interpretation of reported estimates | interpretive; no analytic claim (the distortion is §28.17's simulation) |
 | Exercise 28.6 | Theorem 28.11 with (28.21)–(28.23) | `exercise_28_6`, `theorem_28_11` |
 | Exercise 28.7 | `λ̂ = θ̂'V⁻¹θ̂ − K` unbiased | `exercise_28_7` |
-| Exercise 28.8 | Theorem 28.14 for the unadjusted estimator, `V = I`, `r = 0`; `wmse = K − (q − 2)²J_q(λ_R)` | not formalised (open: needs the law of the projection `P_Rθ̂` on the `q`-dimensional range; the `J_q` notation is undefined in the book, read `E[Q_q⁻¹]`, `Q_q ~ χ²_q(λ_R)`) |
+| Exercise 28.8 | Theorem 28.14 for the unadjusted estimator, `V = I`, `r = 0`; `wmse = K − (q − 2)²J_q(λ_R)` | `exercise_28_8` (module `Restrictions`; the `J_q` notation is undefined in the book, read `E[Q_q⁻¹]`, `Q_q ~ χ²_q(λ_R)`), via the projected-subvector law `sr_core` |
 | Exercise 28.9 | (a) optimal two-estimator weights; (b) `M` estimators; (c) interpretation | `exercise_28_9_a`, `exercise_28_9`, `exercise_28_9_mse`; (c) interpretive |
 | Exercise 28.10 | (a) Mallows averaging criterion in fitted values; (b) no penalty ⇒ largest model | `exercise_28_10_a`, `exercise_28_10_b` |
 | Exercise 28.11 | JMA criterion | `exercise_28_11` |

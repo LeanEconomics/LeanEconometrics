@@ -8,6 +8,7 @@
     "HANMachineLearning/LassoRates.lean",
     "HANMachineLearning/Inference.lean",
     "HANMachineLearning/TreesBagging.lean",
+    "HANMachineLearning/BaggingBock.lean",
     "HANMachineLearning/Exercises.lean"
   ],
   "theorem_counts": {
@@ -18,8 +19,9 @@
     "HANMachineLearning/LassoRates.lean": 21,
     "HANMachineLearning/Inference.lean": 19,
     "HANMachineLearning/TreesBagging.lean": 7,
+    "HANMachineLearning/BaggingBock.lean": 3,
     "HANMachineLearning/Exercises.lean": 12
   },
-  "scope": "Hansen, Econometrics (2022), Chapter 29 (Machine Learning): ridge, Lasso (KKT, oracle inequality Theorem 29.3), elastic net, post-Lasso, trees and bagging, Lasso IV, double selection, post-regularisation and DML algebra, and the analytic exercises",
+  "scope": "Hansen, Econometrics (2022), Chapter 29 (Machine Learning): ridge, Lasso (KKT, oracle inequality Theorem 29.3), elastic net, post-Lasso, trees and bagging (with the bagging example via Bock's identity), Lasso IV, double selection, post-regularisation and DML algebra, and the analytic exercises",
   "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Hansen, Econometrics (2022), Chapter 29"
 }

@@ -3,8 +3,8 @@
 Bruce E. Hansen, *Econometrics* (2022, manuscript pages), Chapter 28, Model Selection, Stein
 Shrinkage, and Model Averaging, pp. 870–921. Each item gives what the book says, what is true,
 and the Lean names (relative to `Hansen.ModelSelection`). The items were checked against the text
-and the page images (pp. 876, 888, 890, 905, 908, 910, 913, 915, 916, 918, 919, 920); items 9
-and the second slip of item 10 were not in the survey.
+and the page images (pp. 876, 888, 890, 900, 905, 908, 910, 913, 915, 916, 918, 919, 920);
+items 9, 17 and the second slip of item 10 were not in the survey.
 
 ## Printed errors
 
@@ -71,7 +71,13 @@ and the second slip of item 10 were not in the survey.
 15. **p. 913, proof of Theorem 28.1: "`… + log det(n⁻¹X'X) + log C`".** Taking `−2 log` of the
     marginal likelihood the prior constant enters as `−2 log C`: `theorem_28_1_normal`.
 16. **p. 918, Theorem 28.17: "for any function `h(u)`".** The expectations must exist (e.g.
-    bounded measurable `h`, which is the case used, `h = 1{u ≤ c}`). Recorded; not formalised.
+    bounded measurable `h`, which is the case used, `h = 1{u ≤ c}`). Proved for bounded measurable
+    `h` (`eq_28_38`, `eq_28_39`, `eq_28_40`) and, in the sign form, for measurable `h ≥ 0` with
+    `Xⱼh(X'X)` integrable (`bock_sign`).
+17. **p. 900, Theorem 28.14: "`wmse[θ̃⁺] < wmse[θ̃]`".** No `θ̃` is defined in §28.23; the
+    surrounding text ("achieves uniformly smaller MSE") and Exercise 28.8 compare with `θ̂`. Both
+    readings hold: `wmse θ̃⁺ < wmse θ̃ < K = wmse θ̂` with `θ̃` the unadjusted rule
+    `θ̂ − ((q − 2)/J)(θ̂ − θ̂_R)` (`theorem_28_14`). Not in the survey.
 
 ## Departures
 
@@ -116,8 +122,9 @@ coordinates, the form of F3's Stein lemma. `theorem_28_12_instance` discharges t
 (`V = C = I`).
 
 D7. **Group James–Stein (§28.24).** `js_group` proves dominance for the unadjusted blockwise
-Stein rule; Theorem 28.15 as printed uses the positive-part blocks, which needs Theorem 28.13
-(not formalised).
+Stein rule and `theorem_28_15` for the positive-part blocks of Theorem 28.15, both for
+standardised blocks `X_g ~ N(θ_g, I)` (the WMSE with `W = diag(V_g⁻¹)` is the sum of the blocks'
+whitened risks; no independence across blocks is needed).
 
 D8. **§28.10.** Hansen's first-order approximations ("`≃`") are proved as exact two-sided
 inequalities and exact gap formulas.
@@ -126,11 +133,23 @@ D9. **Exercise 28.3.** "Dropping regressor `j`" is least squares under the restr
 `βⱼ = 0` (Hayashi `rlsCoef`, which minimises SSR on the restriction set, `rls_min`).
 
 D10. **(28.37), Theorems 28.16–28.17.** (28.37) is formalised as a convergent series of the
-`χ²` density formula (`ncDens`); that it is the density of the noncentral law `ncChiSq` of F3 is
-not proved, so Bock's identities (28.38)–(28.39) and Theorem 28.10 are open.
+`χ²` density formula (`ncDens`), and it is the density of the noncentral law `ncChiSq` of F3 on
+`(0, ∞)` (`eq_28_37`; F3 proves `χ²_K(λ)` is the Poisson mixture by moment generating
+functions, `ncm_eq_mix`, `ncm_density`). Bock's identity (28.38) is proved by comparing moment
+generating functions of the measures `B ↦ E[Xⱼ±1{X'X ∈ B}]` (`bock_measure`) rather than by
+Hansen's change of variables (28.41) and the conditioning on `J`; (28.39) uses Theorem 28.16 at
+the level of laws (F3 `ncm_withDensity_id`).
 
 D11. **Theorem 28.1** is proved in the case Hansen proves it, the normal linear regression with
 known `σ²` and a flat prior `π(β) = C` (an improper "diffuse" prior), as an exact identity
 (`theorem_28_1_normal`); the `O(1)` remainder converges when `det(n⁻¹X'X)` has a positive limit
 (`theorem_28_1_normal_bounded`). The general statement under "standard regularity conditions" is
 not formalised.
+
+D12. **Theorems 28.13–28.14.** Proved for every `c > 0` (Theorem 28.13) and for Hansen's
+`c = q − 2` (Theorem 28.14), with known `V` as in Theorem 28.12 (whitening by any `C` with
+`C'C = V⁻¹` and `Cθ̂ ~ N(Cθ, I)`). The book refers to *Probability and Statistics for
+Economists*, Theorem 15.6, for the proof of 28.13; the proof here uses the sign argument
+`θⱼE[Xⱼψ(X'X)] ≥ 0` for `ψ ≥ 0` from Bock's identity (`bock_sign`), with no monotonicity of `ψ`.
+Theorem 28.14 is reduced to `q` dimensions by the eigenvectors of `P = B(B'B)⁻¹B'`, `B = CVR`
+(`sr_whiten`, `sr_core`).

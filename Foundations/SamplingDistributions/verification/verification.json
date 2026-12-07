@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-07T20:14:40.543711+00:00",
-  "theorems": 251,
+  "checked_at_utc": "2026-12-07T20:54:41.366200+00:00",
+  "theorems": 278,
   "module_theorems": {
     "EMFSamplingDistributions/ChiSquared.lean": 21,
     "EMFSamplingDistributions/GaussianQuadratic.lean": 20,
@@ -14,9 +14,10 @@
     "EMFSamplingDistributions/GaussianConditioning.lean": 20,
     "EMFSamplingDistributions/SteinLemma.lean": 7,
     "EMFSamplingDistributions/Wishart.lean": 28,
-    "EMFSamplingDistributions/CondExpIndep.lean": 11
+    "EMFSamplingDistributions/CondExpIndep.lean": 11,
+    "EMFSamplingDistributions/NoncentralMixture.lean": 27
   },
-  "audited_declarations": 272,
+  "audited_declarations": 303,
   "declarations": [
     {
       "name": "Econometrics.SamplingDistributions.chisq_ext_of_mgf",
@@ -1377,6 +1378,161 @@
       "name": "Econometrics.SamplingDistributions.cei_instance",
       "kind": "theorem",
       "module": "EMFSamplingDistributions/CondExpIndep.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_tilt_pdf",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_tilt",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_tilt_integral",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_tilt_moments",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncmMgf",
+      "kind": "def",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_rpow_half",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_pi_mgf",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_pi_coord",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_map_sumSq",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_eq_map",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_mgf",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncmW",
+      "kind": "def",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_w_nonneg",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_hasSum_w_pow",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_hasSum_w",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_w_succ",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncmMix",
+      "kind": "def",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_mix_isProbabilityMeasure",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_mix_lintegral_exp",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_eq_mix",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_hasSum_apply",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_cdf",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_gammaPDF_mul_id",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_chisq_withDensity_id",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_gammaPDF_le",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncmDens",
+      "kind": "def",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_dens_summable",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_density",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_withDensity_id",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_chisq_Ioo_pos",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
+    },
+    {
+      "name": "Econometrics.SamplingDistributions.ncm_Ioo_pos",
+      "kind": "theorem",
+      "module": "EMFSamplingDistributions/NoncentralMixture.lean"
     }
   ],
   "full_build": "passed",
@@ -2745,6 +2901,161 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_tilt_pdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_tilt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_tilt_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_tilt_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncmMgf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_rpow_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_pi_mgf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_pi_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_map_sumSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_eq_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_mgf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncmW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_w_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_hasSum_w_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_hasSum_w": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_w_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncmMix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_mix_isProbabilityMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_mix_lintegral_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_eq_mix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_hasSum_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_cdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_gammaPDF_mul_id": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_chisq_withDensity_id": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_gammaPDF_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncmDens": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_dens_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_withDensity_id": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_chisq_Ioo_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.SamplingDistributions.ncm_Ioo_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "source_sha256": {
@@ -2761,16 +3072,17 @@
     "EMFSamplingDistributions/SteinLemma.lean": "dddb6d0d20da29f6fc64d59181e7cd9255500168dcce56cdc409591f41b25f2c",
     "EMFSamplingDistributions/Wishart.lean": "656c9b08eff48f4800e87f3af17ee827d349baf6bf6401571cf7d4afa5c90b4e",
     "EMFSamplingDistributions/CondExpIndep.lean": "8fcf10fd9637a120ad31fdc52e66a0a605402bf87798170047c16668190ea543",
-    "EMFSamplingDistributions.lean": "6bfa90bbc44a009bce80fb185e4aa6cc7f1c1ce9f120344ba17420e7ae52abaa",
+    "EMFSamplingDistributions/NoncentralMixture.lean": "74ed2a28393ec1eb114a62a0fd16e6024a8edf33afee17352a57957fa5aa8eb3",
+    "EMFSamplingDistributions.lean": "1e704dcf4b40faca8ceac6f2d3d369828323d2a2ccef39db33a637b82b7409a8",
     "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
     "lakefile.toml": "d7e2089e22ca430e51d6e7ea67d61383d379cd07b8db6609a222be22c1a7bf7d",
     "lake-manifest.json": "ba701df4090d3d2c7e712daef8357ada246f645966e3e5cd0defd5f682f221f6",
-    "proof-manifest.json": "33c8a07fdae28b644fa100e63fc77aabae4821989934b480808e80f55da38a2f",
+    "proof-manifest.json": "e7e4d3d0028752598ad608953726c7f9c3819c5294d004d1436d16096cdc049c",
     "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
   },
-  "fresh_audit_sha256": "3ed004a030c2488c58e53ab94c78f3de85fc1b5ff87010b18acc2aef53cbacea",
+  "fresh_audit_sha256": "380aceb315724431541d072552ffed23db64cbb639f08a998e6a78dad6513d8f",
   "lean_toolchain": "leanprover/lean4:v4.34.0",
-  "scope": "Exact sampling distributions for econometrics: chi-squared laws and their additivity and moments, Gaussian quadratic forms in idempotent matrices and Cochran's independence theorem, Student t and F laws, noncentral chi-squared and F laws, quantile functions, the probability integral transform and critical values; the standard normal distribution function, truncated-normal moments and Mills-ratio bounds with the log-concavity of the normal distribution function; conditional distributions of jointly Gaussian vectors; Stein's lemma; and the Wishart law, the normal sample covariance and Hotelling's statistic; and the conditional independence lemma E[f | m1 \u2228 m2] = E[f | m1] for independent information, with its random-sample corollaries.",
+  "scope": "Exact sampling distributions for econometrics: chi-squared laws and their additivity and moments, Gaussian quadratic forms in idempotent matrices and Cochran's independence theorem, Student t and F laws, noncentral chi-squared and F laws with the Poisson-mixture form, density and moment generating function of the noncentral chi-squared law, quantile functions, the probability integral transform and critical values; the standard normal distribution function, truncated-normal moments and Mills-ratio bounds with the log-concavity of the normal distribution function; conditional distributions of jointly Gaussian vectors; Stein's lemma; and the Wishart law, the normal sample covariance and Hotelling's statistic; and the conditional independence lemma E[f | m1 \u2228 m2] = E[f | m1] for independent information, with its random-sample corollaries.",
   "source": "Shared infrastructure for Fumio Hayashi, Econometrics (Princeton University Press, 2000) and Bruce E. Hansen, Econometrics (Princeton University Press, 2022): F3 SamplingDistributions"
 }

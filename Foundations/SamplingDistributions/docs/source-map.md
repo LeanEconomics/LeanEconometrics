@@ -42,6 +42,11 @@ F1 `EMFMatrixAlgebra` (`eigenH`, `eigen_H_orthonormal`, `eigen_quadForm`, `idem_
 | 3 | mean `k + λ` | `nc_integral_normSq`, `nc_mean` |
 | 3 | stochastic monotonicity in `λ` | `nc_mono` (from `nc_gauss_window_anti`, `nc_section_anti`), `nc_power_mono` |
 | 3 | noncentral `F` | `ncFDist`, `nc_hasLaw_ncFDist`, `nc_ncFDist_zero` |
+| Hansen (28.37), p. 918 | `χ²ₖ(λ)` = Poisson mixture `Σᵢ e^{−λ/2}(λ/2)ⁱ/i! χ²_{k+2i}` | `ncmW`, `ncmMix`, `ncm_eq_mix` (by mgfs: `ncm_mgf`, `ncmMgf`, `ncm_mix_lintegral_exp`; tools `ncm_tilt_pdf`, `ncm_tilt`, `ncm_tilt_integral`, `ncm_tilt_moments`, `ncm_pi_mgf`, `ncm_pi_coord`, `ncm_map_sumSq`, `ncm_eq_map`, `ncm_rpow_half`, `ncm_hasSum_w_pow`, `ncm_hasSum_w`, `ncm_w_nonneg`, `ncm_w_succ`, `ncm_mix_isProbabilityMeasure`) |
+| Hansen (28.37), p. 918 | density `f_k(x, λ) = Σᵢ wᵢ f_{k+2i}(x)` | `ncmDens`, `ncm_dens_summable`, `ncm_density` (bound `ncm_gammaPDF_le`) |
+| Hansen, p. 891 (`F_r(x, λ)`) | distribution function `F_k(x, λ) = Σᵢ wᵢ F_{k+2i}(x)` | `ncm_cdf`, `ncm_hasSum_apply` |
+| Hansen, Thm 28.16, p. 918 | `x f_k(x, λ) = k f_{k+2}(x, λ) + λ f_{k+4}(x, λ)` (as laws) | `ncm_withDensity_id` (from `ncm_gammaPDF_mul_id`, `ncm_chisq_withDensity_id`); the density form is the Hansen Ch 28 project's `theorem_28_16` |
+| — | `χ²ₖ(λ)` charges `(0, c)` | `ncm_chisq_Ioo_pos`, `ncm_Ioo_pos` |
 | 4 | `q_τ(F) = inf {x : F x ≥ τ}` | `quantile`, `quantile_set_nonempty`, `quantile_set_bddBelow` |
 | 4 | Galois connection with the cdf | `quantile_le_iff`, `lt_quantile_iff` |
 | 4 | monotone in `τ`, left continuous | `quantile_mono`, `quantile_leftContinuous` |
@@ -220,7 +225,7 @@ Mathlib v4.34.0 has only `condExp_indep_eq` (`E[f | m₂] = E[f]` for `f` measur
 | Item | Status |
 | --- | --- |
 | Hansen, Theorem 11.11, and Theorem 11.12 for general `m` | not formalised in F3 (needs a.s. invertibility of a Wishart matrix and the conditional argument of Theorem 11.11); Theorem 11.10, `Ȳ ⟂ Σ̂` and the `m = 1` case of 11.12 are proved |
-| densities of `χ²_k(λ)`, `t`, `F`, noncentral `F` (Hansen (28.37), Thm 28.16) | not formalised (corrections, departure 3) |
+| densities of `t`, `F`, noncentral `F` | not formalised (corrections, departure 3); the noncentral `χ²_k(λ)` density (28.37) is `ncm_density` |
 | "a log-concave density has a log-concave distribution function" (Hansen, p. 816) | not formalised in general; the normal case is `mills_logCdf_strictConcaveOn` |
 | James–Stein risk (Hansen Thm 28.12) | Hansen Ch 28 project (uses `stein_coord`) |
 | deferred results of proposal decision 6 | none falls in F3 |

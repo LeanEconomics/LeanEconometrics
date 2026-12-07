@@ -5,4 +5,5 @@ import HANMachineLearning.Lasso
 import HANMachineLearning.LassoRates
 import HANMachineLearning.Inference
 import HANMachineLearning.TreesBagging
+import HANMachineLearning.BaggingBock
 import HANMachineLearning.Exercises

@@ -37,7 +37,7 @@ Proved:
   WMSEs, so the unadjusted group estimator dominates (`js_group`); Theorem 28.15 with the
   positive-part blocks is in `PositivePart`;
 * **Exercise 28.8** (Theorem 28.14 for the unadjusted estimator, `V = I`, `r = 0`) is in
-  `Exercises`.
+  `Restrictions`.
 -/
 
 namespace Hansen.ModelSelection

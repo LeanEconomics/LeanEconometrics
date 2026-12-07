@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-07T13:47:06.015551+00:00",
-  "theorems": 175,
+  "checked_at_utc": "2026-12-07T21:14:44.030262+00:00",
+  "theorems": 213,
   "module_theorems": {
     "HANModelSelection/Criteria.lean": 20,
     "HANModelSelection/Schwarz.lean": 3,
@@ -14,9 +14,12 @@
     "HANModelSelection/MallowsOptimality.lean": 12,
     "HANModelSelection/NoncentralDensity.lean": 10,
     "HANModelSelection/Averaging.lean": 20,
-    "HANModelSelection/Exercises.lean": 14
+    "HANModelSelection/Exercises.lean": 14,
+    "HANModelSelection/Bock.lean": 18,
+    "HANModelSelection/PositivePart.lean": 9,
+    "HANModelSelection/Restrictions.lean": 11
   },
-  "audited_declarations": 204,
+  "audited_declarations": 250,
   "declarations": [
     {
       "name": "Hansen.ModelSelection.bicReg",
@@ -1037,6 +1040,236 @@
       "name": "Hansen.ModelSelection.exercise_28_11",
       "kind": "theorem",
       "module": "HANModelSelection/Exercises.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.bock_mgf_succ",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.bockMeas",
+      "kind": "def",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.bock_integral",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.bock_integrable_iff",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.bock_lintegral",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.bock_isFinite",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.bock_integrable_coord",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.bock_coord_exp",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.bock_exp",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.bock_measure",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.bock_integrable_bdd",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.eq_28_38",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.bock_sign",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.eq_28_39",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.eq_28_40",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.bock_chiDens_eq",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.eq_28_37",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.pmsEst",
+      "kind": "def",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.bock_pms_mse",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.theorem_28_10",
+      "kind": "theorem",
+      "module": "HANModelSelection/Bock.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.ppPsi",
+      "kind": "def",
+      "module": "HANModelSelection/PositivePart.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.ppGain",
+      "kind": "def",
+      "module": "HANModelSelection/PositivePart.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.pp_psi_nonneg",
+      "kind": "theorem",
+      "module": "HANModelSelection/PositivePart.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.pp_gain_nonneg",
+      "kind": "theorem",
+      "module": "HANModelSelection/PositivePart.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.pp_measurable_psi",
+      "kind": "theorem",
+      "module": "HANModelSelection/PositivePart.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.pp_measurable_gain",
+      "kind": "theorem",
+      "module": "HANModelSelection/PositivePart.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.pp_pointwise",
+      "kind": "theorem",
+      "module": "HANModelSelection/PositivePart.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.pp_integrable_risk",
+      "kind": "theorem",
+      "module": "HANModelSelection/PositivePart.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.pp_std",
+      "kind": "theorem",
+      "module": "HANModelSelection/PositivePart.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.steinRulePlus",
+      "kind": "def",
+      "module": "HANModelSelection/PositivePart.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.theorem_28_13",
+      "kind": "theorem",
+      "module": "HANModelSelection/PositivePart.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.theorem_28_15",
+      "kind": "theorem",
+      "module": "HANModelSelection/PositivePart.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.sr_map_orth",
+      "kind": "theorem",
+      "module": "HANModelSelection/Restrictions.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.sr_marginal",
+      "kind": "theorem",
+      "module": "HANModelSelection/Restrictions.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.sr_marginal_fin",
+      "kind": "theorem",
+      "module": "HANModelSelection/Restrictions.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.sr_core",
+      "kind": "theorem",
+      "module": "HANModelSelection/Restrictions.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.sr_integrable_plus",
+      "kind": "theorem",
+      "module": "HANModelSelection/Restrictions.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.sr_one_sub_min",
+      "kind": "theorem",
+      "module": "HANModelSelection/Restrictions.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.exercise_28_8",
+      "kind": "theorem",
+      "module": "HANModelSelection/Restrictions.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.sr_theorem_28_14_std",
+      "kind": "theorem",
+      "module": "HANModelSelection/Restrictions.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.mdRestricted",
+      "kind": "def",
+      "module": "HANModelSelection/Restrictions.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.jsRestrictPlus",
+      "kind": "def",
+      "module": "HANModelSelection/Restrictions.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.sr_map_sub",
+      "kind": "theorem",
+      "module": "HANModelSelection/Restrictions.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.jsRestrict",
+      "kind": "def",
+      "module": "HANModelSelection/Restrictions.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.sr_whiten",
+      "kind": "theorem",
+      "module": "HANModelSelection/Restrictions.lean"
+    },
+    {
+      "name": "Hansen.ModelSelection.theorem_28_14",
+      "kind": "theorem",
+      "module": "HANModelSelection/Restrictions.lean"
     }
   ],
   "full_build": "passed",
@@ -2065,6 +2298,236 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "Hansen.ModelSelection.bock_mgf_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.bockMeas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.bock_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.bock_integrable_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.bock_lintegral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.bock_isFinite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.bock_integrable_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.bock_coord_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.bock_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.bock_measure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.bock_integrable_bdd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.eq_28_38": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.bock_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.eq_28_39": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.eq_28_40": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.bock_chiDens_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.eq_28_37": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.pmsEst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.bock_pms_mse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.theorem_28_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.ppPsi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.ppGain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.pp_psi_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.pp_gain_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.pp_measurable_psi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.pp_measurable_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.pp_pointwise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.pp_integrable_risk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.pp_std": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.steinRulePlus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.theorem_28_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.theorem_28_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.sr_map_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.sr_marginal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.sr_marginal_fin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.sr_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.sr_integrable_plus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.sr_one_sub_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.exercise_28_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.sr_theorem_28_14_std": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.mdRestricted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.jsRestrictPlus": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.sr_map_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.jsRestrict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.sr_whiten": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.ModelSelection.theorem_28_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "source_sha256": {
@@ -2076,21 +2539,24 @@
     "HANModelSelection/CrossValidation.lean": "117c9e137324d327d46dd07354632c32093a229145c01d9144490c5f711bf9a5",
     "HANModelSelection/Consistency.lean": "55134f2d8fe88ff32688ff2ce34b48be506bd04351c5ebbd76dbc97bb4f54726",
     "HANModelSelection/FIC.lean": "17443664dc95e9b747cd5822fdc833888003c84edab9c2f9d09a35b23369c0f4",
-    "HANModelSelection/JamesStein.lean": "d53667ed864326f6c3e0598f9ac0cef323f62be1ea49c368ffb4bcf97756d409",
+    "HANModelSelection/JamesStein.lean": "21b968a1576e1e02365830fc00727997b3cffabb11b829aa9f63db45c48a29c2",
     "HANModelSelection/MallowsOptimality.lean": "497a51ac4f0e6ce95efb8b640868384542fa0858708d0f75532cb50462c18f88",
-    "HANModelSelection/NoncentralDensity.lean": "0f56f3d12293190cda7751c936d4225baaa270d0564379a5532e4cde05f4c8ca",
+    "HANModelSelection/NoncentralDensity.lean": "cbe2924f791568988c73852ad15de082a83a8cb296d3762a482cebec79a96318",
     "HANModelSelection/Averaging.lean": "baf6e6cc8157836b132683f853853773ee45e15fac0bddec617b723ae72433cc",
-    "HANModelSelection/Exercises.lean": "7341d92ad6d6ad6ea7160c03504eff4afb7ca0ebc5d516b469ec852952a75a1f",
-    "HANModelSelection.lean": "327c64d4502f5798288b86a978261828248dd76467acccf22020b11556b315c3",
+    "HANModelSelection/Exercises.lean": "bd83c7b786d62f4b90582a83aae3c303de25d804eb568c0a5c12724e792f622b",
+    "HANModelSelection/Bock.lean": "6c8f3e965878dd733a633a013b8d9b9f57d990a5555ac4026dd5ccaecd04683b",
+    "HANModelSelection/PositivePart.lean": "90f61ebff592a2b6d82c46f3dc60fa1b3acaacbe678bc48d93f7620741162fac",
+    "HANModelSelection/Restrictions.lean": "f7017ef420ed2e8d14893a3d7d9ccd2a72ace6b398695d5de35890f7ee881f2b",
+    "HANModelSelection.lean": "0b8353f4026e08093ca854bf88b78a92b11eb62c17ee47ceec518f8c0f3a7390",
     "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
     "lakefile.toml": "38657c4dbe01db5ca152caeff5d80df9de2a38ea1644ffce0a0823364b9425b9",
     "lake-manifest.json": "550da9fbf4d628fc71c027beab03c83113b2e0ee2f16403f75d51e7dc46d079c",
-    "proof-manifest.json": "beac0e66e9d49eb8262a6fe7ea3e03db149e1756ce3f9bf3cf643f60592bfc72",
+    "proof-manifest.json": "2bc6caf97627db4d2964326c5a777c41351adaeeaae5ab0cb9c37e9af5d72b12",
     "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
   },
-  "fresh_audit_sha256": "678fa6049f3ddef035188b4062a8a55fd180ea4eb5528bb0c9f975da2ec5ae7d",
+  "fresh_audit_sha256": "551a25c4993389055ee65c341c75b964fbe44c529d135e70c27fb1ee618d44ad",
   "lean_toolchain": "leanprover/lean4:v4.34.0",
-  "scope": "Hansen, Econometrics (2022), Chapter 28 (Model Selection, Stein Shrinkage, and Model Averaging): selection criteria and their LR form, WMSE and linear shrinkage, KLIC and the exact AIC results, Mallows and cross-validation, consistent selection, the FIC, the James-Stein estimator via Stein's lemma, the noncentral chi-square density recursion and series, model averaging weights and criteria, and the analytic exercises",
+  "scope": "Hansen, Econometrics (2022), Chapter 28 (Model Selection, Stein Shrinkage, and Model Averaging): selection criteria and their LR form, WMSE and linear shrinkage, KLIC and the exact AIC results, Mallows and cross-validation, consistent selection, the FIC, the James-Stein estimator via Stein's lemma, the noncentral chi-square density recursion and series, Bock's identities and the MSE of post-model-selection estimators, the positive-part and restricted James-Stein estimators, model averaging weights and criteria, and the analytic exercises",
   "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 28, pp. 870-921"
 }

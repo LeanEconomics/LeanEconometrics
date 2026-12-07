@@ -13,7 +13,8 @@
     "EMFSamplingDistributions/GaussianConditioning.lean",
     "EMFSamplingDistributions/SteinLemma.lean",
     "EMFSamplingDistributions/Wishart.lean",
-    "EMFSamplingDistributions/CondExpIndep.lean"
+    "EMFSamplingDistributions/CondExpIndep.lean",
+    "EMFSamplingDistributions/NoncentralMixture.lean"
   ],
   "theorem_counts": {
     "EMFSamplingDistributions/ChiSquared.lean": 21,
@@ -28,8 +29,9 @@
     "EMFSamplingDistributions/GaussianConditioning.lean": 20,
     "EMFSamplingDistributions/SteinLemma.lean": 7,
     "EMFSamplingDistributions/Wishart.lean": 28,
-    "EMFSamplingDistributions/CondExpIndep.lean": 11
+    "EMFSamplingDistributions/CondExpIndep.lean": 11,
+    "EMFSamplingDistributions/NoncentralMixture.lean": 27
   },
-  "scope": "Exact sampling distributions for econometrics: chi-squared laws and their additivity and moments, Gaussian quadratic forms in idempotent matrices and Cochran's independence theorem, Student t and F laws, noncentral chi-squared and F laws, quantile functions, the probability integral transform and critical values; the standard normal distribution function, truncated-normal moments and Mills-ratio bounds with the log-concavity of the normal distribution function; conditional distributions of jointly Gaussian vectors; Stein's lemma; and the Wishart law, the normal sample covariance and Hotelling's statistic; and the conditional independence lemma E[f | m1 ∨ m2] = E[f | m1] for independent information, with its random-sample corollaries.",
+  "scope": "Exact sampling distributions for econometrics: chi-squared laws and their additivity and moments, Gaussian quadratic forms in idempotent matrices and Cochran's independence theorem, Student t and F laws, noncentral chi-squared and F laws with the Poisson-mixture form, density and moment generating function of the noncentral chi-squared law, quantile functions, the probability integral transform and critical values; the standard normal distribution function, truncated-normal moments and Mills-ratio bounds with the log-concavity of the normal distribution function; conditional distributions of jointly Gaussian vectors; Stein's lemma; and the Wishart law, the normal sample covariance and Hotelling's statistic; and the conditional independence lemma E[f | m1 ∨ m2] = E[f | m1] for independent information, with its random-sample corollaries.",
   "source": "Shared infrastructure for Fumio Hayashi, Econometrics (Princeton University Press, 2000) and Bruce E. Hansen, Econometrics (Princeton University Press, 2022): F3 SamplingDistributions"
 }

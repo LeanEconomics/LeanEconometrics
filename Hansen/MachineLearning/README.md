@@ -14,7 +14,7 @@ errors are recorded, with Lean counterexamples to Theorem 29.2 (ridge vs OLS und
 heteroskedasticity), the printed leave-one-out estimator, the exponent in (29.30), the
 normaliser in (29.20) and DML1; the high-dimensional asymptotics of Theorems 29.4–29.6 are
 deferred (proposal decision 6). See [corrections](docs/corrections.md) and the
-[source map](docs/source-map.md). The library contains **138 theorems**.
+[source map](docs/source-map.md). The library contains **141 theorems**.
 
 * **Norms** (§§29.3–29.4): (29.1)–(29.4), additivity, monotonicity (`eq_29_1`–`eq_29_4`,
   `norms_monotone`, `norms_pnorm_additive`).
@@ -32,7 +32,8 @@ deferred (proposal decision 6). See [corrections](docs/corrections.md) and the
   with a non-vacuity instance; §29.12 example (`rates_approx_constant`).
 * **Trees and bagging** (§§29.15–29.17): branch means (`tree_split_min`), out-of-bag
   `(1 − 1/n)ⁿ → e⁻¹` (`bag_oob_tendsto`), variance of correlated bootstrap averages
-  (`forest_var_mean`).
+  (`forest_var_mean`), and the bagging example `E[θ̂_pms] = θ(1 − F₃(c, θ²))` via Bock's
+  identity (`bag_mean_pms`, `bag_bagging`).
 * **Inference** (§§29.19–29.22): 2SLS = OLS for wide instruments, (29.20) corrected
   (`eq_29_20`), reduced form and `E[U | X] = 0`, Neyman orthogonality
   (`inf_neyman_orthogonal`), (29.41) (`eq_29_41`), DML1/DML2 (`inf_dml1_printed_false`),
@@ -50,6 +51,7 @@ deferred (proposal decision 6). See [corrections](docs/corrections.md) and the
 | `LassoRates` | 21 | §§29.11–29.12: REC, (29.29)–(29.34), Theorem 29.3, approximate sparsity |
 | `Inference` | 19 | §§29.19–29.22: Lasso IV, (29.20), (29.24)–(29.25), orthogonality, (29.41), DML |
 | `TreesBagging` | 7 | §§29.15–29.17: sample splits, out-of-bag, forest variance |
+| `BaggingBock` | 3 | §29.16: the bagging example, `E[θ̂_pms] = θ(1 − F₃(c, θ²))`, bagging estimator |
 | `Exercises` | 12 | Exercises 29.1–29.8 |
 
 ## Build and verify

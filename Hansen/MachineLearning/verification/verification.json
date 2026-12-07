@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-07T19:27:53.146421+00:00",
-  "theorems": 138,
+  "checked_at_utc": "2026-12-07T21:15:21.306876+00:00",
+  "theorems": 141,
   "module_theorems": {
     "HANMachineLearning/Norms.lean": 16,
     "HANMachineLearning/Ridge.lean": 23,
@@ -9,9 +9,10 @@
     "HANMachineLearning/LassoRates.lean": 21,
     "HANMachineLearning/Inference.lean": 19,
     "HANMachineLearning/TreesBagging.lean": 7,
+    "HANMachineLearning/BaggingBock.lean": 3,
     "HANMachineLearning/Exercises.lean": 12
   },
-  "audited_declarations": 178,
+  "audited_declarations": 183,
   "declarations": [
     {
       "name": "Hansen.MachineLearning.l1Norm",
@@ -837,6 +838,31 @@
       "name": "Hansen.MachineLearning.forest_var_tendsto",
       "kind": "theorem",
       "module": "HANMachineLearning/TreesBagging.lean"
+    },
+    {
+      "name": "Hansen.MachineLearning.bagSel",
+      "kind": "def",
+      "module": "HANMachineLearning/BaggingBock.lean"
+    },
+    {
+      "name": "Hansen.MachineLearning.bagSmooth",
+      "kind": "def",
+      "module": "HANMachineLearning/BaggingBock.lean"
+    },
+    {
+      "name": "Hansen.MachineLearning.bag_nc_singleton",
+      "kind": "theorem",
+      "module": "HANMachineLearning/BaggingBock.lean"
+    },
+    {
+      "name": "Hansen.MachineLearning.bag_mean_pms",
+      "kind": "theorem",
+      "module": "HANMachineLearning/BaggingBock.lean"
+    },
+    {
+      "name": "Hansen.MachineLearning.bag_bagging",
+      "kind": "theorem",
+      "module": "HANMachineLearning/BaggingBock.lean"
     },
     {
       "name": "Hansen.MachineLearning.exercise_29_1",
@@ -1736,6 +1762,31 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "Hansen.MachineLearning.bagSel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MachineLearning.bagSmooth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MachineLearning.bag_nc_singleton": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MachineLearning.bag_mean_pms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MachineLearning.bag_bagging": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
     "Hansen.MachineLearning.exercise_29_1": [
       "propext",
       "Classical.choice",
@@ -1809,18 +1860,19 @@
     "HANMachineLearning/Lasso.lean": "3ae1c0b45d1c8df89795da712110ccc701fb4ecff356653b60f000b507638876",
     "HANMachineLearning/LassoRates.lean": "47df54002fe67a09c3ab0cfefa6e74344fdb3c6827ede6f97f874ddea2ff4e35",
     "HANMachineLearning/Inference.lean": "91af2fc23a067c1c72b2e91c9184ec2b2456ac86720a992174ea4b473c380686",
-    "HANMachineLearning/TreesBagging.lean": "439fe537baef5259ec0e6c51d6746ffc1f49e040bc56c376ee0cf74352c0b327",
+    "HANMachineLearning/TreesBagging.lean": "e50632a3a17ca3abadfb7cbf2b579272ab3699a8c8accf53eff56be5cdbb4d21",
+    "HANMachineLearning/BaggingBock.lean": "1754554741e5e6996d12dc1c06df9ca912b67f865f336cc39346e90cbf775ed6",
     "HANMachineLearning/Exercises.lean": "0f091ad72c8569741dc749b314e5ec37185daacd206d528e7f71e27f0de202e2",
-    "HANMachineLearning.lean": "7158e3bec14665d8aa2ef99423697a13d0bcaf4aded26e19548d07ab38e5d73d",
+    "HANMachineLearning.lean": "3975a6c843b40a765c3141e7aebec3f8239872b6124c522ab6f8402e37da4332",
     "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
     "lakefile.toml": "6b2941ad670a74ce15a9aa40d742429b4ed15e8b2149ac493290ee20d42cbf2d",
     "lake-manifest.json": "9547dd0cb223490492c168e50ec11c037f09fb27fd19d99f599c7a4080580370",
-    "proof-manifest.json": "92df3ebf1ab460527320546a3c95f051a51d0249f520f74fe8d423c519d1b259",
+    "proof-manifest.json": "b0bb37de14adc98862d4d7c1e4ace727186582111ba24e26f80624604cade2a8",
     "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
   },
-  "fresh_audit_sha256": "b1a95901ffb20c5ceee7fdb8da421975fcb67ad2332393a892de3ac0cc3d5610",
+  "fresh_audit_sha256": "71829e0620da5e05a2dd727ff32f22c451fefc10c51271ada949c90fb9ac55bc",
   "lean_toolchain": "leanprover/lean4:v4.34.0",
-  "scope": "Hansen, Econometrics (2022), Chapter 29 (Machine Learning): ridge, Lasso (KKT, oracle inequality Theorem 29.3), elastic net, post-Lasso, trees and bagging, Lasso IV, double selection, post-regularisation and DML algebra, and the analytic exercises",
+  "scope": "Hansen, Econometrics (2022), Chapter 29 (Machine Learning): ridge, Lasso (KKT, oracle inequality Theorem 29.3), elastic net, post-Lasso, trees and bagging (with the bagging example via Bock's identity), Lasso IV, double selection, post-regularisation and DML algebra, and the analytic exercises",
   "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Hansen, Econometrics (2022), Chapter 29"
 }

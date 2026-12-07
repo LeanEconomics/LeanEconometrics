@@ -105,7 +105,10 @@ chapters' own results and are left to the chapter projects.
    `N(μ, Σ)` (Hansen, p. 141), are not derived; every property the chapters use (symmetry,
    `t² ~ F(1, m)`, `1/F ~ F`, continuity and strict increase of the distribution function,
    existence and uniqueness of quantiles, critical values, the mean of `χ²ₖ(λ)` and monotonicity
-   in `λ`) is proved directly from the definitions.
+   in `λ`) is proved directly from the definitions. The exception is the noncentral `χ²ₖ(λ)`:
+   its Poisson-mixture form, distribution function and density (Hansen (28.37)) are derived
+   from the definition through moment generating functions (`ncm_eq_mix`, `ncm_cdf`,
+   `ncm_density`).
 
 4. **The noncentral chi-squared law** is defined with the shift `√λ e₁` in `ℝᵏ` (`ncChiSq`);
    `nc_hasLaw` shows that the law of `‖Z + μ‖²` is `ncChiSq k ‖μ‖²` for every shift `μ`, on every

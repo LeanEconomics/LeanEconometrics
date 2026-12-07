@@ -76,6 +76,7 @@ pp. 922–957. Each item gives what the book says, what is true, and the Lean na
 * **D5 (Theorem 29.1).** Stated for any penalty with `X'X + Λ` invertible and
   `Xᵢ'(X'X + Λ)⁻¹Xᵢ ≠ 1` (`theorem_29_1`), which covers the unpenalised-group case `λ₁ = 0`;
   for `Λ > 0` no condition is needed (`theorem_29_1_posDef`, `ridge_loo_lev_lt_one`).
-* **D6 (bagging example).** `E[θ̂_pms] = θ(1 − F₃(c, θ²))` uses Bock's identity (28.38), which
-  is open in the Hansen Ch 28 project (its Theorem 28.17); not formalised here.
+* **D6 (bagging example).** `E[θ̂_pms] = θ(1 − F₃(c, θ²))` is proved from the Hansen Ch 28
+  project's (28.40) (`eq_28_40`, the case `K = 1` of Bock's (28.38)) with `g = 1{u ≥ c}`, using
+  that `χ²₃(λ)` has no atoms (`bag_mean_pms`, `bag_bagging`).
 * **D7 (scalar normaliser).** The correction of (29.20) is proved for `k = 1` (item 4).

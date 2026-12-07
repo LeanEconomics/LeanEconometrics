@@ -35,7 +35,7 @@ Proved:
 * **Exercise 28.11**: the JMA criterion (`exercise_28_11`).
 
 Exercise 28.5 is interpretive (the conditional law of reported estimates after selection; no
-analytic claim), Exercise 28.12 empirical; Exercise 28.8 is not formalised (see the source map).
+analytic claim), Exercise 28.12 empirical; Exercise 28.8 is `exercise_28_8` in `Restrictions`.
 -/
 
 namespace Hansen.ModelSelection

@@ -13,7 +13,10 @@
     "HANModelSelection/MallowsOptimality.lean",
     "HANModelSelection/NoncentralDensity.lean",
     "HANModelSelection/Averaging.lean",
-    "HANModelSelection/Exercises.lean"
+    "HANModelSelection/Exercises.lean",
+    "HANModelSelection/Bock.lean",
+    "HANModelSelection/PositivePart.lean",
+    "HANModelSelection/Restrictions.lean"
   ],
   "theorem_counts": {
     "HANModelSelection/Criteria.lean": 20,
@@ -28,8 +31,11 @@
     "HANModelSelection/MallowsOptimality.lean": 12,
     "HANModelSelection/NoncentralDensity.lean": 10,
     "HANModelSelection/Averaging.lean": 20,
-    "HANModelSelection/Exercises.lean": 14
+    "HANModelSelection/Exercises.lean": 14,
+    "HANModelSelection/Bock.lean": 18,
+    "HANModelSelection/PositivePart.lean": 9,
+    "HANModelSelection/Restrictions.lean": 11
   },
-  "scope": "Hansen, Econometrics (2022), Chapter 28 (Model Selection, Stein Shrinkage, and Model Averaging): selection criteria and their LR form, WMSE and linear shrinkage, KLIC and the exact AIC results, Mallows and cross-validation, consistent selection, the FIC, the James-Stein estimator via Stein's lemma, the noncentral chi-square density recursion and series, model averaging weights and criteria, and the analytic exercises",
+  "scope": "Hansen, Econometrics (2022), Chapter 28 (Model Selection, Stein Shrinkage, and Model Averaging): selection criteria and their LR form, WMSE and linear shrinkage, KLIC and the exact AIC results, Mallows and cross-validation, consistent selection, the FIC, the James-Stein estimator via Stein's lemma, the noncentral chi-square density recursion and series, Bock's identities and the MSE of post-model-selection estimators, the positive-part and restricted James-Stein estimators, model averaging weights and criteria, and the analytic exercises",
   "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 28, pp. 870-921"
 }

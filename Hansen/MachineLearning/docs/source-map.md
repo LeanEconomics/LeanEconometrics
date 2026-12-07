@@ -120,7 +120,7 @@ bound, `mgf_gaussianReal`, `gaussianReal_map_const_mul`, `variance_id_gaussianRe
 | pp. 939–940 | growth and pruning algorithms; `C = Σê² + αN` | algorithms; `pruneCrit` (definition) |
 | p. 940 | honest trees | algorithm; not formalised |
 | p. 940 | bagging estimator | `bagEst` |
-| pp. 940–941 | `E[θ̂_pms] = θ(1 − F₃(c, θ²))` via (28.38) | not formalised: Bock's identity open in Hansen Ch 28 (corrections D6) |
+| pp. 940–941 | `E[θ̂_pms] = θ(1 − F₃(c, θ²))` via (28.38) | `bag_mean_pms` (`bagSel`, `bagSmooth`; from Hansen Ch 28 `eq_28_40`; no atoms `bag_nc_singleton`); the bagging estimator `θ̂_bag = g(θ̂)` under the parametric bootstrap: `bag_bagging` (corrections D6) |
 | p. 941, Figure 29.5 | bagging smooths; MSE comparison | figure / numerical; not formalised |
 | p. 942 | OOB: ≈63% in, ≈37% out | `bag_oob_count`, `bag_oob_tendsto`, `bag_oob_bounds` |
 | (29.18) | infinitesimal jackknife | `ijVar` (definition) |

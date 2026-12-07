@@ -27,8 +27,9 @@ Hansen's definition of the quantile on p. 792, Hansen's Definition 11.2 (the Wis
 zero mean), the scaling in Hansen's Theorem 11.12 (`T² ~ m(n − 1)/(n − m) F(m, n − m)`, not
 `m/((n − m)(n − 1)) F(m, n − m)`), and a slip in the proof of Theorem 11.11, as recorded in
 [corrections](docs/corrections.md). Hansen's Theorem 11.11 and Theorem 11.12 for `m > 1` are not
-formalised; the densities of `t` and `F` are not derived. The project depends on F1
-`MatrixAlgebra`. The library contains **251 theorems**.
+formalised; the densities of `t` and `F` are not derived (the noncentral chi-squared density
+(28.37) is). The project depends on F1
+`MatrixAlgebra`. The library contains **278 theorems**.
 
 * **Chi-squared laws** (Hansen §5.3, Ex 5.1; Hayashi §1.4): `χ²ₖ = Γ(k/2, 1/2)` (`chiSq`);
   uniqueness of laws from moment generating functions on an interval (`chisq_ext_of_mgf`); the
@@ -53,6 +54,13 @@ formalised; the densities of `t` and `F` are not derived. The project depends on
   (`nc_mean`), `X'Σ⁻¹X ~ χ²ₖ(μ'Σ⁻¹μ)` (`nc_quadForm_multivariateGaussian`), stochastic
   monotonicity in `λ` and monotone local power (`nc_mono`, `nc_power_mono`), noncentral `F`
   (`ncFDist`, `nc_hasLaw_ncFDist`).
+* **The noncentral chi-squared law as a Poisson mixture** (Hansen (28.37), Thm 28.16, §28.32,
+  pp. 918–919): the exponential tilt of `N(a, 1)` by `e^{tx²}` (`ncm_tilt`, `ncm_tilt_moments`),
+  the moment generating function `(1 − 2t)^{−k/2}e^{λt/(1 − 2t)}` (`ncm_mgf`, with
+  `ncm_pi_mgf`, `ncm_pi_coord`, `ncm_map_sumSq` for independent `N(θᵢ, 1)` coordinates),
+  `χ²ₖ(λ) = Σᵢ e^{−λ/2}(λ/2)ⁱ/i! χ²_{k+2i}` (`ncm_eq_mix`), the distribution function and
+  density series (`ncm_cdf`, `ncm_hasSum_apply`, `ncmDens`, `ncm_density`), Theorem 28.16 at
+  the level of laws (`ncm_withDensity_id`) and positivity on `(0, c)` (`ncm_Ioo_pos`).
 * **Quantile functions** (Hansen §§24.4, 24.12, Ex 5.8): `q_τ = inf {x : F x ≥ τ}` (`quantile`),
   the Galois connection (`quantile_le_iff`), monotonicity and left continuity (`quantile_mono`,
   `quantile_leftContinuous`), `F(q_τ) = τ` and uniqueness (`cdf_quantile_eq`,
@@ -117,6 +125,7 @@ All names are in the namespace `Econometrics.SamplingDistributions`.
 | [GaussianQuadratic](EMFSamplingDistributions/GaussianQuadratic.lean) | 20 | Gaussian vectors, affine maps, `Z'AZ`, Mahalanobis form, independence, Cochran (Hansen Thms 5.2, 5.3.2–5.3.5, Exs 5.2–5.3; Hayashi pp. 34–41) |
 | [StudentF](EMFSamplingDistributions/StudentF.lean) | 10 | `t` and `F` laws, symmetry, `t² ~ F(1, m)`, `1/F`, no atoms (Hansen Thm 5.3.7; Hayashi fn 15, Prop 1.4, RQ 1.4.5) |
 | [Noncentral](EMFSamplingDistributions/Noncentral.lean) | 15 | Noncentral `χ²` and `F`, rotation invariance, mean, Theorem 5.3.6, monotonicity in `λ` (Hansen Thm 5.3.6, §9.22, pp. 249–250) |
+| [NoncentralMixture](EMFSamplingDistributions/NoncentralMixture.lean) | 27 | Gaussian tilt, mgf of `χ²ₖ(λ)`, Poisson mixture, distribution function and density (28.37), Theorem 28.16 as laws (Hansen §28.32, pp. 918–919) |
 | [Quantile](EMFSamplingDistributions/Quantile.lean) | 17 | Quantile function, Galois connection, probability integral transform, critical values (Hansen §§24.4, 24.12, Ex 5.8) |
 | [CriticalValues](EMFSamplingDistributions/CriticalValues.lean) | 19 | Continuity, strict increase, quantiles and critical values of `χ²`, `t`, `F` (Hansen Thms 5.9–5.13, 9.11; Hayashi pp. 37, 42) |
 | [NormalCdf](EMFSamplingDistributions/NormalCdf.lean) | 32 | `φ`, `Φ`, their derivatives, symmetry and limits, partial moments, the inverse Mills ratios (Hansen §5.2, (25.17), (27.3); Hayashi p. 512) |
