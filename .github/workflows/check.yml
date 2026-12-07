@@ -48,6 +48,7 @@ jobs:
           - Hansen/RegressionDiscontinuity
           - Hansen/MEstimators
           - Hansen/NonlinearLeastSquares
+          - Hansen/QuantileRegression
     defaults:
       run:
         working-directory: ${{ matrix.project }}

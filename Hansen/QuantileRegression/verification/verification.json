@@ -1,0 +1,2244 @@
+{
+  "checked_at_utc": "2026-12-07T10:38:06.578904+00:00",
+  "theorems": 194,
+  "module_theorems": {
+    "HANQuantileRegression/CheckFunction.lean": 27,
+    "HANQuantileRegression/Population.lean": 36,
+    "HANQuantileRegression/Equivariance.lean": 12,
+    "HANQuantileRegression/Conditional.lean": 20,
+    "HANQuantileRegression/Causal.lean": 9,
+    "HANQuantileRegression/Covariance.lean": 19,
+    "HANQuantileRegression/Identification.lean": 11,
+    "HANQuantileRegression/Consistency.lean": 7,
+    "HANQuantileRegression/NormalityLemmas.lean": 8,
+    "HANQuantileRegression/Normality.lean": 16,
+    "HANQuantileRegression/Instances.lean": 20,
+    "HANQuantileRegression/Exercises.lean": 9
+  },
+  "audited_declarations": 219,
+  "declarations": [
+    {
+      "name": "Hansen.QuantileRegression.sgnH",
+      "kind": "def",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.psiTau",
+      "kind": "def",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.sgnH_eq",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.hasDerivAt_abs_sgn",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.checkFn_eq_mul_psi",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.eq_24_10",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.checkFn_half",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.psiTau_of_neg",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.psiTau_of_nonneg",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.psiTau_abs_le",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.psiTau_half",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.hasDerivAt_checkFn",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.continuous_checkFn",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.abs_checkFn_le",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.checkFn_le_abs",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.checkFn_lipschitz",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.checkFn_subgrad",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.checkFn_subgrad'",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.check_tilt_iff",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.check_tilt_printed_false",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qrCrit",
+      "kind": "def",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.ladCrit",
+      "kind": "def",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.ladCrit_eq",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qrCrit_convex",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qrCrit_continuous",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qrCrit_argmin_convex",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qrCrit_affine_of_sign",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.lad_nonunique",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qr_lp_le",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qr_lp_attained",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.eq_24_17",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/CheckFunction.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.psiTau_sub_eq",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_integrable_psi",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_integral_psi",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_integral_psi'",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_integral_sgn",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_integral_sgn_noatom",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_integrable_check",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_bound_left",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_bound_right",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_isMinOn_of_le",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_Iio_le_of_forall",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_le_Iic_of_forall",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_le_of_isMinOn",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_isMinOn_iff",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.quantile_bracket",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.quantile_isMinOn",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.quantile_Iio_eq",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_eq_24_11",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_2_unique",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.cdf_continuousAt_of_noatom",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_hasDerivAt",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_hasDerivAt_neg_psi",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_deriv_printed_false",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_abs_eq",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_hasDerivAt_abs",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.pop_deriv_abs_printed_false",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_2_eq_24_11",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_2_eq_24_12",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_1_eq_24_2",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_1_eq_24_3",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_1_unique",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.flatLaw",
+      "kind": "def",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.flatLaw_isProb",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.flatLaw_noatom",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.flatLaw_integrable",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.flatLaw_cdf",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_1_unique_printed_false",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Population.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.quantile_map_galois",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Equivariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.quantile_map_eq",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Equivariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.quantile_map_eq_of_continuous",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Equivariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.quantile_mono_tau",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Equivariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.unifIcc_isProb",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Equivariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.equivariance_printed_false",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Equivariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.quantile_location",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Equivariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.quantiles_parallel",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Equivariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.quantile_gaussian",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Equivariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.quantile_random_coef",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Equivariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.random_coef_hyperbola",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Equivariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.random_coef_not_parabolic",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Equivariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.condQuantile",
+      "kind": "def",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.measurable_condQuantile",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.def_24_2",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.condQuantile_mono",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.condQuantile_comp",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.measurable_psiTau",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.measurable_sgnH",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.abs_sgnH_le",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_2_eq_24_13",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_1_eq_24_4",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.condDistrib_integrable_id",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.cond_check_condExp",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_2_eq_24_14",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_1_eq_24_5",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.integrable_check_lin",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.check_lin_eq_iterated",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_2_eq_24_15",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_1_eq_24_6",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.eq_24_16_foc",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.eq_24_8",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.eq_24_16_foc_needs_noatom",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Conditional.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.condDistrib_comp_dep",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Causal.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.causal_core",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Causal.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_5_qreg",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Causal.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_5_qte",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Causal.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_5",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Causal.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_5_ae",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Causal.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.exercise_24_12",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Causal.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.random_coef_repr",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Causal.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.random_coef_repr_linear",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Causal.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.omegaTau",
+      "kind": "def",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qMat",
+      "kind": "def",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qTau",
+      "kind": "def",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.vTau",
+      "kind": "def",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.psiTau_sq",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.psi_sq_integral",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.psi_sq_cond",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.exercise_24_11",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.eq_24_19",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.eq_24_19_posDef",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qTau_quadForm",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qTau_posDef_of_set",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.vTau_correct",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.vTau_indep",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.vTau_indep_sigma",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qHat",
+      "kind": "def",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qHatTau",
+      "kind": "def",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.omegaHat",
+      "kind": "def",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.omegaHatPrinted",
+      "kind": "def",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.omegaHat_printed_eq",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.omegaHat_printed_false",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.psd_vecMulVec_self",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.omegaHat_posSemidef",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qHatTau_posSemidef",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qHat_tau_scalar",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.omegaHatCluster",
+      "kind": "def",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.omegaHatCluster_posSemidef",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.omegaHatCluster_singletons",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Covariance.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.knightR",
+      "kind": "def",
+      "module": "HANQuantileRegression/Identification.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.knightR_nonneg",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Identification.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.knightR_le",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Identification.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.measurable_knightR",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Identification.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.abs_knightR_le",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Identification.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.knightR_integral",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Identification.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.knightR_integral_ge",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Identification.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.cond_iterated",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Identification.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.noatom_resid",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Identification.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.beta_tau_unique",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Identification.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.eq_24_22_bound",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Identification.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.eq_24_22_printed_false",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Identification.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qrRho",
+      "kind": "def",
+      "module": "HANQuantileRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.mObjective_qrRho",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.continuous_qrRho",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.measurable_qrRho",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.qrRho_dominated",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.mObjective_qrRho_convex",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_3",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_3_convex",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.dot_mulVec_symm",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/NormalityLemmas.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.quad_lower_bound",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/NormalityLemmas.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.quad_expand",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/NormalityLemmas.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.argmin_close",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/NormalityLemmas.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.knightR_convex",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/NormalityLemmas.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.knightR_integral_le",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/NormalityLemmas.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.knightR_integral_tendsto",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/NormalityLemmas.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.knightR_integral_seq",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/NormalityLemmas.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.knightSum",
+      "kind": "def",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.scoreVec",
+      "kind": "def",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.knightSum_convex",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.measurable_knight_term",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.abs_knight_term_le",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.noatom_of_lipschitz",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.memLp_dot",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.knight_mean_tendsto",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.knight_sq_tendsto",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.knightSum_tendsto",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.wnVec",
+      "kind": "def",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.knightSum_identity",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.knightSum_isMinOn",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.measurable_scoreVec",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.wn_clt",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.norm_ofLp_le",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.lipschitz_toLp",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_4_bahadur",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_4",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instU",
+      "kind": "abbrev",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instP",
+      "kind": "def",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instClamp",
+      "kind": "def",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instW",
+      "kind": "def",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.inst\u03b2",
+      "kind": "def",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instP_isProb",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.measurable_instClamp",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instClamp_mem",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instW_randomSample",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instY_law",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instCondDistrib",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instCdf_eq",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instCdf_lipschitz",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instCdf_deriv",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instMin",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instQ",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instHyps",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instMoments",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.beta_tau_unique_instance",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instB_compact",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instClamp_dist",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instGlobal",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.instEstimator",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_3_instance",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.theorem_24_4_instance",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Instances.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.exercise_24_3",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.exercise_24_3_atoms",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.exercise_24_4_a",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.exercise_24_4_b_ols",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.exercise_24_4_b_lad",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.exercise_24_4_c",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.exercise_24_5",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.exercise_24_8",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.QuantileRegression.exercise_24_9",
+      "kind": "theorem",
+      "module": "HANQuantileRegression/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.QuantileRegression.sgnH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.psiTau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.sgnH_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.hasDerivAt_abs_sgn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.checkFn_eq_mul_psi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.eq_24_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.checkFn_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.psiTau_of_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.psiTau_of_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.psiTau_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.psiTau_half": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.hasDerivAt_checkFn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.continuous_checkFn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.abs_checkFn_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.checkFn_le_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.checkFn_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.checkFn_subgrad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.checkFn_subgrad'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.check_tilt_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.check_tilt_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qrCrit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.ladCrit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.ladCrit_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qrCrit_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qrCrit_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qrCrit_argmin_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qrCrit_affine_of_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.lad_nonunique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qr_lp_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qr_lp_attained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.eq_24_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.psiTau_sub_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_integrable_psi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_integral_psi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_integral_psi'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_integral_sgn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_integral_sgn_noatom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_integrable_check": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_bound_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_bound_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_isMinOn_of_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_Iio_le_of_forall": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_le_Iic_of_forall": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_le_of_isMinOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_isMinOn_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.quantile_bracket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.quantile_isMinOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.quantile_Iio_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_eq_24_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_2_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.cdf_continuousAt_of_noatom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_hasDerivAt_neg_psi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_deriv_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_abs_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_hasDerivAt_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.pop_deriv_abs_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_2_eq_24_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_2_eq_24_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_1_eq_24_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_1_eq_24_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_1_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.flatLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.flatLaw_isProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.flatLaw_noatom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.flatLaw_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.flatLaw_cdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_1_unique_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.quantile_map_galois": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.quantile_map_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.quantile_map_eq_of_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.quantile_mono_tau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.unifIcc_isProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.equivariance_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.quantile_location": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.quantiles_parallel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.quantile_gaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.quantile_random_coef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.random_coef_hyperbola": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.random_coef_not_parabolic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.condQuantile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.measurable_condQuantile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.def_24_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.condQuantile_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.condQuantile_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.measurable_psiTau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.measurable_sgnH": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.abs_sgnH_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_2_eq_24_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_1_eq_24_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.condDistrib_integrable_id": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.cond_check_condExp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_2_eq_24_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_1_eq_24_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.integrable_check_lin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.check_lin_eq_iterated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_2_eq_24_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_1_eq_24_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.eq_24_16_foc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.eq_24_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.eq_24_16_foc_needs_noatom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.condDistrib_comp_dep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.causal_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_5_qreg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_5_qte": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_5_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.exercise_24_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.random_coef_repr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.random_coef_repr_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.omegaTau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qTau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.vTau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.psiTau_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.psi_sq_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.psi_sq_cond": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.exercise_24_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.eq_24_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.eq_24_19_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qTau_quadForm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qTau_posDef_of_set": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.vTau_correct": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.vTau_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.vTau_indep_sigma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qHatTau": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.omegaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.omegaHatPrinted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.omegaHat_printed_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.omegaHat_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.psd_vecMulVec_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.omegaHat_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qHatTau_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qHat_tau_scalar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.omegaHatCluster": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.omegaHatCluster_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.omegaHatCluster_singletons": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.knightR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.knightR_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.knightR_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.measurable_knightR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.abs_knightR_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.knightR_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.knightR_integral_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.cond_iterated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.noatom_resid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.beta_tau_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.eq_24_22_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.eq_24_22_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qrRho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.mObjective_qrRho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.continuous_qrRho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.measurable_qrRho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.qrRho_dominated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.mObjective_qrRho_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_3_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.dot_mulVec_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.quad_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.quad_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.argmin_close": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.knightR_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.knightR_integral_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.knightR_integral_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.knightR_integral_seq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.knightSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.scoreVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.knightSum_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.measurable_knight_term": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.abs_knight_term_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.noatom_of_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.memLp_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.knight_mean_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.knight_sq_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.knightSum_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.wnVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.knightSum_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.knightSum_isMinOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.measurable_scoreVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.wn_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.norm_ofLp_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.lipschitz_toLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_4_bahadur": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instU": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instClamp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.inst\u03b2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instP_isProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.measurable_instClamp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instClamp_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instW_randomSample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instY_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instCondDistrib": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instCdf_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instCdf_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instCdf_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instMin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instQ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instHyps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instMoments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.beta_tau_unique_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instB_compact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instClamp_dist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instGlobal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.instEstimator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_3_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.theorem_24_4_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.exercise_24_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.exercise_24_3_atoms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.exercise_24_4_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.exercise_24_4_b_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.exercise_24_4_b_lad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.exercise_24_4_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.exercise_24_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.exercise_24_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.QuantileRegression.exercise_24_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANQuantileRegression/CheckFunction.lean": "0e4ef388f93e2a796a60489af12dc7b470322c176d412d04a0de3fa8ce9b4648",
+    "HANQuantileRegression/Population.lean": "218bd099c2224fb45ed011d83ea9d3b440241b4288aad0fa711d6b16befa54fe",
+    "HANQuantileRegression/Equivariance.lean": "1fb31b993f88b4abdde4096803b4fed4cedf88154c4f2a71e085f0ca0afb39d9",
+    "HANQuantileRegression/Conditional.lean": "613ed0bd4b495bec159bc651fc1b0d1b88fe420a3379cbe5ea5d90e0f27fbc32",
+    "HANQuantileRegression/Causal.lean": "a5f87537ca163f61a66d97eed932590370cad56d136de5f7647a988803da6952",
+    "HANQuantileRegression/Covariance.lean": "2206c64cd39c3214669052b184f0120988a533bb826c59f3e53081cbb530e7b5",
+    "HANQuantileRegression/Identification.lean": "ecc915ae40daa0ceeeade1f32442dad5eb7007f09b77c84114a2cc79a668eb6d",
+    "HANQuantileRegression/Consistency.lean": "92b0b87e1e6b676c1b9193182d52bc28c91158a0741dbdfcd142c0d31faa97a2",
+    "HANQuantileRegression/NormalityLemmas.lean": "1f260f53bd85fed7e42cd3066543f53ed667b7ecc03696358dd4eb95c15d0524",
+    "HANQuantileRegression/Normality.lean": "7da2f11aff2bfdd5c932089b9518db1eeff408d2a96fb2f74e46eae606384c2d",
+    "HANQuantileRegression/Instances.lean": "a616765c78d3503cef1457b073c919c757d9c17ea7a76280026c43af2d136b81",
+    "HANQuantileRegression/Exercises.lean": "e2ea65e4736e622a30449d03b241b8c19f816fc47296039f0d0ea19fdf560a82",
+    "HANQuantileRegression.lean": "2d35ffe9a32e567b49a15ee556388be670e2c3bc6f3f5057e6f05e773f25c492",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "8653eb53c6d6d2498e4aff48a0952b4fc41d9673d006be0b4f10c6d22f74f2a3",
+    "lake-manifest.json": "238b6f7c0565eefa52ed7da56d085ee4ddb11bc3588aebde4bc48670459c3a08",
+    "proof-manifest.json": "d9918749dc4717c0abc7b6c262afe696cbff2d51ceb220a76e5a18b227abfe0e",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "94e6443cac6cc49872b04b3647cfbe47af0ddd42bd83ab75f2fe6b66f84d836a",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hansen Chapter 24 (Quantile Regression): the check function and sample criteria (convexity, facets, LP form, exact first-order condition), Theorems 24.1-24.2 with the minimiser characterisation, corrected derivative sign and corrected uniqueness, conditional quantiles via regular conditional distributions ((24.4)-(24.6), (24.13)-(24.16), (24.8)), equivariance (left-continuous transformations), quantile shapes, quantile causal effects (Theorem 24.5 with Assumption 24.1.4 used explicitly) and the random-coefficient representation, covariance matrices and estimators (corrected Omega-hat), identification of the best linear quantile predictor, Theorem 24.3 (compact and convexity routes), Theorem 24.4 by the convexity lemma (Bahadur representation and asymptotic normality), and the analytic exercises; CLAD/censored quantile regression deferred.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 24"
+}

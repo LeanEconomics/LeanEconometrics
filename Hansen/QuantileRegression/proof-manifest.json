@@ -1,0 +1,33 @@
+{
+  "library": "HANQuantileRegression",
+  "modules": [
+    "HANQuantileRegression/CheckFunction.lean",
+    "HANQuantileRegression/Population.lean",
+    "HANQuantileRegression/Equivariance.lean",
+    "HANQuantileRegression/Conditional.lean",
+    "HANQuantileRegression/Causal.lean",
+    "HANQuantileRegression/Covariance.lean",
+    "HANQuantileRegression/Identification.lean",
+    "HANQuantileRegression/Consistency.lean",
+    "HANQuantileRegression/NormalityLemmas.lean",
+    "HANQuantileRegression/Normality.lean",
+    "HANQuantileRegression/Instances.lean",
+    "HANQuantileRegression/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANQuantileRegression/CheckFunction.lean": 27,
+    "HANQuantileRegression/Population.lean": 36,
+    "HANQuantileRegression/Equivariance.lean": 12,
+    "HANQuantileRegression/Conditional.lean": 20,
+    "HANQuantileRegression/Causal.lean": 9,
+    "HANQuantileRegression/Covariance.lean": 19,
+    "HANQuantileRegression/Identification.lean": 11,
+    "HANQuantileRegression/Consistency.lean": 7,
+    "HANQuantileRegression/NormalityLemmas.lean": 8,
+    "HANQuantileRegression/Normality.lean": 16,
+    "HANQuantileRegression/Instances.lean": 20,
+    "HANQuantileRegression/Exercises.lean": 9
+  },
+  "scope": "Hansen Chapter 24 (Quantile Regression): the check function and sample criteria (convexity, facets, LP form, exact first-order condition), Theorems 24.1-24.2 with the minimiser characterisation, corrected derivative sign and corrected uniqueness, conditional quantiles via regular conditional distributions ((24.4)-(24.6), (24.13)-(24.16), (24.8)), equivariance (left-continuous transformations), quantile shapes, quantile causal effects (Theorem 24.5 with Assumption 24.1.4 used explicitly) and the random-coefficient representation, covariance matrices and estimators (corrected Omega-hat), identification of the best linear quantile predictor, Theorem 24.3 (compact and convexity routes), Theorem 24.4 by the convexity lemma (Bahadur representation and asymptotic normality), and the analytic exercises; CLAD/censored quantile regression deferred.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 24"
+}
