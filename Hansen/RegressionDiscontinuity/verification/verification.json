@@ -1,0 +1,1214 @@
+{
+  "checked_at_utc": "2026-12-07T08:38:11.664082+00:00",
+  "theorems": 86,
+  "module_theorems": {
+    "HANRegressionDiscontinuity/Sharp.lean": 18,
+    "HANRegressionDiscontinuity/Fuzzy.lean": 10,
+    "HANRegressionDiscontinuity/Estimation.lean": 25,
+    "HANRegressionDiscontinuity/SimpleEstimator.lean": 5,
+    "HANRegressionDiscontinuity/FuzzyEstimation.lean": 9,
+    "HANRegressionDiscontinuity/Bandwidth.lean": 15,
+    "HANRegressionDiscontinuity/Exercises.lean": 4
+  },
+  "audited_declarations": 117,
+  "declarations": [
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdCondMean",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdCATE",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdSharpY",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdSharpCEF",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.sharp_obs_eq",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.eq_21_1",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_cate_eq",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.sharp_cef_right",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.sharp_cef_left",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.sharp_tendsto_right",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.sharp_tendsto_left",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.theorem_21_1",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.sharpInstLaw",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.sharp_gauss_integrable",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.sharp_inst_m0",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.sharp_inst_m1",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.theorem_21_1_instance",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.sharp_printed_x_ge_zero_false",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_cef_eq_kernel",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_compProd_law",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.sharp_cef",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdCovCEF",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.eq_21_7_cef",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_covariates",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Sharp.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdFuzzyY",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Fuzzy.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdFuzzyCEF",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Fuzzy.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.fuzzy_obs_eq",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Fuzzy.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_prop_eq_prob",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Fuzzy.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.fuzzy_cef_eq",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Fuzzy.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.theorem_21_2",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Fuzzy.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.fuzzy_theta_eq_zero_iff",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Fuzzy.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.fuzzyInstLaw",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Fuzzy.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.fuzzy_inst_integral",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Fuzzy.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.fuzzy_inst_isProb",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Fuzzy.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.fuzzy_inst_facts",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Fuzzy.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.theorem_21_2_instance",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Fuzzy.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.theorem_21_2_printed_false",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Fuzzy.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdW0",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdW1",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdCoef0",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdCoef1",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdMhat",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdEst",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_coef0_min",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_coef1_min",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_wls_congr",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_coef0_congr",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_coef1_congr",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_gram_apply",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_wls_continuousAt",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.eq_21_2",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_wls_line",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_est_line",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_est_eq_sum",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_cond_mean",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_est_unbiased",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_wlsMat_apply",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_wlsMat_disjoint",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_sandwich_apply",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_cond_var",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdVhat",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdVarHat",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_varHat_sandwich",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_varHat_eq_sum",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_varHat_nonneg",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_wlsMat_row_sum",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_varHat_printed_false",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_design_instance",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_wls_smul",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_est_rescale",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Estimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rectU",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/SimpleEstimator.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdSimpleDesign",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/SimpleEstimator.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdWin",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/SimpleEstimator.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.simpleTL",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/SimpleEstimator.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.simpleTR",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/SimpleEstimator.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.simple_rectU_eq",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/SimpleEstimator.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.simple_wssr_split",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/SimpleEstimator.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.simple_gram_isUnit",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/SimpleEstimator.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.exercise_21_4",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/SimpleEstimator.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.simple_se_eq",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/SimpleEstimator.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.frdEst",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/FuzzyEstimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_est_linear",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/FuzzyEstimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.frd_sharp",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/FuzzyEstimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.frd_linearize",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/FuzzyEstimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.frd_wald_eq_iv",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/FuzzyEstimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.frd_tendstoInDistribution",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/FuzzyEstimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.frd_limit_gaussian",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/FuzzyEstimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.frdAvar",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/FuzzyEstimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.frd_avar_eq",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/FuzzyEstimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.frd_se_printed_iff",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/FuzzyEstimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.frd_se_printed_false",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/FuzzyEstimation.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdBias",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdAvar",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_avar_nonneg",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_bias_common_zero",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_bias_different_bw",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.triU",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_est_congr_kernel",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.tri_eq_rescale",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_est_tri",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_est_rect",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_bandwidth_numbers",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rd_window_printed_false",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.eq_21_3",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rotPoly",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rot_hasDerivAt_poly",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rot_second_deriv",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rot_const_rect",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rot_const_tri",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rot_const_printed",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Bandwidth.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdSharpCEFle",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Exercises.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.exercise_21_1",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Exercises.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdEstLe",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Exercises.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.exercise_21_1_est",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Exercises.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.rdTwoCEF",
+      "kind": "def",
+      "module": "HANRegressionDiscontinuity/Exercises.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.exercise_21_2",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Exercises.lean"
+    },
+    {
+      "name": "Hansen.RegressionDiscontinuity.exercise_21_3",
+      "kind": "theorem",
+      "module": "HANRegressionDiscontinuity/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.RegressionDiscontinuity.rdCondMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdCATE": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdSharpY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdSharpCEF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.sharp_obs_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.eq_21_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_cate_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.sharp_cef_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.sharp_cef_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.sharp_tendsto_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.sharp_tendsto_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.theorem_21_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.sharpInstLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.sharp_gauss_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.sharp_inst_m0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.sharp_inst_m1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.theorem_21_1_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.sharp_printed_x_ge_zero_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_cef_eq_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_compProd_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.sharp_cef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdCovCEF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.eq_21_7_cef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_covariates": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdFuzzyY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdFuzzyCEF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.fuzzy_obs_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_prop_eq_prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.fuzzy_cef_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.theorem_21_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.fuzzy_theta_eq_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.fuzzyInstLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.fuzzy_inst_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.fuzzy_inst_isProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.fuzzy_inst_facts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.theorem_21_2_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.theorem_21_2_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdW0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdW1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdCoef0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdCoef1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdMhat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdEst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_coef0_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_coef1_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_wls_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_coef0_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_coef1_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_gram_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_wls_continuousAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.eq_21_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_wls_line": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_est_line": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_est_eq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_cond_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_est_unbiased": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_wlsMat_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_wlsMat_disjoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_sandwich_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_cond_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdVhat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdVarHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_varHat_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_varHat_eq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_varHat_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_wlsMat_row_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_varHat_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_design_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_wls_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_est_rescale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rectU": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdSimpleDesign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdWin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.simpleTL": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.simpleTR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.simple_rectU_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.simple_wssr_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.simple_gram_isUnit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.exercise_21_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.simple_se_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.frdEst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_est_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.frd_sharp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.frd_linearize": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.frd_wald_eq_iv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.frd_tendstoInDistribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.frd_limit_gaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.frdAvar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.frd_avar_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.frd_se_printed_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.frd_se_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdBias": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdAvar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_avar_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_bias_common_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_bias_different_bw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.triU": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_est_congr_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.tri_eq_rescale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_est_tri": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_est_rect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_bandwidth_numbers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rd_window_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.eq_21_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rotPoly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rot_hasDerivAt_poly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rot_second_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rot_const_rect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rot_const_tri": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rot_const_printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdSharpCEFle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.exercise_21_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdEstLe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.exercise_21_1_est": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.rdTwoCEF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.exercise_21_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RegressionDiscontinuity.exercise_21_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANRegressionDiscontinuity/Sharp.lean": "c7eb4ea6eeb92adc8da5dea710496474de709e6fba7b68b85924aa87e35a694a",
+    "HANRegressionDiscontinuity/Fuzzy.lean": "458a357cce5f88f3c32102e4e2d0a1ec2505c25c71adca92dca39933472fa21f",
+    "HANRegressionDiscontinuity/Estimation.lean": "0bb3c3799f0fbb7aba9ad2f2cd9d4b3587fd6694556c8bea82ba8d1ae88479d6",
+    "HANRegressionDiscontinuity/SimpleEstimator.lean": "418a06a91806fb8721890c69a007708aa2cac837d9e4198106bfc53eadf17e32",
+    "HANRegressionDiscontinuity/FuzzyEstimation.lean": "c76b4c5cba8d7b7c8d45f4ebda67883d522631f287a34f76b03f406a975cf6b3",
+    "HANRegressionDiscontinuity/Bandwidth.lean": "a980b0a78811d083ba2241dd11363899f50862a11b40d730fe76ff91e2ff5a19",
+    "HANRegressionDiscontinuity/Exercises.lean": "6e64c5df0c3058663164e3ec0b036fc8de8e880737760c58aa6b0f2d18a12ca8",
+    "HANRegressionDiscontinuity.lean": "751c3259fd58cad4bb7fa03424a6d929432f379c13eae659cf090b6770825b27",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "03ff816e8604a2799a1946b957b1361bd1620c9e0d50b2226257e5775d732cad",
+    "lake-manifest.json": "ffeee151fb9ec0b01be7c7d0034a12fb1ad0ce18a28a602158ba3f0f79a87bfb",
+    "proof-manifest.json": "79d35d46e989361da2cbcc485a3337eb3ab27f51b86a05b617860cc465e29426",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "1535ffb9183add7818ddd0c3dfc23c1d5f2b42ec091f0f9fb1eb00199bf713b1",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Chapter 21 (Regression Discontinuity) of Hansen, Econometrics (2022): sharp and fuzzy RD identification in a conditional-law framework, one-sided local linear estimation and its finite-sample properties, the window regression, FRD estimation and its Slutsky asymptotics, bandwidth constants and the analytic exercises",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 21"
+}

@@ -1,0 +1,23 @@
+{
+  "library": "HANRegressionDiscontinuity",
+  "modules": [
+    "HANRegressionDiscontinuity/Sharp.lean",
+    "HANRegressionDiscontinuity/Fuzzy.lean",
+    "HANRegressionDiscontinuity/Estimation.lean",
+    "HANRegressionDiscontinuity/SimpleEstimator.lean",
+    "HANRegressionDiscontinuity/FuzzyEstimation.lean",
+    "HANRegressionDiscontinuity/Bandwidth.lean",
+    "HANRegressionDiscontinuity/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANRegressionDiscontinuity/Sharp.lean": 18,
+    "HANRegressionDiscontinuity/Fuzzy.lean": 10,
+    "HANRegressionDiscontinuity/Estimation.lean": 25,
+    "HANRegressionDiscontinuity/SimpleEstimator.lean": 5,
+    "HANRegressionDiscontinuity/FuzzyEstimation.lean": 9,
+    "HANRegressionDiscontinuity/Bandwidth.lean": 15,
+    "HANRegressionDiscontinuity/Exercises.lean": 4
+  },
+  "scope": "Chapter 21 (Regression Discontinuity) of Hansen, Econometrics (2022): sharp and fuzzy RD identification in a conditional-law framework, one-sided local linear estimation and its finite-sample properties, the window regression, FRD estimation and its Slutsky asymptotics, bandwidth constants and the analytic exercises",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 21"
+}
