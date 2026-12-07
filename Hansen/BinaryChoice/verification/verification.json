@@ -1,0 +1,2090 @@
+{
+  "checked_at_utc": "2026-12-07T11:22:43.530756+00:00",
+  "theorems": 178,
+  "module_theorems": {
+    "HANBinaryChoice/Models.lean": 20,
+    "HANBinaryChoice/Likelihood.lean": 27,
+    "HANBinaryChoice/PseudoTrue.lean": 15,
+    "HANBinaryChoice/Consistency.lean": 20,
+    "HANBinaryChoice/Variance.lean": 21,
+    "HANBinaryChoice/Normality.lean": 24,
+    "HANBinaryChoice/MarginalEffects.lean": 7,
+    "HANBinaryChoice/IVProbit.lean": 11,
+    "HANBinaryChoice/Panel.lean": 12,
+    "HANBinaryChoice/Exercises.lean": 21
+  },
+  "audited_declarations": 204,
+  "declarations": [
+    {
+      "name": "Hansen.BinaryChoice.models_binary_sq",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.models_binary_memLp",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_1",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_2",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.models_lpm_marginal",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.models_lpm_unbounded",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.models_index_marginal",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.models_index_bounds",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.models_symm",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.models_logit_def",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.latent_index",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.latent_response",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.latent_scale",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.latent_scale_not_identified",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.latent_identified",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_4",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_4_not_identified",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.latent_normal_wlog",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.latent_logistic_scale",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.latent_normal_instance",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Models.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.zOf",
+      "kind": "def",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.linkDensity",
+      "kind": "def",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.logLik",
+      "kind": "def",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_zOf_dot",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_zOf_mul",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_zOf_sq",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_5",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_logLik_eq",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_logit_density",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_probit_density",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_logitM_eq",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_probitM_eq",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.hLogit",
+      "kind": "def",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.HLogit",
+      "kind": "def",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.HProbit",
+      "kind": "def",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_logit_h",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_probit_h",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_logconcave_cdf",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_normal_logconcave",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_footnote_4",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_footnote_4_printed_false",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_probit_logconcave",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_6",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_score_apply",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_7",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_hessian_quad",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_logG_concave",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_logG_strictConcave",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_logLik_concave",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_logLik_mid",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_mle_unique",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_logit_concave",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.lik_probit_concave",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Likelihood.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.popLik",
+      "kind": "def",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.qMat",
+      "kind": "def",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.pt_link_measurable",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.pt_link_density",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.pt_log_link",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_8",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_8_logit",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_8_probit",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.pt_concave",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.pt_Q_quad",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.pt_ident_of_Q",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_9",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_9_Q",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.pt_HLogit_neg",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_10",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_11",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.pt_HProbit_not_symm",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/PseudoTrue.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.asy_abs_dot_le",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.asy_abs_zOf_dot",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.asy_min_of_max",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.asy_logitM_continuous",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.asy_probitM_continuous",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.asy_logit_strictConcave",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.proof_25_1_bound",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.asy_logit_integrable",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.theorem_25_1_ident",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.theorem_25_1",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_17",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.proof_25_2_bound",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.theorem_25_2_ident",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.theorem_25_2",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.asyP",
+      "kind": "abbrev",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.asyW",
+      "kind": "def",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.asy_randomSample",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.asy_coin_cond",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.asy_coin_Q",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.asy_coin_estimator",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.theorem_25_1_instance",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.theorem_25_2_instance",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Consistency.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.omegaMat",
+      "kind": "def",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_14",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_14_logit",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_14_probit",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_12",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_13",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.var_probScore_eq",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.var_probHess_eq",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_15",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.var_logit_correct_spec",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.var_sandwich_eq",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.qHat",
+      "kind": "def",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.omegaHat",
+      "kind": "def",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.vHat",
+      "kind": "def",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.var_qHat_logit",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.var_omegaHat_logit",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.var_qHat_probit",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.var_qHat0_probit",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.var_hat_quad",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.var_qHat_psd",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.var_omegaHat_psd",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.proof_25_3_bound",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.proof_25_4_bound",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.proof_25_4_moment",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.proof_25_4_printed_false",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Variance.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_logitL_eq_sum",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_logitL_continuous",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_logitL_le",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_zOf_dot_measurable",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_ball_le",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_HLogit_continuous",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_HProbit_continuous",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_logit_negjac",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_logit_score_mul",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_logit_score_z",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_logitDm_aesm",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.theorem_25_3",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.probDm",
+      "kind": "def",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.probD2",
+      "kind": "def",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_prob_hasFDerivAt",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_prob_score",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_prob_hasFDerivAt2",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_prob_negjac",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_prob_score_mul",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_probScore_abs_le",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.norm_probScore_measurable",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.theorem_25_4",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_8_logit",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_8_probit",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.theorem_25_3_instance",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.theorem_25_4_instance",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Normality.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.me_delta_eq",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/MarginalEffects.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.me_ame",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/MarginalEffects.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.me_ame_hat",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/MarginalEffects.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.me_poly",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/MarginalEffects.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.meCoord",
+      "kind": "def",
+      "module": "HANBinaryChoice/MarginalEffects.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.meDeriv",
+      "kind": "def",
+      "module": "HANBinaryChoice/MarginalEffects.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.me_jacobian",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/MarginalEffects.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.me_consistent",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/MarginalEffects.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.meD",
+      "kind": "def",
+      "module": "HANBinaryChoice/MarginalEffects.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.me_delta",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/MarginalEffects.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.ivp_decomp",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/IVProbit.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.ivMu",
+      "kind": "def",
+      "module": "HANBinaryChoice/IVProbit.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.eq_25_16",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/IVProbit.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.ivp_condDistrib",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/IVProbit.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.ivp_gauss_pos",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/IVProbit.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.ivp_prob",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/IVProbit.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.ivp_density",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/IVProbit.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.ivp_loglik",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/IVProbit.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.ivIndex",
+      "kind": "def",
+      "module": "HANBinaryChoice/IVProbit.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.ivp_not_identified",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/IVProbit.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.ivp_sigma_eps",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/IVProbit.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.ivp_ratio_inj",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/IVProbit.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.ivp_identified",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/IVProbit.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.chamP",
+      "kind": "def",
+      "module": "HANBinaryChoice/Panel.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.chamJoint",
+      "kind": "def",
+      "module": "HANBinaryChoice/Panel.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.chamCond",
+      "kind": "def",
+      "module": "HANBinaryChoice/Panel.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.panel_chamP_pos",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Panel.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.panel_choice",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Panel.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.panel_odds_ratio",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Panel.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.panel_filter_one",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Panel.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.panel_cond_one",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Panel.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.panel_cond_zero",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Panel.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.panel_cond_zero_printed_false",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Panel.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.panel_cond_two",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Panel.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.panel_loglik_term",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Panel.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.panel_loglik",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Panel.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.panel_time_invariant",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Panel.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.panel_diff_not_free",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Panel.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exFlip",
+      "kind": "def",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_1",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exScale",
+      "kind": "def",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_2",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_2_thousand",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_3",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_4",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_5",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_6",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_7_a",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_7_b",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_7_c",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.ex_foc",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_9",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_10",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_11",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_12",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_13",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_14_a",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_14_b",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_14_c",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_14_d",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.BinaryChoice.exercise_25_14_printed_false",
+      "kind": "theorem",
+      "module": "HANBinaryChoice/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.BinaryChoice.models_binary_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.models_binary_memLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.models_lpm_marginal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.models_lpm_unbounded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.models_index_marginal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.models_index_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.models_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.models_logit_def": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.latent_index": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.latent_response": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.latent_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.latent_scale_not_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.latent_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_4_not_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.latent_normal_wlog": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.latent_logistic_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.latent_normal_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.zOf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.linkDensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.logLik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_zOf_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_zOf_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_zOf_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_logLik_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_logit_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_probit_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_logitM_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_probitM_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.hLogit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.HLogit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.HProbit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_logit_h": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_probit_h": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_logconcave_cdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_normal_logconcave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_footnote_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_footnote_4_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_probit_logconcave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_score_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_hessian_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_logG_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_logG_strictConcave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_logLik_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_logLik_mid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_mle_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_logit_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.lik_probit_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.popLik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.qMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.pt_link_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.pt_link_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.pt_log_link": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_8_logit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_8_probit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.pt_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.pt_Q_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.pt_ident_of_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_9_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.pt_HLogit_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.pt_HProbit_not_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.asy_abs_dot_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.asy_abs_zOf_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.asy_min_of_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.asy_logitM_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.asy_probitM_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.asy_logit_strictConcave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.proof_25_1_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.asy_logit_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.theorem_25_1_ident": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.theorem_25_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.proof_25_2_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.theorem_25_2_ident": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.theorem_25_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.asyP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.asyW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.asy_randomSample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.asy_coin_cond": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.asy_coin_Q": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.asy_coin_estimator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.theorem_25_1_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.theorem_25_2_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.omegaMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_14_logit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_14_probit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.var_probScore_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.var_probHess_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.var_logit_correct_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.var_sandwich_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.qHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.omegaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.vHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.var_qHat_logit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.var_omegaHat_logit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.var_qHat_probit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.var_qHat0_probit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.var_hat_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.var_qHat_psd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.var_omegaHat_psd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.proof_25_3_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.proof_25_4_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.proof_25_4_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.proof_25_4_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_logitL_eq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_logitL_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_logitL_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_zOf_dot_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_ball_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_HLogit_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_HProbit_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_logit_negjac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_logit_score_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_logit_score_z": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_logitDm_aesm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.theorem_25_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.probDm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.probD2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_prob_hasFDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_prob_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_prob_hasFDerivAt2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_prob_negjac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_prob_score_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_probScore_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.norm_probScore_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.theorem_25_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_8_logit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_8_probit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.theorem_25_3_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.theorem_25_4_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.me_delta_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.me_ame": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.me_ame_hat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.me_poly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.meCoord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.meDeriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.me_jacobian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.me_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.meD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.me_delta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.ivp_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.ivMu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.eq_25_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.ivp_condDistrib": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.ivp_gauss_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.ivp_prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.ivp_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.ivp_loglik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.ivIndex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.ivp_not_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.ivp_sigma_eps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.ivp_ratio_inj": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.ivp_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.chamP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.chamJoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.chamCond": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.panel_chamP_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.panel_choice": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.panel_odds_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.panel_filter_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.panel_cond_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.panel_cond_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.panel_cond_zero_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.panel_cond_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.panel_loglik_term": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.panel_loglik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.panel_time_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.panel_diff_not_free": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exFlip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exScale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_2_thousand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_7_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_7_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_7_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.ex_foc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_12": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_13": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_14_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_14_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_14_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_14_d": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.BinaryChoice.exercise_25_14_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANBinaryChoice/Models.lean": "3e421a946f7c8b513b03d7b9bd37fbcc0153e399e9109861b127026ef59928e9",
+    "HANBinaryChoice/Likelihood.lean": "6b230881502d431c55ae464cc4dfcce79dc950f6b43031eec7412459e924e062",
+    "HANBinaryChoice/PseudoTrue.lean": "149d9e23d05813c08738450728090941bb518c6af31ddf438f6b48554f664076",
+    "HANBinaryChoice/Consistency.lean": "f66a1ae7965f03d08cbb035a52c15513e41fd0c2c5425fb858302dca52b22eea",
+    "HANBinaryChoice/Variance.lean": "bc058902bb10a8f96b05d52f8f4a63506bd3e8a95507dba64b9f1577ecf1984d",
+    "HANBinaryChoice/Normality.lean": "b3fed165509c844b2b954368ab00adc8c5cde330cee92253bc73a2960a4659d9",
+    "HANBinaryChoice/MarginalEffects.lean": "a8c6383f0faee714e535c971907c38c0f7e5accf22a6f7f08b802ccd3b7ed893",
+    "HANBinaryChoice/IVProbit.lean": "9da5cecff806601b437f3ce3bf061137360a3f18d484e3870373b99b2855a86f",
+    "HANBinaryChoice/Panel.lean": "9d0903899bc723d9cf9e0acbb0b9a6310841e1c6cb4411ce55206b0c95e4a1c3",
+    "HANBinaryChoice/Exercises.lean": "59ed0252410dea51b75c6fe62671e4253d7e8e0997f31678cc7c649450eb9869",
+    "HANBinaryChoice.lean": "d9414d3740e0857cdd065b23dc23f9c89ef157acee49cb3837b45fef10f40d64",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "37e683cda164f4cada496c6c7f6be1858c040a3568a54d95cbf2a39f49f423b9",
+    "lake-manifest.json": "58d66c639a907438163f4cebfb5acbce2ca5e7c2d361686dfe9b778bed87e275",
+    "proof-manifest.json": "9648c3e47aa3976e1029b7640cb2f8bb64bd98fbd4482a8b52de00631ce1a141",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "1fa15d1739d7f597819958c74e3cc6f699eaeb5dff2e7c7173b8dcb020e69dfb",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Chapter 25 (Binary Choice) of Hansen, Econometrics (2022): binary regression error, index and latent models, the logit and probit likelihood, pseudo-true values, Theorems 25.1-25.4, (25.12)-(25.15), covariance estimation, marginal effects with the delta method, IV probit and Chamberlain's conditional logit, and the analytic exercises",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 25"
+}

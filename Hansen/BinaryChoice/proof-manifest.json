@@ -1,0 +1,29 @@
+{
+  "library": "HANBinaryChoice",
+  "modules": [
+    "HANBinaryChoice/Models.lean",
+    "HANBinaryChoice/Likelihood.lean",
+    "HANBinaryChoice/PseudoTrue.lean",
+    "HANBinaryChoice/Consistency.lean",
+    "HANBinaryChoice/Variance.lean",
+    "HANBinaryChoice/Normality.lean",
+    "HANBinaryChoice/MarginalEffects.lean",
+    "HANBinaryChoice/IVProbit.lean",
+    "HANBinaryChoice/Panel.lean",
+    "HANBinaryChoice/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANBinaryChoice/Models.lean": 20,
+    "HANBinaryChoice/Likelihood.lean": 27,
+    "HANBinaryChoice/PseudoTrue.lean": 15,
+    "HANBinaryChoice/Consistency.lean": 20,
+    "HANBinaryChoice/Variance.lean": 21,
+    "HANBinaryChoice/Normality.lean": 24,
+    "HANBinaryChoice/MarginalEffects.lean": 7,
+    "HANBinaryChoice/IVProbit.lean": 11,
+    "HANBinaryChoice/Panel.lean": 12,
+    "HANBinaryChoice/Exercises.lean": 21
+  },
+  "scope": "Chapter 25 (Binary Choice) of Hansen, Econometrics (2022): binary regression error, index and latent models, the logit and probit likelihood, pseudo-true values, Theorems 25.1-25.4, (25.12)-(25.15), covariance estimation, marginal effects with the delta method, IV probit and Chamberlain's conditional logit, and the analytic exercises",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 25"
+}

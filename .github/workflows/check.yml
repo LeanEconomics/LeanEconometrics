@@ -49,6 +49,7 @@ jobs:
           - Hansen/MEstimators
           - Hansen/NonlinearLeastSquares
           - Hansen/QuantileRegression
+          - Hansen/BinaryChoice
     defaults:
       run:
         working-directory: ${{ matrix.project }}
