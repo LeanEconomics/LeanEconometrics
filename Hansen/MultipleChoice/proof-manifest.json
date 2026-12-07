@@ -1,0 +1,31 @@
+{
+  "library": "HANMultipleChoice",
+  "modules": [
+    "HANMultipleChoice/Logit.lean",
+    "HANMultipleChoice/GEV.lean",
+    "HANMultipleChoice/ChoiceFromCDF.lean",
+    "HANMultipleChoice/NestedLogit.lean",
+    "HANMultipleChoice/ConditionalLogit.lean",
+    "HANMultipleChoice/MixedLogit.lean",
+    "HANMultipleChoice/Probit.lean",
+    "HANMultipleChoice/Ordered.lean",
+    "HANMultipleChoice/CountData.lean",
+    "HANMultipleChoice/BLP.lean",
+    "HANMultipleChoice/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANMultipleChoice/Logit.lean": 23,
+    "HANMultipleChoice/GEV.lean": 13,
+    "HANMultipleChoice/ChoiceFromCDF.lean": 5,
+    "HANMultipleChoice/NestedLogit.lean": 22,
+    "HANMultipleChoice/ConditionalLogit.lean": 18,
+    "HANMultipleChoice/MixedLogit.lean": 8,
+    "HANMultipleChoice/Probit.lean": 8,
+    "HANMultipleChoice/Ordered.lean": 11,
+    "HANMultipleChoice/CountData.lean": 20,
+    "HANMultipleChoice/BLP.lean": 23,
+    "HANMultipleChoice/Exercises.lean": 13
+  },
+  "scope": "Chapter 26 (Multiple Choice) of Hansen, Econometrics (2022): multinomial and conditional logit, Definitions 26.1-26.2, Theorems 26.1-26.3 (for any law with the GEV, nested GEV or product normal distribution function, via a general proof of (26.27)), likelihood concavity, marginal effects, IIA, nested and mixed logit, multinomial probit covariance identification, ordered response, Poisson regression and the negative binomial mixture, BLP share inversion and the contraction (26.26), and the analytic exercises",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 26"
+}

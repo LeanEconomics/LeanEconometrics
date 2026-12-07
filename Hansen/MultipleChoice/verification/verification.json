@@ -1,0 +1,1982 @@
+{
+  "checked_at_utc": "2026-12-07T11:58:10.755918+00:00",
+  "theorems": 164,
+  "module_theorems": {
+    "HANMultipleChoice/Logit.lean": 23,
+    "HANMultipleChoice/GEV.lean": 13,
+    "HANMultipleChoice/ChoiceFromCDF.lean": 5,
+    "HANMultipleChoice/NestedLogit.lean": 22,
+    "HANMultipleChoice/ConditionalLogit.lean": 18,
+    "HANMultipleChoice/MixedLogit.lean": 8,
+    "HANMultipleChoice/Probit.lean": 8,
+    "HANMultipleChoice/Ordered.lean": 11,
+    "HANMultipleChoice/CountData.lean": 20,
+    "HANMultipleChoice/BLP.lean": 23,
+    "HANMultipleChoice/Exercises.lean": 13
+  },
+  "audited_declarations": 193,
+  "declarations": [
+    {
+      "name": "Hansen.MultipleChoice.logitProb",
+      "kind": "def",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.lse",
+      "kind": "def",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.mlogitP",
+      "kind": "def",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logit_den_pos",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logit_pos",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logit_sum",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logit_le_one",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logit_lt_one",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logit_log",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logit_add_const",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logit_sub_base",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logit_binary",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.choiceSet",
+      "kind": "def",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.mr_location_invariant",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.mr_scale_invariant",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.def_26_1",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.gevCDF",
+      "kind": "def",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.gev_one_dim",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.gev_tau_one",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.gev_tau_one_law",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.theorem_26_1_iid",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logit_pmf",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logitLogLik",
+      "kind": "def",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logit_loglik_eq",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.lse_convex",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.indexMap",
+      "kind": "def",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logit_loglik_concave",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logit_hasDerivAt",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logitME",
+      "kind": "def",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.eq_26_4",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.ameHat",
+      "kind": "def",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logitME_sum",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Logit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.gevS",
+      "kind": "def",
+      "module": "HANMultipleChoice/GEV.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.gevPartial",
+      "kind": "def",
+      "module": "HANMultipleChoice/GEV.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.gevS_pos",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/GEV.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.gevCDF_eq",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/GEV.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.gevCDF_pos",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/GEV.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.gevCDF_lt_one",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/GEV.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.gevCDF_mono",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/GEV.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.gev_partial_nonneg",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/GEV.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.gev_partial_continuous",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/GEV.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.gevS_update",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/GEV.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.gev_hasDerivAt",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/GEV.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.eq_26_27_gev",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/GEV.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.theorem_26_1",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/GEV.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.theorem_26_1_scale",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/GEV.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.theorem_26_1_tau_not_identified",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/GEV.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.cfc_strip",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ChoiceFromCDF.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.cfc_increment",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ChoiceFromCDF.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.cfc_choice_prob",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ChoiceFromCDF.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.theorem_26_1_law",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ChoiceFromCDF.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.theorem_26_1_law_instance",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ChoiceFromCDF.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nestI",
+      "kind": "def",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nestedCDF",
+      "kind": "def",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nestedPartial",
+      "kind": "def",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nestI_pos",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nestI_nonneg",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.eq_26_13_prod",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nested_tau_one",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nested_tau_one_law",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nestI_update_ne",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nestI_update_self",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nested_hasDerivAt",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nestedCDF_continuous",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nested_partial_continuous",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nestIt",
+      "kind": "def",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nestCond",
+      "kind": "def",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nestGroup",
+      "kind": "def",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nestIt_pos",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nest_den_pos",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.theorem_26_2",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.theorem_26_2_law",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.theorem_26_2_law_instance",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nested_cond_sum",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nested_group_sum",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nested_prob_sum",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nested_logLik_term",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nested_tau_one_logit",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nested_red_blue",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.nested_red_blue_limit",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/NestedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.condLogitP",
+      "kind": "def",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.eq_26_8",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.eq_26_8_gev",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.cl_hasDerivAt",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.clME",
+      "kind": "def",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.eq_26_9",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.eq_26_10",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.clME_hasDerivAt",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.cl_symm",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.cl_ame_own",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.cl_ame_cross",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.cl_depends_on_differences",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.cl_interaction",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.eq_26_11",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.cl_odds_exp",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.iia_other_inputs",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.iia_add_alternative",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.logit_const",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.red_blue_two",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.red_blue_three",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/ConditionalLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.mixedP",
+      "kind": "def",
+      "module": "HANMultipleChoice/MixedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.mixed_continuous",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/MixedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.mixed_integrable",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/MixedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.mixed_bounds",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/MixedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.mixed_sum",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/MixedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.mixed_simulator_ae",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/MixedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.mixed_simulator_prob",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/MixedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.mixed_cov",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/MixedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.mixed_cov_printed_false",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/MixedLogit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.probit_gauss_Iic",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Probit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.probit_law_Iic",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Probit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.probit_hasDerivAt",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Probit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.theorem_26_3",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Probit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.eq_26_20",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Probit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.eq_26_20_normal",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Probit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.probit_free_params",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Probit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.probit_free_params_four",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Probit.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.ordCum",
+      "kind": "def",
+      "module": "HANMultipleChoice/Ordered.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.ordP",
+      "kind": "def",
+      "module": "HANMultipleChoice/Ordered.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.ord_interior",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Ordered.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.ord_latent_first",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Ordered.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.ord_latent_mid",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Ordered.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.ord_latent_last",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Ordered.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.ord_sum",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Ordered.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.ord_cum",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Ordered.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.ord_nonneg",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Ordered.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.ord_me",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Ordered.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.ord_me_cum",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Ordered.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.ord_binary",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Ordered.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.ord_binary_latent",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Ordered.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisP",
+      "kind": "def",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisP_eq",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_hasSum_one",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_succ",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_hasSum_mean",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_hasSum_fact2",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_hasSum_var",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_mean",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_variance",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_zero_pos",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_logpmf",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poissonLogLik",
+      "kind": "def",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_loglik_eq",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_line",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_score",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_hessian",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_hessian_neg",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poissonDot",
+      "kind": "def",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_loglik_concave",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_cef_moment",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_foc",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_pseudo_max",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.poisson_gamma_mixture",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/CountData.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blpShare",
+      "kind": "def",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blpPrinted",
+      "kind": "def",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blp_printed_shift",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blp_printed_not_injective",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blp_den_pos",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blpShare_pos",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blpShare_sum_lt",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blp_logit_share",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blp_logit_inverse",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blp_logit_injective",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blp_share_mono",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blp_share_not_mono",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blpPhi",
+      "kind": "def",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blp_log_share",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blpPhi_anti",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blpPhi_shift",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blpT",
+      "kind": "def",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blpT_eq",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blp_fixed_iff",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blpT_mono",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blpT_shift_lt",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blpT_coord_lt",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blpT_strict",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blpT_nonexpansive",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blp_unique",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blp_edelstein",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.blp_iterate_tendsto",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/BLP.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.exercise_26_1",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.exercise_26_2",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.exercise_26_3",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.exercise_26_4",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.exercise_26_5",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.exercise_26_6",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.exercise_26_7",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.exercise_26_8",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.exercise_26_9",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.exercise_26_10_a",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.exercise_26_10_b",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.exercise_26_11_a",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MultipleChoice.exercise_26_11_b",
+      "kind": "theorem",
+      "module": "HANMultipleChoice/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.MultipleChoice.logitProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.lse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.mlogitP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logit_den_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logit_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logit_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logit_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logit_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logit_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logit_add_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logit_sub_base": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logit_binary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.choiceSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.mr_location_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.mr_scale_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.def_26_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.gevCDF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.gev_one_dim": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.gev_tau_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.gev_tau_one_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.theorem_26_1_iid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logit_pmf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logitLogLik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logit_loglik_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.lse_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.indexMap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logit_loglik_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logit_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logitME": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.eq_26_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.ameHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logitME_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.gevS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.gevPartial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.gevS_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.gevCDF_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.gevCDF_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.gevCDF_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.gevCDF_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.gev_partial_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.gev_partial_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.gevS_update": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.gev_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.eq_26_27_gev": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.theorem_26_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.theorem_26_1_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.theorem_26_1_tau_not_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.cfc_strip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.cfc_increment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.cfc_choice_prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.theorem_26_1_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.theorem_26_1_law_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nestI": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nestedCDF": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nestedPartial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nestI_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nestI_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.eq_26_13_prod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nested_tau_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nested_tau_one_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nestI_update_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nestI_update_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nested_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nestedCDF_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nested_partial_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nestIt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nestCond": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nestGroup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nestIt_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nest_den_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.theorem_26_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.theorem_26_2_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.theorem_26_2_law_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nested_cond_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nested_group_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nested_prob_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nested_logLik_term": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nested_tau_one_logit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nested_red_blue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.nested_red_blue_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.condLogitP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.eq_26_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.eq_26_8_gev": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.cl_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.clME": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.eq_26_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.eq_26_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.clME_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.cl_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.cl_ame_own": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.cl_ame_cross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.cl_depends_on_differences": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.cl_interaction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.eq_26_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.cl_odds_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.iia_other_inputs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.iia_add_alternative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.logit_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.red_blue_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.red_blue_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.mixedP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.mixed_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.mixed_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.mixed_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.mixed_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.mixed_simulator_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.mixed_simulator_prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.mixed_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.mixed_cov_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.probit_gauss_Iic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.probit_law_Iic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.probit_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.theorem_26_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.eq_26_20": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.eq_26_20_normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.probit_free_params": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.probit_free_params_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.ordCum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.ordP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.ord_interior": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.ord_latent_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.ord_latent_mid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.ord_latent_last": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.ord_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.ord_cum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.ord_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.ord_me": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.ord_me_cum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.ord_binary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.ord_binary_latent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisP_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_hasSum_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_hasSum_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_hasSum_fact2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_hasSum_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_zero_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_logpmf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poissonLogLik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_loglik_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_line": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_hessian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_hessian_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poissonDot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_loglik_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_cef_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_foc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_pseudo_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.poisson_gamma_mixture": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blpShare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blpPrinted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blp_printed_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blp_printed_not_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blp_den_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blpShare_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blpShare_sum_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blp_logit_share": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blp_logit_inverse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blp_logit_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blp_share_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blp_share_not_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blpPhi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blp_log_share": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blpPhi_anti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blpPhi_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blpT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blpT_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blp_fixed_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blpT_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blpT_shift_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blpT_coord_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blpT_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blpT_nonexpansive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blp_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blp_edelstein": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.blp_iterate_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.exercise_26_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.exercise_26_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.exercise_26_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.exercise_26_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.exercise_26_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.exercise_26_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.exercise_26_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.exercise_26_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.exercise_26_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.exercise_26_10_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.exercise_26_10_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.exercise_26_11_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MultipleChoice.exercise_26_11_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANMultipleChoice/Logit.lean": "512af562f89f1d5232157456d7eea6196159ae57a43ef6de17dabc99d480fa0c",
+    "HANMultipleChoice/GEV.lean": "4b01a1e4d9692762653cf6a569eb2505c123e871ef99fe64db3f531db1a3f6cd",
+    "HANMultipleChoice/ChoiceFromCDF.lean": "684db944adcfed3212cecfddcf8a258fd389cde143344813bffffc458e9fa41e",
+    "HANMultipleChoice/NestedLogit.lean": "0bd5029f57381462e14697c0cef025fef5905f4f44f5408e2e1b33d05d5f805e",
+    "HANMultipleChoice/ConditionalLogit.lean": "153f0fa73394648ce5e26c679fd477722f74ac89295b0546e2941ee93b745ea0",
+    "HANMultipleChoice/MixedLogit.lean": "b62c58683ba44353d0771c8995b4ebd90ca0b19799ddfb08ad6ebe84675be69f",
+    "HANMultipleChoice/Probit.lean": "b3d5803a1161e987279f4e1ac949d5028e382d25e0a10d0c4b5ac3583e64be60",
+    "HANMultipleChoice/Ordered.lean": "b2048d0aae5f079a7edf42f64b72c9d8043fa2bf5e5d211b09b5b7228be45a68",
+    "HANMultipleChoice/CountData.lean": "e687cddd6d0b250ff05087660c7598bafddb6cc460017d1773aaf97a48867efa",
+    "HANMultipleChoice/BLP.lean": "f9f623bc7a145e10059e54fccad1045fe951581aefdf4e6ffe7513e8850be6e4",
+    "HANMultipleChoice/Exercises.lean": "dc66ab51b3afda2c3db1dd58d7d33138d7b39d4c35435d0132bfa971efa88e7f",
+    "HANMultipleChoice.lean": "261d8730d39c15b821fe4b2c7ba4b57f834a683e15732d9d23c83e4d023631b5",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "b3bd472d000a7a4ae288caae699d94a886419fd3cf19c93ca59746d1a51cb2e9",
+    "lake-manifest.json": "589b4cef25e9bc04aa4fefa9ace49e6ee0d76f614e8c8dd9b3774553239aa00a",
+    "proof-manifest.json": "37f5b893507d7155cdda975953a3b89390735acba727666873ca138d58d7efd1",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "f1a3656b0edfb66f20c3c4425c1761c88c9c9f99e7ed4181b1564e461ed50058",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Chapter 26 (Multiple Choice) of Hansen, Econometrics (2022): multinomial and conditional logit, Definitions 26.1-26.2, Theorems 26.1-26.3 (for any law with the GEV, nested GEV or product normal distribution function, via a general proof of (26.27)), likelihood concavity, marginal effects, IIA, nested and mixed logit, multinomial probit covariance identification, ordered response, Poisson regression and the negative binomial mixture, BLP share inversion and the contraction (26.26), and the analytic exercises",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 26"
+}
