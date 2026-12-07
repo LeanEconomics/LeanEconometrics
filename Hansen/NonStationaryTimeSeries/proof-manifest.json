@@ -13,7 +13,14 @@
     "HANNonStationaryTimeSeries/DickeyFuller.lean",
     "HANNonStationaryTimeSeries/Instances.lean",
     "HANNonStationaryTimeSeries/Exercises.lean",
-    "HANNonStationaryTimeSeries/Spurious.lean"
+    "HANNonStationaryTimeSeries/Spurious.lean",
+    "HANNonStationaryTimeSeries/VectorPaths.lean",
+    "HANNonStationaryTimeSeries/VectorFCLT.lean",
+    "HANNonStationaryTimeSeries/VectorStochInt.lean",
+    "HANNonStationaryTimeSeries/VectorStochIntLimit.lean",
+    "HANNonStationaryTimeSeries/VectorGram.lean",
+    "HANNonStationaryTimeSeries/VectorUnitRoot.lean",
+    "HANNonStationaryTimeSeries/VectorInstances.lean"
   ],
   "theorem_counts": {
     "HANNonStationaryTimeSeries/PartialSums.lean": 11,
@@ -28,8 +35,15 @@
     "HANNonStationaryTimeSeries/DickeyFuller.lean": 39,
     "HANNonStationaryTimeSeries/Instances.lean": 8,
     "HANNonStationaryTimeSeries/Exercises.lean": 29,
-    "HANNonStationaryTimeSeries/Spurious.lean": 60
+    "HANNonStationaryTimeSeries/Spurious.lean": 60,
+    "HANNonStationaryTimeSeries/VectorPaths.lean": 23,
+    "HANNonStationaryTimeSeries/VectorFCLT.lean": 18,
+    "HANNonStationaryTimeSeries/VectorStochInt.lean": 27,
+    "HANNonStationaryTimeSeries/VectorStochIntLimit.lean": 22,
+    "HANNonStationaryTimeSeries/VectorGram.lean": 10,
+    "HANNonStationaryTimeSeries/VectorUnitRoot.lean": 17,
+    "HANNonStationaryTimeSeries/VectorInstances.lean": 9
   },
-  "scope": "Hansen Chapter 16: partial-sum processes and the functional CLT, the Beveridge-Nelson decomposition, demeaned/detrended limits, stochastic integrals and Ito's formula, Dickey-Fuller and ADF limits, KPSS, spurious regression, cointegration (Granger representation), Johansen reduced-rank MLE and the trace test (scalar case).",
+  "scope": "Hansen Chapter 16: partial-sum processes and the functional CLT (scalar and vector, in C([0,1],R^m)), the Beveridge-Nelson decomposition, demeaned/detrended limits, stochastic integrals and Ito's formula (scalar and vector), Dickey-Fuller and ADF limits, KPSS, spurious regression, cointegration (Granger representation), non-stationary VARs, Johansen reduced-rank MLE and the trace test.",
   "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Hansen, Econometrics (2022), Chapter 16"
 }

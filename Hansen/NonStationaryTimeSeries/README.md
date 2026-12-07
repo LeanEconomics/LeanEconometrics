@@ -11,9 +11,9 @@ The chapter's unit-root theory overlaps Hayashi's Chapters 9 and 10, which are p
 with Meyn–Tweedie's martingale functional CLT and Wiener measure on `C([0,1], ℝ)`
 (DynamicProgramming `LimitTheorems`), the foundation projects `Foundations/Asymptotics` (F4) and
 `Foundations/ErgodicStationary` (F5), and Hansen's reduced-rank regression (Theorem 11.7, HAN11),
-and adds the rest. Everything is scalar (`m = 1`), because no functional CLT in `C([0,1], ℝ^m)` is
-available; partial-sum processes are polygonal paths in `C[0,1]` rather than Hansen's step
-functions in `D[0,1]`. Proved: Brownian motion (Definition 16.1) and the FCLT for strictly
+and adds the rest. Paths are polygonal paths in `C[0,1]` rather than Hansen's step functions in
+`D[0,1]`; a vector path in `C([0,1], ℝ^m)` is the vector of its coordinate paths.
+Proved: Brownian motion (Definition 16.1) and the FCLT for strictly
 stationary ergodic martingale difference sequences (Theorem 16.1), the Beveridge–Nelson
 decomposition under Hansen's own coefficient condition (16.1) (Theorem 16.2) and the FCLT for
 linear unit-root processes (Theorem 16.3); orders of integration and long-run variances of ARMA
@@ -27,13 +27,16 @@ unit-root coefficient of an AR(p) and the ADF test without and with intercept (T
 16.13–16.14); both KPSS statistics (Theorem 16.15); spurious regression of independent random
 walks (correlation, slope and t-ratio limits, divergence of the t-ratio); the cointegration
 algebra (Definition 16.5, Theorem 16.17, Theorem 16.18 for a finite-order VECM); Johansen's MLE
-and likelihood ratio (Theorem 16.21) and the trace limit for `m = 1` (Theorem 16.22, scalar); and
-the analytic exercises. The printed errors are corrected, with Lean counterexamples where the
+and likelihood ratio (Theorem 16.21) and the trace limit for `m = 1` (Theorem 16.22, scalar);
+the vector functional CLT in `C([0,1], ℝ^m)` (Theorems 16.1 and 16.3, vector Brownian motion),
+the vector stochastic integral `∫W dW'` and the vector Theorem 16.6, the almost sure
+invertibility of `∫WW'`, Theorem 16.16 for `p = 1` and Theorem 16.22 for `r = 0` in trace form;
+and the analytic exercises. The printed errors are corrected, with Lean counterexamples where the
 printed claim is false (notably: Theorem 16.14's Case 2 process must be `W − ∫W`, not
 `W − r∫W`; the KPSS2 bridge needs `(∫XX')⁻¹`, not a transpose; the signs in Theorem 16.17 parts 3
-and 5), as recorded in [corrections](docs/corrections.md); items not formalised (all vector
-limits, the mixing FCLT, Theorems 16.19–16.20, the general Theorem 16.6) are listed with reasons
-in the [source map](docs/source-map.md). The library contains **314 theorems**.
+and 5), as recorded in [corrections](docs/corrections.md); items not formalised (the mixing FCLT,
+Theorems 16.19–16.20, the general Theorems 16.6 and 16.22) are listed with reasons
+in the [source map](docs/source-map.md). The library contains **440 theorems**.
 
 * **Partial sums and Brownian motion** (§16.2): `def_16_1_zero`, `def_16_1_law`,
   `def_16_1_increment`, `def_16_1_continuous`, `theorem_16_1_std`, `theorem_16_1`, `psp_marginal`,
@@ -72,6 +75,18 @@ in the [source map](docs/source-map.md). The library contains **314 theorems**.
   `ins16_theorem_16_3`, `ins16_theorem_16_9`, `spr_gaussian_hyps`, `coi_part3_instance`,
   `theorem_16_18_instance`, `joh_instance` (i.i.d. Gaussian sequences and explicit matrices).
 
+* **Vector paths and vector Brownian motion** (§16.2): `vfcFidi`, `vfc_ext_of_fidi`,
+  `vfc_isTight_pi`, `vfc_tendstoInDistribution_of_tight_of_fidi`, `vfcWiener`, `vfcLin`,
+  `vfc_fidi_law`, `def_16_1_vec_zero`, `def_16_1_vec_law`, `def_16_1_vec_increment`,
+  `def_16_1_vec_unique`.
+* **Vector FCLT** (§§16.2–16.4): `vfc_fidi_clt`, `theorem_16_1_vec`, `theorem_16_1_vec_initial`,
+  `theorem_16_3_vec`.
+* **Vector stochastic integrals** (§16.8): `vsiIto`, `vsi_integral_incr_sq`, `vsi_ito_dyadic`,
+  `vsl_tendstoInDistribution_of_approx`, `vsl_E1_small`, `vsl_E2_tendsto`, `theorem_16_6_vec`.
+* **Non-stationary VARs and the trace test** (§§16.16, 16.21): `vgr_ae_det_ne_zero`,
+  `vur_moments_tendsto`, `theorem_16_16_p1`, `theorem_16_22_trace`; instances `vins_hyps`,
+  `vins_theorem_16_16_p1`, `vins_theorem_16_22_trace`.
+
 ## Library map
 
 | Module | Theorems | Contents |
@@ -89,6 +104,13 @@ in the [source map](docs/source-map.md). The library contains **314 theorems**.
 | `HANNonStationaryTimeSeries/Instances.lean` | 8 | Gaussian instance of the m.d.s. hypotheses, Theorems 16.1, 16.3, 16.9 |
 | `HANNonStationaryTimeSeries/Exercises.lean` | 29 | Exercises 16.1–16.11 |
 | `HANNonStationaryTimeSeries/Spurious.lean` | 60 | §16.15 spurious regression, (16.10)–(16.13) |
+| `HANNonStationaryTimeSeries/VectorPaths.lean` | 23 | vector paths, uniqueness, product tightness, Prokhorov, vector Brownian motion, Definition 16.1 (vector) |
+| `HANNonStationaryTimeSeries/VectorFCLT.lean` | 18 | Theorems 16.1 and 16.3, vector |
+| `HANNonStationaryTimeSeries/VectorStochInt.lean` | 27 | `∫W dW'` (Definition 16.4, vector) |
+| `HANNonStationaryTimeSeries/VectorStochIntLimit.lean` | 22 | Billingsley's approximation theorem, Theorem 16.6 (vector) |
+| `HANNonStationaryTimeSeries/VectorGram.lean` | 10 | almost sure invertibility of `∫WW'` |
+| `HANNonStationaryTimeSeries/VectorUnitRoot.lean` | 17 | joint sample moments, Theorem 16.16 (`p = 1`), Theorem 16.22 (`r = 0`, trace) |
+| `HANNonStationaryTimeSeries/VectorInstances.lean` | 9 | Gaussian instances of the vector theorems |
 
 ## Build and verify
 

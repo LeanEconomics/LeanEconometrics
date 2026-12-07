@@ -23,13 +23,18 @@ Dependencies used: F4 (`theorem_6_15`, continuous mapping and convergence modes)
 `theorem_11_7_printed_const_false`), MT (`martingale_fclt`, `wienerMeasure`, `polygonal`,
 `gaussSeq`, `levyPath`, `indepFun_brownian_increment`).
 
-**Why the vector results are not formalised.** No functional CLT in `C([0,1], ℝ^m)` (and no
-tightness criterion there) is available in Mathlib, MT or HAY9, so every vector-valued limit
-(vector Brownian motion and Theorem 16.1 for `m > 1`, Theorems 16.16, 16.19, 16.20, the general
-Theorem 16.22) is "not formalised: no FCLT in `C([0,1], ℝ^m)` is available". The scalar cases are
-formalised where they are. The one exception is the joint FCLT for two *independent* scalar
-walks (spurious regression), which follows from the scalar FCLT by product-measure weak
-convergence (`spr_tendstoInDistribution_prod`).
+**Vector results.** The functional CLT in `C([0,1], ℝ^m)` is proved in the modules
+`VectorPaths` (vector paths `ι → C([0,1], ℝ)`, uniqueness from linear fidis, tightness of
+products, Prokhorov assembly, vector Wiener measure `vfcWiener`, `B = AW`), `VectorFCLT`
+(Theorems 16.1 and 16.3, vector), `VectorStochInt` (`∫W dW'`), `VectorStochIntLimit` (Theorem
+16.6, vector basic application, via Billingsley's approximation theorem), `VectorGram` (`∫WW'` is
+a.s. invertible), `VectorUnitRoot` (Theorem 16.16 for `p = 1`, Theorem 16.22 for `r = 0` in trace
+form) and `VectorInstances` (Gaussian instances). MT's `martingale_fidi_clt` arrays
+(`martingale_array_clt`), block condition (`martingale_block_condition`) and modulus lemma
+(`modulus_condition_polygonal_of_blocks`) are used. Still not formalised: the vector cases of
+Theorems 16.5, 16.7, 16.12, Theorem 16.16 with lagged differences, Theorems 16.19, 16.20 and the
+general Theorem 16.22 (reasons in the rows below). The joint FCLT for two *independent* scalar
+walks (spurious regression) is `spr_tendstoInDistribution_prod`.
 
 ## §16.1 Introduction (p. 549)
 
@@ -47,10 +52,10 @@ convergence (`spr_tendstoInDistribution_prod`).
 | p. 550, property 1 | `S_n(0) = 0` | `psp_at_zero` |
 | p. 550, property 2 | `S_n(r) →d N(0, rΣ)` | `psp_marginal` (scalar) |
 | p. 550, property 3 | `S_n(r_1)`, `S_n(r_2) − S_n(r_1)` asymptotically independent | consequence of `theorem_16_1` and `def_16_1_increment`; not stated separately |
-| **Def 16.1** | Brownian motion: `B(0) = 0`, `B(r) ∼ N(0, rΣ)`, independent increments; `B = Σ^{1/2}W` | scalar `B = σW` under MT `wienerMeasure`: `def_16_1_zero`, `def_16_1_law`, `def_16_1_increment` (independence: MT `indepFun_brownian_increment`) (corrections 1); vector BM not formalised (no FCLT in `C([0,1], ℝ^m)`) |
+| **Def 16.1** | Brownian motion: `B(0) = 0`, `B(r) ∼ N(0, rΣ)`, independent increments; `B = Σ^{1/2}W` | scalar `B = σW` under MT `wienerMeasure`: `def_16_1_zero`, `def_16_1_law`, `def_16_1_increment` (independence: MT `indepFun_brownian_increment`) (corrections 1); vector `B = AW`, `AAᵀ = Σ`, under `vfcWiener`: `def_16_1_vec_zero`, `def_16_1_vec_law`, `def_16_1_vec_increment` (laws in Cramér–Wold form), `def_16_1_vec_unique` (law depends only on `Σ`), `vfc_fidi_law`; vector independence of increments not restated |
 | p. 551 | BM continuous with probability one | `def_16_1_continuous` |
-| **Thm 16.1** | `S_n ⇒ B` for a strictly stationary ergodic MDS with `Σ < ∞` | scalar: `theorem_16_1_std`, `theorem_16_1` (corollaries of MT `martingale_fclt`, with F5 `ergthm_comp`); i.i.d. case is HAY9 `fclt_iid`; vector case not formalised (no FCLT in `C([0,1], ℝ^m)`); instance `ins16_theorem_16_1` |
-| p. 551 | `n^{−1/2}Y_{⌊nr⌋} = S_n(r) + o_p(1) ⇒ B` for finite `Y_0` | `psp_initial`, via the converging-together lemma `psp_fclt_add` |
+| **Thm 16.1** | `S_n ⇒ B` for a strictly stationary ergodic MDS with `Σ < ∞` | scalar: `theorem_16_1_std`, `theorem_16_1` (corollaries of MT `martingale_fclt`, with F5 `ergthm_comp`); i.i.d. case is HAY9 `fclt_iid`; vector: `theorem_16_1_vec` (tightness `vfc_isTight_pi`, fidis `vfc_fidi_clt`, Prokhorov `vfc_tendstoInDistribution_of_tight_of_fidi`; D20); instances `ins16_theorem_16_1`, `vins_theorem_16_1_vec` |
+| p. 551 | `n^{−1/2}Y_{⌊nr⌋} = S_n(r) + o_p(1) ⇒ B` for finite `Y_0` | `psp_initial`, via the converging-together lemma `psp_fclt_add`; vector `theorem_16_1_vec_initial` |
 | proof p. 592, (16.25) | equicontinuity via Billingsley's inequality and Markov | not formalised (Hansen's route; the proof uses MT `martingale_fclt` instead) |
 
 ## §16.3 Beveridge–Nelson decomposition (pp. 551–553) — `BeveridgeNelson`
@@ -71,7 +76,7 @@ convergence (`spr_tendstoInDistribution_prod`).
 | --- | --- | --- |
 | p. 553 | `‖U_t‖₂ ≤ ‖e‖₂ Σ‖Θ*_j‖`, `U_t` stationary with finite variance | `fclt_eLpNorm_asFilt_le`, `fclt_memLp_asFilt` |
 | p. 553 | `n^{−1/2}max_t‖U_t + V_0‖ = o_p(1)` (Theorem 6.15) | `fclt_remainder` (F4 `theorem_6_15`) |
-| **Thm 16.3** | Asm 16.1 + MDS ⇒ `Z_n ⇒ B`, covariance `Ω = Θ(1)ΣΘ(1)'` | scalar: `theorem_16_3` (MDS, (16.1)), `theorem_16_3_iid` (i.i.d., one-summable: HAY9 `fclt_linearI1`), helper `fclt_shift_stat_erg`; instance `ins16_theorem_16_3`; vector not formalised (no FCLT in `C([0,1], ℝ^m)`) |
+| **Thm 16.3** | Asm 16.1 + MDS ⇒ `Z_n ⇒ B`, covariance `Ω = Θ(1)ΣΘ(1)'` | scalar: `theorem_16_3` (MDS, (16.1)), `theorem_16_3_iid` (i.i.d., one-summable: HAY9 `fclt_linearI1`), helper `fclt_shift_stat_erg`; instance `ins16_theorem_16_3`; vector: `theorem_16_3_vec` (one-summable matrix coefficients, limit `Θ(1)AW`; `theorem_16_2_vec`, `vfc_shift_stat_erg`, `vfc_tendstoInMeasure_pi`) |
 | **Thm 16.4** | FCLT under strong mixing (Davidson 1994, Thms 31.5, 31.15) | not formalised (cited by Hansen to Davidson; tightness for mixing arrays is not available) |
 | (16.5), p. 554 | `Ω = Σ + Λ + Λ'` | `eq_16_5` (F5 `eq_6_5_6`) |
 
@@ -85,7 +90,7 @@ convergence (`spr_tendstoInDistribution_prod`).
 | p. 554 | `ΔY_t = b(L)e_t` ⇒ `ω² = b(1)²σ²` | `trd_ma_lrv`, `trd_ma_summable` (F5 `review_6_5_2`) |
 | p. 555 | over-differenced processes are not I(0) | `trd_overdiff`, `trdDiffLag` |
 | p. 555 | AR and ARMA: `ω² = σ²b(1)²/a(1)²`; I(1) if `b(1) ≠ 0` | `trd_arma_lrv`, `trd_tsum_arLag`, `trd_arma_I1` (F5 `armaCoeff`) |
-| p. 555 | vector `Ω = Θ(1)ΣΘ(1)'` | not restated for the vector MA; scalar case `trd_ma_lrv` |
+| p. 555 | vector `Ω = Θ(1)ΣΘ(1)'` | the covariance of the limit `Θ(1)AW` of `theorem_16_3_vec` is `Θ(1)AAᵀΘ(1)' = Θ(1)ΣΘ(1)'` (`def_16_1_vec_law`); scalar case `trd_ma_lrv` |
 | p. 555 | VAR: `Ω = A(1)⁻¹ΣA(1)⁻¹'` | `trd_var_lrv` (F5 `varhac_lrv`) |
 | **Def 16.3** | full rank I(0): `Ω > 0` | `trdIsFullRankI0` (definition only; not used by later results, no instance) |
 | p. 555 | I(2), I(−1), fractional orders | not formalised (narrative) |
@@ -122,9 +127,9 @@ convergence (`spr_tendstoInDistribution_prod`).
 | Source | Claim | Lean |
 | --- | --- | --- |
 | p. 559 | left Riemann–Stieltjes sum | `sti_riemann`, `sti_grid` |
-| **Def 16.4** | `∫X dZ` = plim of the Riemann–Stieltjes sums | scalar: `def_16_4` (D11); vector not formalised |
+| **Def 16.4** | `∫X dZ` = plim of the Riemann–Stieltjes sums | scalar: `def_16_4` (D11); vector `∫W dW'`: `vsiIto`, `vsi_ito_dyadic` (off-diagonal entries along dyadic grids: `vsi_riemann_succ`, `vsi_integral_incr_sq` (`E(R_{2^{j+1}} − R_{2^j})² = 2^{−j−2}`), `vsi_ae_summable`, `vsi_cross_ae_tendsto`), `∫B dB' = A(∫W dW')Aᵀ`: `vslIto`, `vsi_riemann_lin` (D11) |
 | p. 559 | `Σ X_te_{t+1}` as a stochastic integral of `S_n` | `theorem_16_6` (basic application) |
-| **Thm 16.6** | `(X_n, S_n) ⇒ (X, B)` ⇒ `Σ X_n dS_n ⇒ ∫X dB` (Kurtz–Protter) | general theorem not formalised (needs weak convergence of stochastic integrals, Kurtz–Protter); the basic application `X_n = S_n`, scalar: `theorem_16_6`, jointly with `n⁻²ΣS_t²`: `theorem_16_6_joint` (`sti_incrSq`) |
+| **Thm 16.6** | `(X_n, S_n) ⇒ (X, B)` ⇒ `Σ X_n dS_n ⇒ ∫X dB` (Kurtz–Protter) | general theorem not formalised (needs weak convergence of stochastic integrals, Kurtz–Protter); the basic application `X_n = S_n`, scalar: `theorem_16_6`, jointly with `n⁻²ΣS_t²`: `theorem_16_6_joint` (`sti_incrSq`); vector, jointly with `S_n(·)`: `theorem_16_6_vec` (Billingsley's approximation theorem `vsl_tendstoInDistribution_of_approx`, block error `vsl_E1_small`, interpolation error `vsl_E2_tendsto`), with `n⁻²ΣS_tS_t'`: `vur_moments_tendsto`; instance `vins_theorem_16_6_vec` |
 | **Thm 16.7** | `n⁻¹ΣS_tZ_{t+1}' ⇒ ∫B dB' + Λ` under Thm 16.4 | scalar, linear process in i.i.d. innovations: `theorem_16_7` (HAY9 `prop_9_2`), `theorem_16_7_lambda` (`Λ = Σ_{j≥1}γ_j`, `Ω = Σ + 2Λ`) (D4); mixing case not formalised (Theorem 16.4 not formalised) |
 | proof p. 592 | proof of Thm 16.7 via the Wold decomposition | replaced by the identity `n⁻¹ΣS_kZ_{k+1} = ½(S_n²/n − n⁻¹ΣZ_k²)` and HAY9 `prop_9_2` in `theorem_16_7` |
 
@@ -217,7 +222,7 @@ convergence (`spr_tendstoInDistribution_prod`).
 | --- | --- | --- |
 | (16.14)–(16.15) | levels VAR ⇔ mixed form, `A = A_1 + ⋯ + A_p − I` | `eq_16_15`, `coi_levels_identity` (HAY10 `vecm_identity`) |
 | p. 577 | `A = 0` under a unit root in every series: VAR(p−1) in differences | `coi_levels_iff_diff`, `eq_16_14` |
-| **Thm 16.16** | `(nÂ, √n(D̂ − D))` limit (Sims–Stock–Watson) | not formalised (no FCLT in `C([0,1], ℝ^m)` is available); for `m = 1` the coefficient part is the unit-root limit of Theorem 16.13 (`theorem_16_13_rho`, i.i.d. innovations) |
+| **Thm 16.16** | `(nÂ, √n(D̂ − D))` limit (Sims–Stock–Watson) | `p = 1` (no lagged differences): `nÂ ⇒ (∫dB B')(∫BB')⁻¹ = A(∫dW W')(∫WW')⁻¹A⁻¹`: `theorem_16_16_p1` (`vurAhat`, `vur_nAhat_eq`, `vur_limit_eq`, a.s. invertibility `vgr_ae_det_lin_ne_zero`); instance `vins_theorem_16_16_p1` (D18, D19); with lagged differences (`p > 1`) and the normal bottom block not formalised (needs the joint limit of the stationary regressors' CLT with the unit-root block); for `m = 1` also `theorem_16_13_rho` |
 
 ## §16.17 Cointegration (pp. 578–582) — `Cointegration`
 
@@ -251,9 +256,9 @@ convergence (`spr_tendstoInDistribution_prod`).
 | Source | Claim | Lean |
 | --- | --- | --- |
 | (16.21)–(16.22) | cointegrating regressions with intercept / trend | not formalised (only used by Theorems 16.19–16.20) |
-| **Thm 16.19** | `n(β̂ − β) →d (∫XX')⁻¹(∫X dB₁ + Σ₂₁ + Λ₂₁)`, superconsistency | not formalised: needs a bivariate FCLT with correlated components (no FCLT in `C([0,1], ℝ^m)`); cited by Hansen to Stock (1987) and Park–Phillips (1988) |
+| **Thm 16.19** | `n(β̂ − β) →d (∫XX')⁻¹(∫X dB₁ + Σ₂₁ + Λ₂₁)`, superconsistency | not formalised: the vector FCLT and `∫B₂ dB₁` are now available (`theorem_16_6_vec`), but the theorem assumes the mixing conditions of Theorem 16.4 (not formalised), whose `Λ₂₁` term needs the vector Theorem 16.7; the MDS special case (`Λ₂₁ = 0`) with demeaning is not carried out |
 | pp. 584–585 | FM-OLS, DOLS | not formalised (narrative) |
-| **Thm 16.20** | Engle–Granger ADF with `p → ∞`, `p³/n → 0` | not formalised: vector FCLT with correlated components needed; cited result (Phillips–Ouliaris) |
+| **Thm 16.20** | Engle–Granger ADF with `p → ∞`, `p³/n → 0` | not formalised: an ADF regression with a lag order growing with `n` (Said–Dickey) on first-stage spurious-regression residuals; cited by Hansen to Phillips–Ouliaris (1990) |
 | Table 16.3, p. 586 | EG critical values, interest-rate example | out of scope (numerical table, empirical) |
 | proof p. 597 | proof of Thm 16.19 | not formalised (as Thm 16.19) |
 
@@ -276,10 +281,10 @@ convergence (`spr_tendstoInDistribution_prod`).
 | --- | --- | --- |
 | (16.24) | VECM with `Π` | `coi_vecm_iff_var`, `coi_vecmPhi_varOne` (`Π = −Φ(1)`) |
 | p. 588 | `LR(r) = −nΣ_{j>r}log(1 − λ̂_j)` | `joh_LR`, `joh_LR_nonneg` |
-| **Thm 16.22** | `LR(r) →d tr[∫dW X'(∫XX')⁻¹∫X dW']`, trend models 1–4 | general: not formalised (no FCLT in `C([0,1], ℝ^m)`; Hansen cites Johansen 1995); scalar `m = 1`, `r = 0`, Trend Model 1: `theorem_16_22_scalar`, `dfh_lam`, `dfh_lam_nonneg`, `dfh_LR0`, `dfh_nlam` (HAY9 `df_rho_generic`) (D15) |
+| **Thm 16.22** | `LR(r) →d tr[∫dW X'(∫XX')⁻¹∫X dW']`, trend models 1–4 | `r = 0`, Trend Model 1, no lagged differences, any `m`, trace form `n tr(S₀₀⁻¹S₀₁S₁₁⁻¹S₁₀) ⇒ tr[∫dW W'(∫WW')⁻¹∫W dW']`: `theorem_16_22_trace` (`vurTrace`, `vur_trace_eq`, `vur_trace_limit_eq`, `vur_S00_tendsto`); instance `vins_theorem_16_22_trace`; scalar `m = 1` LR itself: `theorem_16_22_scalar`, `dfh_lam`, `dfh_lam_nonneg`, `dfh_LR0`, `dfh_nlam` (HAY9 `df_rho_generic`) (D15); `r > 0` and Trend Models 2–4 not formalised (Johansen's analysis of the stationary eigen-directions; cited by Hansen to Johansen 1995) |
 | Tables 16.6–16.9, pp. 588–591 | critical values; interest-rate tests | out of scope (numerical tables, empirical) |
 | proof p. 597, sketch | `−n log(1 − λ) ≃ nλ` | `joh_log_approx` |
-| (16.30), p. 598 | determinantal equation in the limit | not formalised (vector) |
+| (16.30), p. 598 | determinantal equation in the limit | `r = 0`: the trace of the limiting eigenvalue matrix, `theorem_16_22_trace`; general `r` not formalised |
 
 ## §16.22 Technical proofs (pp. 592–598)
 
@@ -323,3 +328,16 @@ convergence (`spr_tendstoInDistribution_prod`).
 | Thms 16.1, 16.5–16.11, 16.15 | hypotheses satisfiable (ℕ-indexed MDS) | `ins16_P`, `ins16_gauss_moments`, `ins16_randomSample`, `ins16_gaussian_mds` (F5 `mds_of_iid`, `erg_randomSample`) |
 | Thm 16.3 | hypotheses satisfiable (ℤ-indexed, `e_i = ε_{i+1}`) | `ins16_Q`, `ins16_shift_randomSample`, `ins16_gaussian_mds_int` (F5 `as_iid_int`) |
 | Thms 16.1, 16.3, 16.9 | applied to i.i.d. `N(0, 1)` | `ins16_theorem_16_1`, `ins16_theorem_16_3` (AR(1) weights `φ^j`), `ins16_theorem_16_9` |
+
+## Vector limit theory (no separate book items) — `VectorPaths`, `VectorFCLT`, `VectorStochInt`, `VectorStochIntLimit`, `VectorGram`, `VectorUnitRoot`
+
+| Source | Claim | Lean |
+| --- | --- | --- |
+| p. 550 | FCLT = fidi convergence + tightness, vector case | `vfcFidi`, `vfc_ext_of_evalFinset`, `vfc_ext_of_fidi` (uniqueness), `vfc_isTight_pi` (product tightness), `vfc_tendstoInDistribution_of_tight_of_fidi` (Prokhorov) |
+| p. 551 | `B = Σ^{1/2}W` | `vfcWiener`, `vfcLin`, `vfc_lin_apply`, `vfc_fidi_lin`, `vfc_sum_bmVar`, `vfc_var_nonneg`, `vfc_fidi_law`, `vfc_lin_mul` |
+| proof of Thm 16.1 | fidis and negligible jumps | `vfc_fidi_clt`, `vfc_max_small`, `vfc_fidi_psp_sub_le`, `vfc_fidi_psp_sub_tendsto`, `vfcPsp`, `vfcCov` |
+| §16.8 | `∫W dW'` | `vsi_integral_eval_mul`, `vsi_integral_incr_mul`, `vsiIncr`, `vsi_integral_incr_sq`, `vsi_integral_abs_incr_le`, `vsi_ae_summable`, `vsiIto`, `vsi_ito_dyadic` |
+| Billingsley Thm 3.2 | approximation theorem | `vsl_abs_integral_lip_sub_le`, `vsl_tendstoInDistribution_of_approx` |
+| §16.16, §16.21 | a.s. invertibility of `∫WW'` (used implicitly) | `vgr_span_null` (finite-dimensional subspaces are Wiener-null), `vgr_depSet_null`, `vgr_ae_det_ne_zero`, `vgr_ae_det_lin_ne_zero` |
+| §16.16 | `(S_n, n⁻¹ΣS e', n⁻²ΣSS') ⇒ (B, ∫B dB', ∫BB')` | `vur_moments_tendsto`, `vur_SS_sub_tendsto`, `vur_cross_sub_le` |
+| non-vacuity | i.i.d. `N(0, I_m)` errors | `vins_hyps`, `vins_theorem_16_1_vec`, `vins_theorem_16_6_vec`, `vins_theorem_16_16_p1`, `vins_theorem_16_22_trace` (`VectorInstances`); `theorem_16_3_vec` reduces to `theorem_16_1_vec` for `Θ(L) = I` |

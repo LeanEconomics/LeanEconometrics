@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-03T06:23:13.529210+00:00",
-  "theorems": 314,
+  "checked_at_utc": "2026-12-07T23:52:26.317611+00:00",
+  "theorems": 440,
   "module_theorems": {
     "HANNonStationaryTimeSeries/PartialSums.lean": 11,
     "HANNonStationaryTimeSeries/BeveridgeNelson.lean": 9,
@@ -14,9 +14,16 @@
     "HANNonStationaryTimeSeries/DickeyFuller.lean": 39,
     "HANNonStationaryTimeSeries/Instances.lean": 8,
     "HANNonStationaryTimeSeries/Exercises.lean": 29,
-    "HANNonStationaryTimeSeries/Spurious.lean": 60
+    "HANNonStationaryTimeSeries/Spurious.lean": 60,
+    "HANNonStationaryTimeSeries/VectorPaths.lean": 23,
+    "HANNonStationaryTimeSeries/VectorFCLT.lean": 18,
+    "HANNonStationaryTimeSeries/VectorStochInt.lean": 27,
+    "HANNonStationaryTimeSeries/VectorStochIntLimit.lean": 22,
+    "HANNonStationaryTimeSeries/VectorGram.lean": 10,
+    "HANNonStationaryTimeSeries/VectorUnitRoot.lean": 17,
+    "HANNonStationaryTimeSeries/VectorInstances.lean": 9
   },
-  "audited_declarations": 389,
+  "audited_declarations": 544,
   "declarations": [
     {
       "name": "Hansen.NonStationaryTimeSeries.def_16_1_zero",
@@ -1962,6 +1969,781 @@
       "name": "Hansen.NonStationaryTimeSeries.spr_t_diverge",
       "kind": "theorem",
       "module": "HANNonStationaryTimeSeries/Spurious.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfcFidi",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_continuous_fidi",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfcEval",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfcEvalFinset",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_continuous_evalFinset",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_continuous_eval",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_measurableSpace_eq_comap",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfcCylinders",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_isPiSystem_cylinders",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_measurableSpace_eq_generateFrom",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_ext_of_evalFinset",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_ext_of_fidi",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_isTight_pi",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_tendstoInDistribution_of_tight_of_fidi",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfcWiener",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_isProbabilityMeasure_wiener",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_wiener_map_eval",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfcLin",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_continuous_lin",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_lin_apply",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfcVar",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_bmVar_nonneg",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_fidi_lin",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_sum_bmVar",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_var_nonneg",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_fidi_law",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.def_16_1_vec_zero",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.def_16_1_vec_law",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.def_16_1_vec_increment",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.def_16_1_vec_unique",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorPaths.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfcCov",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfcPsp",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_measurable_of_mds",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_measurable_psp",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_avg",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_identDistrib_coord",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_max_small",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_ite_mul_ite",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_fidi_clt",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_abs_polygonal_sub_floor_le",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_fidi_psp_sub_le",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_fidi_psp_sub_tendsto",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.theorem_16_1_vec",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.theorem_16_1_vec_initial",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_polygonal_sum",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_lin_mul",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_tendstoInMeasure_pi",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_tendstoInMeasure_of_abs_le",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vfc_shift_stat_erg",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.theorem_16_3_vec",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorFCLT.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_memLp_eval",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_integral_eval_mul",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_pathExt_eq",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_memLp_pathExt",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_integral_pathExt_mul",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_integral_incr_mul",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_integral_coord",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_memLp_coord",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_indep",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsiIncr",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_grid_double",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_grid_mono",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_riemann_succ",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_riemann_dyadic_eq",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_integral_incr_disjoint",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_integral_incr_sq'",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_continuous_riemann",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_continuous_incr",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_measurable_pathExt",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_measurable_riemann",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_measurable_incr",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_integral_incr_sq",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_integral_abs_incr_le",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_ae_summable",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsiIto",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_cross_ae_tendsto",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_tendstoInMeasure_coord",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_ito_dyadic",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsi_riemann_lin",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochInt.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_abs_integral_lip_sub_le",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_tendstoInDistribution_of_approx",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vslBlk",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_blk_zero",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_blk_self",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_blk_mono",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_blk_le",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_blk_gap",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_sum_blocks",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_sum_ite_block_abs_le",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vslClip",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_abs_clip_le",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_clip_eq",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_continuous_clip",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vslE1",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_term_props",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_E1_small",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_sxe_decomp",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_E2_le",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_tendstoInMeasure_pi",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vslSxe",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vslRiem",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vslIto",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_continuous_riem",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_measurable_sxe",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_tendstoInMeasure_sub_iff",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vsl_E2_tendsto",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.theorem_16_6_vec",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorStochIntLimit.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vgr_pathExt_sum",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorGram.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vgr_cross_sum",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorGram.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vgr_gram_lin",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorGram.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vgrGrid",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorGram.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vgr_grid_var_pos",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorGram.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vgr_span_null",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorGram.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vgrDepSet",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorGram.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vgr_isClosed_depSet",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorGram.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vgr_det_eq_zero_mem_depSet",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorGram.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vgr_depSet_null",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorGram.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vgr_ae_det_ne_zero",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorGram.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vgr_ae_det_lin_ne_zero",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorGram.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vurGram",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vurSS",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vurS00",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vur_continuous_gram",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vur_cross_sub_le",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vur_mu_tendsto",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vur_tendstoInMeasure_of_abs_le",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vur_SS_sub_tendsto",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vur_moments_tendsto",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vur_inv_smul",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vur_continuousAt_inv",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vur_measurable_inv",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vurIto",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vurAhat",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vur_nAhat_eq",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vur_limit_eq",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vur_measurable_g16",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.theorem_16_16_p1",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vurS01",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vurS11",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vurTrace",
+      "kind": "def",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vur_trace_eq",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vur_trace_limit_eq",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vur_S00_tendsto",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.theorem_16_22_trace",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorUnitRoot.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vinsMu",
+      "kind": "abbrev",
+      "module": "HANNonStationaryTimeSeries/VectorInstances.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vinsP",
+      "kind": "abbrev",
+      "module": "HANNonStationaryTimeSeries/VectorInstances.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vins_randomSample",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorInstances.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vins_map_coord",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorInstances.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vins_coord_moments",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorInstances.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vins_cov",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorInstances.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vins_hyps",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorInstances.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vins_theorem_16_1_vec",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorInstances.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vins_theorem_16_6_vec",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorInstances.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vins_theorem_16_16_p1",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorInstances.lean"
+    },
+    {
+      "name": "Hansen.NonStationaryTimeSeries.vins_theorem_16_22_trace",
+      "kind": "theorem",
+      "module": "HANNonStationaryTimeSeries/VectorInstances.lean"
     }
   ],
   "full_build": "passed",
@@ -3915,6 +4697,781 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfcFidi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_continuous_fidi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfcEval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfcEvalFinset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_continuous_evalFinset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_continuous_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_measurableSpace_eq_comap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfcCylinders": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_isPiSystem_cylinders": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_measurableSpace_eq_generateFrom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_ext_of_evalFinset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_ext_of_fidi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_isTight_pi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_tendstoInDistribution_of_tight_of_fidi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfcWiener": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_isProbabilityMeasure_wiener": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_wiener_map_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfcLin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_continuous_lin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_lin_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfcVar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_bmVar_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_fidi_lin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_sum_bmVar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_var_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_fidi_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.def_16_1_vec_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.def_16_1_vec_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.def_16_1_vec_increment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.def_16_1_vec_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfcCov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfcPsp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_measurable_of_mds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_measurable_psp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_avg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_identDistrib_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_max_small": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_ite_mul_ite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_fidi_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_abs_polygonal_sub_floor_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_fidi_psp_sub_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_fidi_psp_sub_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.theorem_16_1_vec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.theorem_16_1_vec_initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_polygonal_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_lin_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_tendstoInMeasure_pi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_tendstoInMeasure_of_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vfc_shift_stat_erg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.theorem_16_3_vec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_memLp_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_integral_eval_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_pathExt_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_memLp_pathExt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_integral_pathExt_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_integral_incr_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_integral_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_memLp_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsiIncr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_grid_double": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_grid_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_riemann_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_riemann_dyadic_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_integral_incr_disjoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_integral_incr_sq'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_continuous_riemann": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_continuous_incr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_measurable_pathExt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_measurable_riemann": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_measurable_incr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_integral_incr_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_integral_abs_incr_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_ae_summable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsiIto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_cross_ae_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_tendstoInMeasure_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_ito_dyadic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsi_riemann_lin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_abs_integral_lip_sub_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_tendstoInDistribution_of_approx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vslBlk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_blk_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_blk_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_blk_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_blk_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_blk_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_sum_blocks": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_sum_ite_block_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vslClip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_abs_clip_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_clip_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_continuous_clip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vslE1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_term_props": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_E1_small": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_sxe_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_E2_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_tendstoInMeasure_pi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vslSxe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vslRiem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vslIto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_continuous_riem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_measurable_sxe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_tendstoInMeasure_sub_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vsl_E2_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.theorem_16_6_vec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vgr_pathExt_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vgr_cross_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vgr_gram_lin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vgrGrid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vgr_grid_var_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vgr_span_null": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vgrDepSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vgr_isClosed_depSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vgr_det_eq_zero_mem_depSet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vgr_depSet_null": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vgr_ae_det_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vgr_ae_det_lin_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vurGram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vurSS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vurS00": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vur_continuous_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vur_cross_sub_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vur_mu_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vur_tendstoInMeasure_of_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vur_SS_sub_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vur_moments_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vur_inv_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vur_continuousAt_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vur_measurable_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vurIto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vurAhat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vur_nAhat_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vur_limit_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vur_measurable_g16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.theorem_16_16_p1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vurS01": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vurS11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vurTrace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vur_trace_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vur_trace_limit_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vur_S00_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.theorem_16_22_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vinsMu": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vinsP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vins_randomSample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vins_map_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vins_coord_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vins_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vins_hyps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vins_theorem_16_1_vec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vins_theorem_16_6_vec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vins_theorem_16_16_p1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonStationaryTimeSeries.vins_theorem_16_22_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "source_sha256": {
@@ -3931,16 +5488,23 @@
     "HANNonStationaryTimeSeries/Instances.lean": "572cd0ef65ebdb8d8b80b936d3ad91fe33b7c526daea309302c53f416e36583f",
     "HANNonStationaryTimeSeries/Exercises.lean": "d9a775debd0498fe53cf8e989eb34d954b363793eacbeb3e3ba7c4547b416a39",
     "HANNonStationaryTimeSeries/Spurious.lean": "76e36a04fb908673629810f417d358f40cb40292c144f38b3ae1735aab19f5f3",
-    "HANNonStationaryTimeSeries.lean": "16de9bb1a372859c40b937d30778cb1923de481b2ff10979f1c48ee5f8a4dd05",
+    "HANNonStationaryTimeSeries/VectorPaths.lean": "7feb67d7fa388b48c935ae1d11635dea0b4e8b7cec676aef22d0c3951fa9c89d",
+    "HANNonStationaryTimeSeries/VectorFCLT.lean": "00b1c6eacf7e5f41f70eb3b188dd0fd75b1225e3a6fe7e3250f26e0b0f615173",
+    "HANNonStationaryTimeSeries/VectorStochInt.lean": "f65e1c938e8709a6fcd29f84013e0b0832668f383d68237e0d44823af9f9dde8",
+    "HANNonStationaryTimeSeries/VectorStochIntLimit.lean": "7ddff30004e4d6a5dbed18f752ec987f7e1edcacf07fbe9eeabe2b599606cad2",
+    "HANNonStationaryTimeSeries/VectorGram.lean": "fa0b021ecff9713b529fac7b0719d77551dd458d74247c302ca3252c8629b31f",
+    "HANNonStationaryTimeSeries/VectorUnitRoot.lean": "dfe25d2aaa9a8b48d04872601cd5a540e26cb615acf762222bb2dfc09f0f4de3",
+    "HANNonStationaryTimeSeries/VectorInstances.lean": "d64a5a1a0f6a22786317c9f7936dce2d7626dc6884fcbdf33ad7563c0f7ce342",
+    "HANNonStationaryTimeSeries.lean": "5ad922533117da6c52922c9128ab804e9203a7508ecdef8f96cb9b744771ee1c",
     "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
     "lakefile.toml": "2bcfc54cdad3f43c8b1f5e73e667491f5adf0c393de88dbf9180c7032206b77c",
     "lake-manifest.json": "ee9c85da267d5f36d38e185b540c83cf0a549d2c4b09918a6833469aed6159c7",
-    "proof-manifest.json": "cf3052c51b463dfbe120fa71084e25b3320a29429333284ea92c177358e000a1",
+    "proof-manifest.json": "129d198ac1817f74824f1e716e53178b7886e9d575a292edb1e3247664e5a376",
     "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
   },
-  "fresh_audit_sha256": "a7c32faa022d0a7a70166dc620f5c87916a302fff091f4176f1070fdd648784e",
+  "fresh_audit_sha256": "508f7dcf296a2d0504706f2d97136cf5c2ee1abc8b74dca6a8d521a2b07b253b",
   "lean_toolchain": "leanprover/lean4:v4.34.0",
-  "scope": "Hansen Chapter 16: partial-sum processes and the functional CLT, the Beveridge-Nelson decomposition, demeaned/detrended limits, stochastic integrals and Ito's formula, Dickey-Fuller and ADF limits, KPSS, spurious regression, cointegration (Granger representation), Johansen reduced-rank MLE and the trace test (scalar case).",
+  "scope": "Hansen Chapter 16: partial-sum processes and the functional CLT (scalar and vector, in C([0,1],R^m)), the Beveridge-Nelson decomposition, demeaned/detrended limits, stochastic integrals and Ito's formula (scalar and vector), Dickey-Fuller and ADF limits, KPSS, spurious regression, cointegration (Granger representation), non-stationary VARs, Johansen reduced-rank MLE and the trace test.",
   "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Hansen, Econometrics (2022), Chapter 16"
 }

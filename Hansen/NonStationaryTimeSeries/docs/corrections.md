@@ -88,11 +88,18 @@ The p. 567 error was checked on the page image.
 
 ## Departures
 
-- D1 (scalar throughout). Every limit theorem is proved for `m = 1`. No functional CLT in
-  `C([0,1], ℝ^m)` is available, so vector Brownian motion, the vector cases of Theorems 16.1,
-  16.3, 16.5–16.7 and 16.12, and Theorems 16.16, 16.19, 16.20 and the general 16.22 are not
-  formalised. The exception is the joint FCLT for two *independent* scalar random walks
-  (`spr_joint_fclt`, via `spr_tendstoInDistribution_prod`). The algebra (Beveridge–Nelson
+- D1 (scalar and vector). The functional CLT in `C([0,1], ℝ^m)` is proved (`VectorFCLT`:
+  `theorem_16_1_vec`, `theorem_16_3_vec`), together with vector Brownian motion (Definition 16.1,
+  `VectorPaths`), the vector stochastic integral `∫W dW'` (`VectorStochInt`), the vector basic
+  application of Theorem 16.6 (`theorem_16_6_vec`), Theorem 16.16 for `p = 1`
+  (`theorem_16_16_p1`) and Theorem 16.22 for `r = 0` in trace form (`theorem_16_22_trace`).
+  The other results remain scalar: the vector cases of Theorems 16.5, 16.7 and 16.12, Theorem
+  16.16 with lagged differences, Theorems 16.19, 16.20 and the general 16.22 (`r > 0`, Trend
+  Models 2–4) are not formalised (see the source map). A vector path is represented by its `m`
+  coordinate paths in `ι → C([0,1], ℝ)` (the product of the uniform metrics is equivalent to the
+  uniform metric of `C([0,1], ℝ^m)`, so the topologies and Borel sets agree); the limit
+  `B = Σ^{1/2}W` is `vfcLin A` under the product Wiener measure `vfcWiener ι` for any `A` with
+  `AAᵀ = Σ` (its law depends only on `Σ`, `def_16_1_vec_unique`). The algebra (Beveridge–Nelson
   vector version, Granger representation, VECM, Johansen) is matrix-valued.
 - D2 (polygonal paths). Hansen's step function `S_n(r) = n^{−1/2}S_{⌊nr⌋}` in `D[0,1]` is replaced
   by the polygonal path through `(k/n, S_k/√n)` in `C([0,1], ℝ)` (MT `polygonal`, as in HAY9).
@@ -136,8 +143,11 @@ The p. 567 error was checked on the page image.
   `t = 0, …, n − 1` (HAY9 `detrendSeq`, the same span as Hansen's).
 - D11 (stochastic integrals). Definition 16.4 is scalar, with integrand a path functional (every
   integral Hansen needs, `∫W dW`, `∫W* dW`, `∫W** dW`, is of this form); Theorem 16.6 is proved
-  only for its basic application `X_n = S_n` (`theorem_16_6`, `theorem_16_6_joint`), not in the
-  Kurtz–Protter generality.
+  only for its basic application `X_n = S_n` (`theorem_16_6`, `theorem_16_6_joint`, and the vector
+  `theorem_16_6_vec`), not in the Kurtz–Protter generality. In the vector case the off-diagonal
+  entries of `∫W dW'` are defined as limits of the Riemann sums along the dyadic partitions
+  `N = 2^j` (almost sure and in probability, `vsi_ito_dyadic`); the diagonal entries are Itô's
+  `½(W_a(1)² − 1)` along all `N` (Theorem 16.8).
 - D12 (Theorem 16.12). Scalar `X_t` with polygonal `X_n` and a scalar normalisation `d_n` (Hansen's
   `D_n⁻¹X_t` is a vector); the sum runs over `t = 0, …, n − 1`.
 - D13 (Theorems 16.13–16.14 lag indexing). Hansen's `a(z)` of order `p − 1` in `a(L)ΔY_t = e_t` is
@@ -146,8 +156,11 @@ The p. 567 error was checked on the page image.
 - D14 (Theorem 16.21). The Frisch–Waugh–Lovell concentration on the lagged differences and the
   intercept is not restated (as in HAN11); the book's normalisation `β'(Û₁'Û₁/n)β = I_r`
   corresponds to HAN11's `G'Û₁'Û₁G = I_r` under `β = √nG` (`joh_normalisation`).
-- D15 (Theorem 16.22). Only `m = 1`, `r = 0`, Trend Model 1 (`theorem_16_22_scalar`), where the
-  trace limit is `(∫W dW)²/∫W²`.
+- D15 (Theorem 16.22). `r = 0`, Trend Model 1, no lagged differences: for `m = 1` the LR
+  statistic itself (`theorem_16_22_scalar`, limit `(∫W dW)²/∫W²`); for general `m` the trace
+  statistic `n tr(S₀₀⁻¹S₀₁S₁₁⁻¹S₁₀) = n Σ_j λ̂_j` (`theorem_16_22_trace`), which is
+  `LR(0) = −n Σ_j log(1 − λ̂_j)` to first order (Hansen's sketch `−n log(1 − λ) ≃ nλ`,
+  `joh_log_approx`); the remainder `LR(0) − n Σ λ̂_j → 0` is not formalised for `m > 1`.
 - D16 (exercises). In Exercise 16.3 the innovation `e_t` is a strictly stationary ergodic
   martingale difference sequence and `u_t` any strictly stationary square-integrable process
   (Hansen: `(e_t, u_t) ∼ I(0)`), so the limit is `σW`; in Exercise 16.4 "i.i.d." is replaced by
@@ -155,3 +168,16 @@ The p. 567 error was checked on the page image.
   instance `ex16_gaussian_wn`); Exercise 16.1(c) is proved for each fixed `r > 0`.
 - D17 (Definition 16.3). `trdIsFullRankI0` is stated but not used by any later result, and has no
   instance.
+- D18 (vector moment conditions). The vector theorems assume only second moments and a vector
+  martingale difference sequence (each coordinate an m.d.s. for a common filtration), strictly
+  stationary and ergodic. Theorem 16.16 assumes `E‖e_t‖⁴ < ∞`, which is not needed for the
+  coefficient limit proved here; `Σ > 0` enters as `det A ≠ 0`.
+- D19 (Theorem 16.16). Proved for `p = 1` (no lagged differences, `D(L) = I`): `nÂ ⇒
+  (∫dB B')(∫BB')⁻¹ = A(∫dW W')(∫WW')⁻¹A⁻¹`; Hansen's `Σ^{1/2}(…)Σ^{−1/2}` is the case
+  `A = Σ^{1/2}`. The joint limit with `√n(D̂ − D)` (lagged differences) is not formalised.
+- D20 (proof of Theorem 16.1). Hansen proves tightness by asymptotic equicontinuity (p. 592); the
+  vector proof uses coordinatewise tightness (Meyn–Tweedie's martingale block condition), the
+  martingale-array CLT for the linear fidis, and Prokhorov's theorem. The vector Theorem 16.6 is
+  proved by Billingsley's approximation theorem (`vsl_tendstoInDistribution_of_approx`) with
+  dyadic Riemann sums; the almost sure invertibility of `∫WW'` needed for Theorems 16.16 and 16.22
+  is proved in `VectorGram` (`vgr_ae_det_ne_zero`).
