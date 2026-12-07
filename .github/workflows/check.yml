@@ -53,6 +53,7 @@ jobs:
           - Hansen/MultipleChoice
           - Hansen/CensoringSelection
           - Hansen/ModelSelection
+          - Hansen/MachineLearning
     defaults:
       run:
         working-directory: ${{ matrix.project }}

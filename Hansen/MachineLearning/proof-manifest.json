@@ -1,0 +1,25 @@
+{
+  "library": "HANMachineLearning",
+  "modules": [
+    "HANMachineLearning/Norms.lean",
+    "HANMachineLearning/Ridge.lean",
+    "HANMachineLearning/RidgeMSE.lean",
+    "HANMachineLearning/Lasso.lean",
+    "HANMachineLearning/LassoRates.lean",
+    "HANMachineLearning/Inference.lean",
+    "HANMachineLearning/TreesBagging.lean",
+    "HANMachineLearning/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANMachineLearning/Norms.lean": 16,
+    "HANMachineLearning/Ridge.lean": 23,
+    "HANMachineLearning/RidgeMSE.lean": 14,
+    "HANMachineLearning/Lasso.lean": 26,
+    "HANMachineLearning/LassoRates.lean": 21,
+    "HANMachineLearning/Inference.lean": 19,
+    "HANMachineLearning/TreesBagging.lean": 7,
+    "HANMachineLearning/Exercises.lean": 12
+  },
+  "scope": "Hansen, Econometrics (2022), Chapter 29 (Machine Learning): ridge, Lasso (KKT, oracle inequality Theorem 29.3), elastic net, post-Lasso, trees and bagging, Lasso IV, double selection, post-regularisation and DML algebra, and the analytic exercises",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Hansen, Econometrics (2022), Chapter 29"
+}
