@@ -97,3 +97,10 @@ item is located in the [source map](source-map.md).
    map); 7.20 and 7.25 as least squares on `(√W Y, √W X)`; 7.12–7.14 as the gradients and
    variances that the delta method (Theorem 7.9) uses; 7.17(c) is exact arithmetic on the
    printed numbers.
+
+15. **Exercise 7.19.** Hansen splits the `2n` observations at random. Here the halves are the
+   even- and odd-numbered observations (`splitEven`, `splitOdd`): for an i.i.d. sample every
+   split into two halves of `n` that does not depend on the data gives the same joint law of
+   `(β̂₁, β̂₂)`, so the limit `√n(β̂₁ − β̂₂) →d N(0, 2V_β)` (`exercise_7_19`) is the same. The
+   two estimators are independent (`split_indepFun_olsB`) and the joint step is F4's
+   `indjoint_sub_gaussian`.

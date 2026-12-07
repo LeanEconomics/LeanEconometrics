@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-02T14:16:58.785939+00:00",
-  "theorems": 178,
+  "checked_at_utc": "2026-12-07T20:38:04.634313+00:00",
+  "theorems": 190,
   "module_theorems": {
     "HANAsymptoticLeastSquares/Setup.lean": 15,
     "HANAsymptoticLeastSquares/Instance.lean": 18,
@@ -15,9 +15,10 @@
     "HANAsymptoticLeastSquares/Edgeworth.lean": 3,
     "HANAsymptoticLeastSquares/Exercises.lean": 9,
     "HANAsymptoticLeastSquares/ExercisesB.lean": 15,
-    "HANAsymptoticLeastSquares/ExercisesC.lean": 14
+    "HANAsymptoticLeastSquares/ExercisesC.lean": 14,
+    "HANAsymptoticLeastSquares/SplitSample.lean": 12
   },
-  "audited_declarations": 228,
+  "audited_declarations": 242,
   "declarations": [
     {
       "name": "Hansen.AsymptoticLeastSquares.qXY",
@@ -1158,6 +1159,76 @@
       "name": "Hansen.AsymptoticLeastSquares.exercise_7_22_a",
       "kind": "theorem",
       "module": "HANAsymptoticLeastSquares/ExercisesC.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.split_sub_gaussian",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/SplitSample.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.splitEven",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/SplitSample.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.splitOdd",
+      "kind": "def",
+      "module": "HANAsymptoticLeastSquares/SplitSample.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.split_randomSample_even",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/SplitSample.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.split_randomSample_odd",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/SplitSample.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.split_integral_one",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/SplitSample.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.split_sigmaXX_odd",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/SplitSample.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.split_qXY_odd",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/SplitSample.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.split_projCoef_odd",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/SplitSample.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.split_avar_odd",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/SplitSample.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.split_assumption72_even",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/SplitSample.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.split_assumption72_odd",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/SplitSample.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.split_indepFun_olsB",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/SplitSample.lean"
+    },
+    {
+      "name": "Hansen.AsymptoticLeastSquares.exercise_7_19",
+      "kind": "theorem",
+      "module": "HANAsymptoticLeastSquares/SplitSample.lean"
     }
   ],
   "full_build": "passed",
@@ -2306,6 +2377,68 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.split_sub_gaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.splitEven": [],
+    "Hansen.AsymptoticLeastSquares.splitOdd": [],
+    "Hansen.AsymptoticLeastSquares.split_randomSample_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.split_randomSample_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.split_integral_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.split_sigmaXX_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.split_qXY_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.split_projCoef_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.split_avar_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.split_assumption72_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.split_assumption72_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.split_indepFun_olsB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.AsymptoticLeastSquares.exercise_7_19": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "source_sha256": {
@@ -2323,15 +2456,16 @@
     "HANAsymptoticLeastSquares/Exercises.lean": "6dab9dc090b156460297f1b571766e2b0f03df689bbca347a904ce276c663eb4",
     "HANAsymptoticLeastSquares/ExercisesB.lean": "4767e2efe281ab49955fc8c37002ce9cef3b63803d8ea794b0281eefdf1650a3",
     "HANAsymptoticLeastSquares/ExercisesC.lean": "9516c1c118aad90cf3a5756a239fc9d11f142c1a9e38db2ef746ac6fcc18630e",
-    "HANAsymptoticLeastSquares.lean": "bd49260545e3b725b5cdd6e5003fb50e1b1c6278b1a2b5552d03b9116520736c",
+    "HANAsymptoticLeastSquares/SplitSample.lean": "b61b45d663899c4cfd93f621b5fe06470abcf344c8cfa492340091ffe4b9e1c4",
+    "HANAsymptoticLeastSquares.lean": "1505137ea14a9e9158404b7dd919ef5bf3f8751e56003b0d761389a2a02df9c2",
     "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
     "lakefile.toml": "1b0826513c4483b360fb4e2128be3b017d8aeaf449e0b9a0fb461f711d8f5f9b",
     "lake-manifest.json": "2ffe0ac1a7ab403e7d3e0c9bd310a706d310407903c9249e4b316c33c10d7640",
-    "proof-manifest.json": "b1e8dfb8e2416efb93cd95a74e30bcc967de0414427004b1f7f15397d6116d45",
+    "proof-manifest.json": "84c1757546485ab7b5ec96e47063dd451fe763df04ba5063b43c8e984b5a321b",
     "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
   },
-  "fresh_audit_sha256": "3b94cab23eb12b29053358beb794ea13c0e6cf090b93e4ec2c3fad358bd6fd96",
+  "fresh_audit_sha256": "217637998b6cc50e178c0f917a4ccd35b9a84cf0a1c67010427e56cad41ed0c8",
   "lean_toolchain": "leanprover/lean4:v4.34.0",
   "scope": "Hansen Chapter 7: consistency and asymptotic normality of least squares for the projection coefficient under iid sampling, covariance matrix estimation, functions of parameters, t and Wald statistics, and uniform residual and leverage bounds.",
   "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 7"

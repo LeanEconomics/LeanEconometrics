@@ -186,6 +186,15 @@ statements built on them are Hayashi Ch 2 material.
 | p. 165 | `Var(gᵢ) = σ²xᵢxᵢ'` | the variance step of `fixreg_weighted_clt` (with `fixreg_quad_vecMulVec`) |
 | p. 165 | the Lindeberg–Feller CLT | `lindeberg_clt`, `lindeberg_clt_vector` |
 
+## Joint convergence of independent sequences (closer task, for Hansen Exercises 7.19, 8.18(b), 9.2)
+
+| Source | Claim | Lean |
+| --- | --- | --- |
+| — | `Xₙ →d μ`, `Yₙ →d ν`, `Xₙ ⟂ Yₙ` for each `n` ⇒ `(Xₙ, Yₙ) →d μ ⊗ ν` (independent coupling of the limits), in `WithLp 2 (E × F)` and in `E × F` | `indjoint_tendstoInDistribution_toLp`, `indjoint_tendstoInDistribution` (law of an independent pair: `indjoint_map_toLp_eq`) |
+| — | continuous mapping for the pair; `Xₙ ± Yₙ →d X ± Y`, `Xₙ + Yₙ →d μ ∗ ν` | `indjoint_continuous_comp`, `indjoint_add`, `indjoint_sub`, `indjoint_add_conv` |
+| — | sum of independent normals: `N(0, S₁) ∗ N(0, S₂) = N(0, S₁ + S₂)`; `−Z ~ N(0, S)`; `Xₙ ± Yₙ →d N(0, S₁ + S₂)` | `indjoint_conv_multivariateGaussian`, `indjoint_map_neg_multivariateGaussian`, `indjoint_neg_gaussian`, `indjoint_add_gaussian`, `indjoint_sub_gaussian` |
+| — | stacking: `(Xₙ', Yₙ')' →d N(0, diag(S₁, S₂))`; `diag(S₁, S₂) ⪰ 0` | `indjoint_stack_gaussian`, `indjoint_map_stack_multivariateGaussian`, `indjoint_fromBlocks_posSemidef` |
+
 ## Not formalised and deferred
 
 | Source | Claim | Status |

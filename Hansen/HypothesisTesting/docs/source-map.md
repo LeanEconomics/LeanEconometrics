@@ -250,12 +250,12 @@ Reused from dependencies (proposal decision 4: proved once, cited here). Hansen 
 | p. 250, Figure 9.3(b) | `π(λ)` increasing in `λ`, `π(0) = α` | F3 `nc_power_mono`, `nc_zero` |
 | p. 250 | `λ = 3.85, 4.96, 5.77`; 28%, 50% | not formalised (numerical) |
 
-## §9.24 Exercises (pp. 250–256) — `Exercises`
+## §9.24 Exercises (pp. 250–256) — `Exercises`, `TwoSamples`
 
 | Source | Claim | Lean |
 | --- | --- | --- |
 | Exercise 9.1 | `R̄²` rises iff `|T_{k+1}| > 1` | `exercise_9_1` (`adjR2`, `ex_adjR2_iff`) |
-| Exercise 9.2 | two independent samples: asymptotic law of `β̂₂ − β̂₁`, Wald test | not formalised: needs joint convergence in distribution of two independent sequences, as Hansen Ch 7 Exercise 7.19 |
+| Exercise 9.2 | two independent samples: asymptotic law of `β̂₂ − β̂₁`, Wald test | module `TwoSamples`: (a) `exercise_9_2_a` (independent estimators; F4 `indjoint_sub_gaussian`), `exercise_9_2_a_ols` (OLS under Assumption 7.2 for each sample; independence HAN8 `indsamp_indepFun_olsB`); (b) `twoSampleWald`; (c) `exercise_9_2_c`, `exercise_9_2_c_ols` (`W →d χ²_k` under `H₀ : β₁ = β₂`) |
 | Exercise 9.3 | (a) size of "reject if `|T| < c₁` or `|T| > c₂`" is `α`; (b) is it good? | (a) `exercise_9_3` (`ex_two_tail`); (b) not formalised (discussion) |
 | Exercise 9.4 | (a) the same for `W` with `χ²_q`; (b) | (a) `exercise_9_4`; (b) not formalised (discussion) |
 | Exercise 9.5 | test of `β₁ = β₂`: `R = [I, −I]'` | `exercise_9_5` (`ex_rank_of_det`), then `theorem_9_2` |

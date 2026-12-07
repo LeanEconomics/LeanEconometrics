@@ -10,7 +10,8 @@
     "HANHypothesisTesting/Inversion.lean",
     "HANHypothesisTesting/Power.lean",
     "HANHypothesisTesting/LocalPower.lean",
-    "HANHypothesisTesting/Exercises.lean"
+    "HANHypothesisTesting/Exercises.lean",
+    "HANHypothesisTesting/TwoSamples.lean"
   ],
   "theorem_counts": {
     "HANHypothesisTesting/Basic.lean": 16,
@@ -22,7 +23,8 @@
     "HANHypothesisTesting/Inversion.lean": 10,
     "HANHypothesisTesting/Power.lean": 11,
     "HANHypothesisTesting/LocalPower.lean": 18,
-    "HANHypothesisTesting/Exercises.lean": 22
+    "HANHypothesisTesting/Exercises.lean": 22,
+    "HANHypothesisTesting/TwoSamples.lean": 4
   },
   "scope": "Hansen Chapter 9: size and power, t, Wald, minimum distance, F, Hausman and score tests, test inversion, Bonferroni, consistency and local power of tests.",
   "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 9"

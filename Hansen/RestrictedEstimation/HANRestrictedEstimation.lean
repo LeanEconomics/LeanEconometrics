@@ -5,3 +5,4 @@ import HANRestrictedEstimation.Asymptotics
 import HANRestrictedEstimation.Nonlinear
 import HANRestrictedEstimation.Instances
 import HANRestrictedEstimation.Exercises
+import HANRestrictedEstimation.IndependentSamples

@@ -14,7 +14,8 @@
     "HANAsymptoticLeastSquares/Edgeworth.lean",
     "HANAsymptoticLeastSquares/Exercises.lean",
     "HANAsymptoticLeastSquares/ExercisesB.lean",
-    "HANAsymptoticLeastSquares/ExercisesC.lean"
+    "HANAsymptoticLeastSquares/ExercisesC.lean",
+    "HANAsymptoticLeastSquares/SplitSample.lean"
   ],
   "theorem_counts": {
     "HANAsymptoticLeastSquares/Setup.lean": 15,
@@ -30,7 +31,8 @@
     "HANAsymptoticLeastSquares/Edgeworth.lean": 3,
     "HANAsymptoticLeastSquares/Exercises.lean": 9,
     "HANAsymptoticLeastSquares/ExercisesB.lean": 15,
-    "HANAsymptoticLeastSquares/ExercisesC.lean": 14
+    "HANAsymptoticLeastSquares/ExercisesC.lean": 14,
+    "HANAsymptoticLeastSquares/SplitSample.lean": 12
   },
   "scope": "Hansen Chapter 7: consistency and asymptotic normality of least squares for the projection coefficient under iid sampling, covariance matrix estimation, functions of parameters, t and Wald statistics, and uniform residual and leverage bounds.",
   "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 7"

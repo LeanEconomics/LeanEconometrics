@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-02T15:10:51.301473+00:00",
-  "theorems": 129,
+  "checked_at_utc": "2026-12-07T20:35:18.132188+00:00",
+  "theorems": 132,
   "module_theorems": {
     "HANRestrictedEstimation/CLS.lean": 25,
     "HANRestrictedEstimation/FiniteSample.lean": 18,
@@ -8,9 +8,10 @@
     "HANRestrictedEstimation/Asymptotics.lean": 28,
     "HANRestrictedEstimation/Nonlinear.lean": 9,
     "HANRestrictedEstimation/Instances.lean": 9,
-    "HANRestrictedEstimation/Exercises.lean": 7
+    "HANRestrictedEstimation/Exercises.lean": 7,
+    "HANRestrictedEstimation/IndependentSamples.lean": 3
   },
-  "audited_declarations": 168,
+  "audited_declarations": 171,
   "declarations": [
     {
       "name": "Hansen.RestrictedEstimation.clsCoef",
@@ -851,6 +852,21 @@
       "name": "Hansen.RestrictedEstimation.exercise_8_22_b",
       "kind": "theorem",
       "module": "HANRestrictedEstimation/Exercises.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.indsamp_indepFun_olsB",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/IndependentSamples.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_18_b_indep",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/IndependentSamples.lean"
+    },
+    {
+      "name": "Hansen.RestrictedEstimation.exercise_8_18_b_ols",
+      "kind": "theorem",
+      "module": "HANRestrictedEstimation/IndependentSamples.lean"
     }
   ],
   "full_build": "passed",
@@ -1699,6 +1715,21 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.indsamp_indepFun_olsB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_18_b_indep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.RestrictedEstimation.exercise_8_18_b_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "source_sha256": {
@@ -1709,15 +1740,16 @@
     "HANRestrictedEstimation/Nonlinear.lean": "5ff3d0c1fbf1ca10eb5cde46cc25ee643aa928f7ef28d3947f7ea3ce145675e5",
     "HANRestrictedEstimation/Instances.lean": "99ea5230fb703c52db67f886bfcb92d5e95d31c2ad175d5d89b3a9b0c1f2757b",
     "HANRestrictedEstimation/Exercises.lean": "f12b3eb7f772c8b959a144d66223c516d6305556ac44a4d2db3a3c4ad0da967c",
-    "HANRestrictedEstimation.lean": "680c57ce0426d79275d9e67b517fe62a2dc025a8199584f0265f099281d5b964",
+    "HANRestrictedEstimation/IndependentSamples.lean": "95f5e55496193ce5e2f2e7e61c2c0ebe7f615618c75a88ac7588e92c67fb3284",
+    "HANRestrictedEstimation.lean": "12c301781639a278efe714d5f2a8796ea308c4c3cba508a0bbea6121175a6314",
     "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
     "lakefile.toml": "9a0dd6d41862a7db25336d063a8573bd76b2bb7597b1de1b0d20187d3615d124",
     "lake-manifest.json": "f5f8c34fe533ec8766982fd78e292a698feb3f1454d0d25b9fe4c2482e56a315",
-    "proof-manifest.json": "36c1dcc08717bbfe1b79140474b33969c4c7d13eeb31818a2d09579b91fe2cd5",
+    "proof-manifest.json": "306b511a293760d5ea0696d67c3b9187adf6c0aa1d938c2185fbc353f85a7694",
     "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
   },
-  "fresh_audit_sha256": "9509046b3b49153f429da77864c4d463a94b6b5342b8abec735eb4b7294a61e2",
+  "fresh_audit_sha256": "5c2a5b6c33ed1418c7ea14297aef7a839b8ab7db8e5fcee38449fbee8a162527",
   "lean_toolchain": "leanprover/lean4:v4.34.0",
   "scope": "Hansen Chapter 8: constrained least squares, minimum distance and efficient minimum distance estimation, the Hausman equality, misspecification, nonlinear and inequality restrictions.",
   "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 8"

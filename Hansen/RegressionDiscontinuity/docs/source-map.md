@@ -159,9 +159,15 @@ conditional expectations, so the pointwise statements of the chapter are meaning
    proved: the exact finite-sample conditional mean and variance (`rd_cond_mean`,
    `rd_cond_var`), unbiasedness for linear `m` (`rd_est_unbiased`), the algebra of the bias with
    common and different bandwidths (`rd_bias_common_zero`, `rd_bias_different_bw`), and the
-   variance estimator (`rd_varHat_*`). The joint normality of the two one-sided estimators would
-   also need joint convergence in distribution of independent sequences, which F4 does not
-   provide (Hansen Ch 12 records the same gap for Exercise 12.18).
+   variance estimator (`rd_varHat_*`). The joint step from the two one-sided estimators to `θ̂`
+   is now available: F4's `indjoint_sub_gaussian` (joint convergence in distribution of
+   independent sequences, module `IndependentJoint`) gives `√(nh)(θ̂ − θ) →d N(0, V₀ + V₁)` from
+   the two one-sided limits when the two one-sided estimators are independent (as for the
+   errors on the two sides of the cutoff given the regressors; in a single i.i.d. sample the
+   numbers of observations on each side are random, and the one-sided boundary CLT would be
+   stated jointly for the pair, which the same Lindeberg step delivers). The asymptotic
+   normality of `θ̂` therefore lacks only the HAN19 boundary local linear asymptotics (the
+   one-sided Theorems 19.6 and 19.9) described above.
 2. **Consistency of `V̂₀ + V̂₁`** (p. 751): needs the same boundary LL theory.
 3. **The local linear FRD estimator as a just-identified IV estimator** (p. 758) with regressors
    `(1, X − c, (X − c)T, D)` and instruments `(1, X − c, (X − c)T, T)`: a `4 × 4` indirect least

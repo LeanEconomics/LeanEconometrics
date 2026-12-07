@@ -8,3 +8,4 @@ import HANHypothesisTesting.Inversion
 import HANHypothesisTesting.Power
 import HANHypothesisTesting.LocalPower
 import HANHypothesisTesting.Exercises
+import HANHypothesisTesting.TwoSamples

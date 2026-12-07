@@ -188,7 +188,7 @@ Reused from dependencies (proposal decision 4: proved once, cited here). Hayashi
 | Exercise 8.15 | (8.27) | `eq_8_27` |
 | Exercise 8.16 | (8.29), (8.30), (8.31) | `eq_8_30`, `eq_8_31`; (8.29) in the example only (corrections 17) |
 | Exercise 8.17 | (8.32)–(8.34) | `eq_8_32_8_34` |
-| Exercise 8.18 | (a) `β̃ = (V̂₁⁻¹ + V̂₂⁻¹)⁻¹(V̂₁⁻¹β̂₁ + V̂₂⁻¹β̂₂)`; (b) limit `N(0, (V₁⁻¹ + V₂⁻¹)⁻¹)`; (c) different `n₁`, `n₂` | `exercise_8_18_a`; `exercise_8_18_b` (given joint asymptotic normality of the stacked estimator; the joint step from independence is not formalised, as for Exercise 7.19); (c) not formalised (open question) |
+| Exercise 8.18 | (a) `β̃ = (V̂₁⁻¹ + V̂₂⁻¹)⁻¹(V̂₁⁻¹β̂₁ + V̂₂⁻¹β̂₂)`; (b) limit `N(0, (V₁⁻¹ + V₂⁻¹)⁻¹)`; (c) different `n₁`, `n₂` | `exercise_8_18_a`; `exercise_8_18_b` (given joint asymptotic normality of the stacked estimator); the joint step from the independence of the two samples: `exercise_8_18_b_indep` (independent estimators, F4 `indjoint_stack_gaussian`) and `exercise_8_18_b_ols` (OLS on two independent samples under Assumption 7.2 with `β₁ = β₂`; independence `indsamp_indepFun_olsB`), module `IndependentSamples`; (c) not formalised (open question) |
 | Exercise 8.19 | cps09mar | not formalised (empirical) |
 | Exercise 8.20 | (a) interpretation; (b) `ĝ(x)`; (c) asymptotic law; (d) interval; (e) concavity; (f) monotonicity on `[x_L, x_U]` | (a) not formalised (discussion); `exercise_8_20_b`, `exercise_8_20_c`; (d) Hansen Ch 7 `theorem_7_12` (procedure); `exercise_8_20_e`, `exercise_8_20_f` |
 | Exercise 8.21 | (a) ordering of `σ̂², σ̃², σ̄²`; (b) law of `T_n`; (c) homoskedastic case | `exercise_8_21_a`; (b), (c) not formalised |

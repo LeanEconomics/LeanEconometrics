@@ -15,7 +15,8 @@
     "EMFAsymptotics/HeterogeneousCLT.lean",
     "EMFAsymptotics/MaxBound.lean",
     "EMFAsymptotics/CDF.lean",
-    "EMFAsymptotics/FixedRegressors.lean"
+    "EMFAsymptotics/FixedRegressors.lean",
+    "EMFAsymptotics/IndependentJoint.lean"
   ],
   "theorem_counts": {
     "EMFAsymptotics/RandomSample.lean": 7,
@@ -32,8 +33,9 @@
     "EMFAsymptotics/HeterogeneousCLT.lean": 10,
     "EMFAsymptotics/MaxBound.lean": 8,
     "EMFAsymptotics/CDF.lean": 9,
-    "EMFAsymptotics/FixedRegressors.lean": 12
+    "EMFAsymptotics/FixedRegressors.lean": 12,
+    "EMFAsymptotics/IndependentJoint.lean": 15
   },
-  "scope": "Large-sample theory for econometrics: iid random samples, modes of convergence for vectors and matrices, laws of large numbers, the iid and the Lindeberg-Feller (triangular-array, multivariate, Lyapunov) central limit theorems with Hansen's Theorems 6.4-6.5, weighted sums with fixed regressors and the time regression, the cdf characterisation of convergence in distribution, continuous mapping and Slutsky with random matrices, o_p and O_p, the delta method, uniform integrability with convergence of moments, and the maximum bound of Theorem 6.15.",
+  "scope": "Large-sample theory for econometrics: iid random samples, modes of convergence for vectors and matrices, laws of large numbers, the iid and the Lindeberg-Feller (triangular-array, multivariate, Lyapunov) central limit theorems with Hansen's Theorems 6.4-6.5, weighted sums with fixed regressors and the time regression, the cdf characterisation of convergence in distribution, continuous mapping and Slutsky with random matrices, o_p and O_p, the delta method, uniform integrability with convergence of moments, and the maximum bound of Theorem 6.15, and joint convergence in distribution of independent sequences with sums of independent asymptotically normal vectors.",
   "source": "Shared infrastructure for Fumio Hayashi, Econometrics (Princeton University Press, 2000) and Bruce E. Hansen, Econometrics (Princeton University Press, 2022): F4 Asymptotics"
 }

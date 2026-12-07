@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-02T16:03:51.894620+00:00",
-  "theorems": 142,
+  "checked_at_utc": "2026-12-07T20:37:38.335828+00:00",
+  "theorems": 146,
   "module_theorems": {
     "HANHypothesisTesting/Basic.lean": 16,
     "HANHypothesisTesting/TTests.lean": 14,
@@ -11,9 +11,10 @@
     "HANHypothesisTesting/Inversion.lean": 10,
     "HANHypothesisTesting/Power.lean": 11,
     "HANHypothesisTesting/LocalPower.lean": 18,
-    "HANHypothesisTesting/Exercises.lean": 22
+    "HANHypothesisTesting/Exercises.lean": 22,
+    "HANHypothesisTesting/TwoSamples.lean": 4
   },
-  "audited_declarations": 164,
+  "audited_declarations": 169,
   "declarations": [
     {
       "name": "Hansen.HypothesisTesting.nullSet",
@@ -834,6 +835,31 @@
       "name": "Hansen.HypothesisTesting.exercise_9_24_a",
       "kind": "theorem",
       "module": "HANHypothesisTesting/Exercises.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_2_a",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TwoSamples.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.twoSampleWald",
+      "kind": "def",
+      "module": "HANHypothesisTesting/TwoSamples.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_2_c",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TwoSamples.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_2_a_ols",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TwoSamples.lean"
+    },
+    {
+      "name": "Hansen.HypothesisTesting.exercise_9_2_c_ols",
+      "kind": "theorem",
+      "module": "HANHypothesisTesting/TwoSamples.lean"
     }
   ],
   "full_build": "passed",
@@ -1654,6 +1680,31 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_2_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.twoSampleWald": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_2_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_2_a_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.HypothesisTesting.exercise_9_2_c_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "source_sha256": {
@@ -1667,15 +1718,16 @@
     "HANHypothesisTesting/Power.lean": "1d470bc15bb57c61da1db6e71b4a7c1d39fc2ea874f8ddf1008b6318f07462b9",
     "HANHypothesisTesting/LocalPower.lean": "b7e08ecf8b3591344b25c865a5e1d52d129e88095d2b8eedcb391097a2ccc3f3",
     "HANHypothesisTesting/Exercises.lean": "cf544936dd6228dfd767b0eddb560da7a892caac43e36548733300b080936bca",
-    "HANHypothesisTesting.lean": "8b76663c42a95baaa61fdb7b035bbf0634828b27975248f945b5754de4b6b57a",
+    "HANHypothesisTesting/TwoSamples.lean": "0f68efc167fdd8f18ad9c623e0383fa25c27e78a4bd11604e90879fee09d5d87",
+    "HANHypothesisTesting.lean": "4b8db7c5d624a40a2b7d8f91fb7e86a3c4d4d509f8aa4afa3fb9f70571647340",
     "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
     "lakefile.toml": "bdd571cf996e8fba053780f06ea7b0519c65717f949e3bedd268ccee99c9937a",
     "lake-manifest.json": "a24e3317d7c9a7e83d42b153cf0dd28d09a0f3187187b8e353ce34f5e79f2ad7",
-    "proof-manifest.json": "1ba9f2ddfef19c2d2436dba0d2d56a095aa81f19770ef6815cea80c5b8cbfe7d",
+    "proof-manifest.json": "3e9f0e08260055dbdc410ef2fd9ae33f16efbfc070d4a98c72d8b8fdd738ee81",
     "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
   },
-  "fresh_audit_sha256": "ac43a96987d47aa23a88d36c0d3749be9c7c0e153255a0f1b35550b6d3426ea5",
+  "fresh_audit_sha256": "8b4a1aee7c01890ed959ed462c8cead2b4e8017ab525822b71456af904c59970",
   "lean_toolchain": "leanprover/lean4:v4.34.0",
   "scope": "Hansen Chapter 9: size and power, t, Wald, minimum distance, F, Hausman and score tests, test inversion, Bonferroni, consistency and local power of tests.",
   "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 9"

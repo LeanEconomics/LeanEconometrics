@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-01T07:34:49.406034+00:00",
-  "theorems": 184,
+  "checked_at_utc": "2026-12-07T20:33:41.874219+00:00",
+  "theorems": 199,
   "module_theorems": {
     "EMFAsymptotics/RandomSample.lean": 7,
     "EMFAsymptotics/Modes.lean": 20,
@@ -16,9 +16,10 @@
     "EMFAsymptotics/HeterogeneousCLT.lean": 10,
     "EMFAsymptotics/MaxBound.lean": 8,
     "EMFAsymptotics/CDF.lean": 9,
-    "EMFAsymptotics/FixedRegressors.lean": 12
+    "EMFAsymptotics/FixedRegressors.lean": 12,
+    "EMFAsymptotics/IndependentJoint.lean": 15
   },
-  "audited_declarations": 207,
+  "audited_declarations": 222,
   "declarations": [
     {
       "name": "Econometrics.Asymptotics.IsSampleFrom",
@@ -1054,6 +1055,81 @@
       "name": "Econometrics.Asymptotics.eq_2_12_11",
       "kind": "theorem",
       "module": "EMFAsymptotics/FixedRegressors.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.indjoint_map_toLp_eq",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/IndependentJoint.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.indjoint_tendstoInDistribution_toLp",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/IndependentJoint.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.indjoint_tendstoInDistribution",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/IndependentJoint.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.indjoint_continuous_comp",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/IndependentJoint.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.indjoint_add",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/IndependentJoint.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.indjoint_sub",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/IndependentJoint.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.indjoint_add_conv",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/IndependentJoint.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.indjoint_conv_multivariateGaussian",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/IndependentJoint.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.indjoint_map_neg_multivariateGaussian",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/IndependentJoint.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.indjoint_neg_gaussian",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/IndependentJoint.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.indjoint_add_gaussian",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/IndependentJoint.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.indjoint_sub_gaussian",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/IndependentJoint.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.indjoint_fromBlocks_posSemidef",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/IndependentJoint.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.indjoint_map_stack_multivariateGaussian",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/IndependentJoint.lean"
+    },
+    {
+      "name": "Econometrics.Asymptotics.indjoint_stack_gaussian",
+      "kind": "theorem",
+      "module": "EMFAsymptotics/IndependentJoint.lean"
     }
   ],
   "full_build": "passed",
@@ -2097,6 +2173,81 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.indjoint_map_toLp_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.indjoint_tendstoInDistribution_toLp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.indjoint_tendstoInDistribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.indjoint_continuous_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.indjoint_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.indjoint_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.indjoint_add_conv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.indjoint_conv_multivariateGaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.indjoint_map_neg_multivariateGaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.indjoint_neg_gaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.indjoint_add_gaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.indjoint_sub_gaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.indjoint_fromBlocks_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.indjoint_map_stack_multivariateGaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Econometrics.Asymptotics.indjoint_stack_gaussian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "source_sha256": {
@@ -2115,16 +2266,17 @@
     "EMFAsymptotics/MaxBound.lean": "0a696873685de9ec1459fa399bdb1fcf1967ccf90610c3f973350fe67af0adee",
     "EMFAsymptotics/CDF.lean": "1b32ff2b7d3d6ee4a5342386668db16247c35de9e42953c632acb90fcdb9de06",
     "EMFAsymptotics/FixedRegressors.lean": "d3a3acbe628d370fda0d5390458f6ce1634ae3aeb8eb456594112523d8d9a91b",
-    "EMFAsymptotics.lean": "f07ec64a90e0480c0dacacce02a0e86941b1784059db1f20af55cd67346f71c1",
+    "EMFAsymptotics/IndependentJoint.lean": "1cee6b604c13d18c3f4ae22e6877ae92cd9c207a2fda0f11ca03ece1e0c7c9b6",
+    "EMFAsymptotics.lean": "a57c62aa7e36d97b0f35ae2443135e43f37a259a7eb1fded97fd285755f60c18",
     "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
     "lakefile.toml": "1b22c4bd34f055f04608f29cd8bc0d8b5d1b02b526a46af3eb53272378d81a45",
     "lake-manifest.json": "f6ef6a69e8f03be61dfa5e1f4b58a64f88b2d79c127fe1938737967b0d7552c9",
-    "proof-manifest.json": "ed838da532cf835333ba6a47e102f49e254997d83c947dfe911f834a1166427d",
+    "proof-manifest.json": "bcceb7a378c6741807302cc86b8f624728e5eced621f85c6414db89b9a1d235c",
     "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
   },
-  "fresh_audit_sha256": "40f6d3b918c6e8cbb492330b1368a52dde7830bce4c09d83f59c93c8bea2ceaa",
+  "fresh_audit_sha256": "b96994a17bef46c599bf225e4fb3373c629453d95d97c4f935f52af82f1f1b22",
   "lean_toolchain": "leanprover/lean4:v4.34.0",
-  "scope": "Large-sample theory for econometrics: iid random samples, modes of convergence for vectors and matrices, laws of large numbers, the iid and the Lindeberg-Feller (triangular-array, multivariate, Lyapunov) central limit theorems with Hansen's Theorems 6.4-6.5, weighted sums with fixed regressors and the time regression, the cdf characterisation of convergence in distribution, continuous mapping and Slutsky with random matrices, o_p and O_p, the delta method, uniform integrability with convergence of moments, and the maximum bound of Theorem 6.15.",
+  "scope": "Large-sample theory for econometrics: iid random samples, modes of convergence for vectors and matrices, laws of large numbers, the iid and the Lindeberg-Feller (triangular-array, multivariate, Lyapunov) central limit theorems with Hansen's Theorems 6.4-6.5, weighted sums with fixed regressors and the time regression, the cdf characterisation of convergence in distribution, continuous mapping and Slutsky with random matrices, o_p and O_p, the delta method, uniform integrability with convergence of moments, and the maximum bound of Theorem 6.15, and joint convergence in distribution of independent sequences with sums of independent asymptotically normal vectors.",
   "source": "Shared infrastructure for Fumio Hayashi, Econometrics (Princeton University Press, 2000) and Bruce E. Hansen, Econometrics (Princeton University Press, 2022): F4 Asymptotics"
 }

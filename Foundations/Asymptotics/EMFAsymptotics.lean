@@ -13,3 +13,4 @@ import EMFAsymptotics.HeterogeneousCLT
 import EMFAsymptotics.MaxBound
 import EMFAsymptotics.CDF
 import EMFAsymptotics.FixedRegressors
+import EMFAsymptotics.IndependentJoint

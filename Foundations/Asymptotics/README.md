@@ -32,7 +32,7 @@ to follow from its other assumptions. All departures are recorded in
 [corrections](docs/corrections.md); the [source map](docs/source-map.md) lists every item. The
 project depends on DynamicProgramming's `StructuralEstimation` (Miao Ch 12) and `LimitTheorems`
 (Meyn–Tweedie), and on `EMFMatrixAlgebra` (matrix square roots, Rayleigh bounds). The library
-contains **184 theorems**.
+contains **199 theorems**.
 
 * **Random samples** (Hansen Defs 1.1–1.2): `IsSampleFrom`, `RandomSample`, functions of a
   random sample (`RandomSample.comp`), the coordinate process on an infinite product
@@ -85,6 +85,15 @@ contains **184 theorems**.
 * **Fixed regressors and the time regression** (Hayashi App. 2.A, (2.12.9)–(2.12.11)):
   `fixreg_weighted_clt`, `fixreg_max_norm_le`, `fixreg_sqrt_n_gbar` (Proposition 2.A.1, CLT
   step), `trendWeight`, `eq_2_12_9`, `eq_2_12_10`, `eq_2_12_11`.
+* **Independent sequences** (Hansen Exercises 7.19, 8.18, 9.2): `Xₙ →d μ`, `Yₙ →d ν` and
+  `Xₙ ⟂ Yₙ` give `(Xₙ, Yₙ) →d μ ⊗ ν` (`indjoint_tendstoInDistribution`,
+  `indjoint_tendstoInDistribution_toLp`, by characteristic functions), continuous mapping
+  (`indjoint_continuous_comp`), sums and differences (`indjoint_add`, `indjoint_sub`,
+  `indjoint_add_conv`), the Gaussian case `N(0, S₁) ∗ N(0, S₂) = N(0, S₁ + S₂)`
+  (`indjoint_conv_multivariateGaussian`, `indjoint_add_gaussian`, `indjoint_sub_gaussian`,
+  `indjoint_neg_gaussian`), and stacking `(Xₙ', Yₙ')' →d N(0, diag(S₁, S₂))`
+  (`indjoint_stack_gaussian`, `indjoint_map_stack_multivariateGaussian`,
+  `indjoint_fromBlocks_posSemidef`).
 
 ## Library map
 
@@ -105,6 +114,7 @@ contains **184 theorems**.
 | [`MaxBound`](EMFAsymptotics/MaxBound.lean) | 8 | `max ‖Yᵢ‖ = o_p(n^{1/r})` (Hansen Thm 6.15) |
 | [`CDF`](EMFAsymptotics/CDF.lean) | 9 | Cdf characterisation of convergence in distribution for real variables, and the direction weak ⇒ cdf for vectors (Hansen Def 6.2; Hayashi p. 90) |
 | [`FixedRegressors`](EMFAsymptotics/FixedRegressors.lean) | 12 | Weighted sums of i.i.d. errors, fixed regressors, the time regression (Hayashi App. 2.A, (2.12.9)–(2.12.11)) |
+| [`IndependentJoint`](EMFAsymptotics/IndependentJoint.lean) | 15 | Joint convergence in distribution of independent sequences, sums and differences, sums and stacks of independent normals (Hansen Exercises 7.19, 8.18, 9.2) |
 
 ## Build and verify
 

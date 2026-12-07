@@ -22,7 +22,7 @@ printed errors are recorded in [corrections](docs/corrections.md), with Lean cou
 Theorem 9.1 without Assumption 7.4, to the claimed equivalence of `β = 1` and `βˢ = 1` for every
 `s`, to the significance claim for Figure 9.2 at `β̂ = 1.6`, to "`J = |T₂|`" and to the reported
 `R²` of Exercise 9.20; the Moore–Penrose step of §9.15 is F1's counterexample, and the Hausman
-statistic is shown right for every generalised inverse. The library contains **142 theorems**.
+statistic is shown right for every generalised inverse. The library contains **146 theorems**.
 
 * **Size, power and p-values** (§§9.1–9.7): Definitions 9.1–9.2 (`nullSet`, `altSet`), size and
   power (`rejProb`, `basic_power_eq`, `basic_rejProb_antitone`, `basic_randomized_test`), the
@@ -54,8 +54,9 @@ statistic is shown right for every generalised inverse. The library contains **1
   `χ²_q(λ)` has no atoms (`lp_ncChiSq_singleton`).
 * **Instances** (non-vacuity): `crit_instance_9_4`, `crit_instance_9_5`, `lp_instance`, with
   Hansen Ch 7's `insth_assumption74` and `insto_homoskedastic`.
-* **Exercises** (§9.24): Exercises 9.1, 9.3(a), 9.4(a), 9.5, 9.7 (= 9.22), 9.8, 9.10, 9.14,
-  9.15, 9.16(a)–(b), 9.17, 9.19, 9.20, 9.21, 9.23, 9.24(a); the others are discussion,
+* **Exercises** (§9.24): Exercises 9.1, 9.2 (`exercise_9_2_a`, `exercise_9_2_c`, OLS versions
+  `exercise_9_2_a_ols`, `exercise_9_2_c_ols`, from F4's `indjoint_sub_gaussian`), 9.3(a),
+  9.4(a), 9.5, 9.7 (= 9.22), 9.8, 9.10, 9.14, 9.15, 9.16(a)–(b), 9.17, 9.19, 9.20, 9.21, 9.23, 9.24(a); the others are discussion,
   simulation or empirical, or listed with a reason in the [source map](docs/source-map.md).
 
 ## Library map
@@ -72,6 +73,7 @@ statistic is shown right for every generalised inverse. The library contains **1
 | `HANHypothesisTesting/Power.lean` | 11 | §9.21: exact power, Definitions 9.3–9.4, Theorems 9.8–9.9 |
 | `HANHypothesisTesting/LocalPower.lean` | 18 | §§9.22–9.23: Theorems 9.10–9.11, `χ²_q(λ)` without atoms |
 | `HANHypothesisTesting/Exercises.lean` | 22 | §9.24: the analytic exercises |
+| `HANHypothesisTesting/TwoSamples.lean` | 4 | Exercise 9.2: two independent samples, `√n((β̂₂ − β̂₁) − (β₂ − β₁)) →d N(0, V₁ + V₂)`, the Wald test and its `χ²_k` limit |
 
 ## Build and verify
 

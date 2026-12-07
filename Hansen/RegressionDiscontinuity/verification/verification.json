@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-07T08:38:11.664082+00:00",
+  "checked_at_utc": "2026-12-07T20:38:13.129413+00:00",
   "theorems": 86,
   "module_theorems": {
     "HANRegressionDiscontinuity/Sharp.lean": 18,

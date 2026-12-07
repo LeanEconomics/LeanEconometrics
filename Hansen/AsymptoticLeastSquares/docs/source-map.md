@@ -205,7 +205,7 @@ Chapter 1 (via the above): `leverage`, `olsResid`.
 | (7.42) | `hᵢᵢ ≤ λ_min(n⁻¹X'X)⁻¹ n⁻¹ max ‖Xᵢ‖²` | `eq_7_42` (cruder constant, corrections 8), `lev_abs_quad_le`, `lev_levMax_le` |
 | Theorem 7.17 | `max hᵢᵢ = o_p(n^{2/r−1})` | `theorem_7_17` (corrections 9) |
 
-## §7.22 Exercises (pp. 189–195) — `Exercises`, `ExercisesB`, `ExercisesC`
+## §7.22 Exercises (pp. 189–195) — `Exercises`, `ExercisesB`, `ExercisesC`, `SplitSample`
 
 | Source | Claim | Lean |
 | --- | --- | --- |
@@ -227,7 +227,7 @@ Chapter 1 (via the above): `leverage`, `olsResid`.
 | Exercise 7.16 | random half-sample consistent | `exercise_7_16` (corrections 14) |
 | Exercise 7.17 | (a) interval for `β₁ − β₂`; (b) `ρ̂` not reported; (c) claim not supported | `exercise_7_17_a`, `exercise_7_17_c`; (b) not formalised (a question about the report) |
 | Exercise 7.18 | interval for `m(x)` with `x̃ = (1, x, x²)` | linear `r(β) = x̃'β` (`func_linear_assumption73`, `theorem_7_12`) |
-| Exercise 7.19 | `√n(β̂₁ − β̂₂) →d N(0, 2V_β)` | not formalised: needs joint convergence in distribution of two independent sequences (independence of the half-samples), not available in the dependencies |
+| Exercise 7.19 | `√n(β̂₁ − β̂₂) →d N(0, 2V_β)` | `exercise_7_19` (module `SplitSample`; halves = even/odd observations, corrections 15); general step `split_sub_gaussian` (F4 `indjoint_sub_gaussian`); independence `split_indepFun_olsB`; the halves satisfy Assumption 7.2 with the same `β`, `V_β`: `split_assumption72_even`, `split_assumption72_odd`, `split_projCoef_odd`, `split_avar_odd` |
 | Exercise 7.20 | WLS: (a) formula, (b) `β_W`, (c) plim, (d) asymptotic law | `exercise_7_20_a`, `exercise_7_20` (`wY`, `wX`, `exc_sxx_wX`, `exc_sxy_w`, `exc_sigmaXX_w`, `exc_qXY_w`, `exc_smat_w`) |
 | Exercise 7.21 | forecast with `E[e² | X] = Z'γ` | not formalised (a procedure; the variance decomposition is `eq_7_36`) |
 | Exercise 7.22 | (a) `γ̂` consistent; (b) law at `γ = 0` | `exercise_7_22_a`; (b) not formalised (generated-regressor expansion not carried out) |
@@ -245,4 +245,5 @@ Chapter 1 (via the above): `leverage`, `olsResid`.
 `Assumption71.meas_x`; `insthLaw`, `insthP`, `insthX`, `insthY`, `insth_*`; `vest_abs_coord_le`,
 `vest_tendstoInMeasure_of_abs_le`; `lev_maxNorm_nonneg`, `lev_maxNorm_le`, `lev_maxNorm_zero`,
 `lev_tendstoInMeasure_of_abs_le_on`; `ahc_abs_mul_le_sum`, `ahc_sandwich_eq`;
-`inf_measurable_vTheta`.
+`inf_measurable_vTheta`; `splitEven`, `splitOdd`, `split_randomSample_even`,
+`split_randomSample_odd`, `split_integral_one`, `split_sigmaXX_odd`, `split_qXY_odd`.

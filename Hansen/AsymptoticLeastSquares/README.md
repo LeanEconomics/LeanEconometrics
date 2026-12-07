@@ -23,7 +23,7 @@ expansion (Theorem 7.15) is deferred (proposal decision 6). Five printed errors 
 [corrections](docs/corrections.md): the `V_β` of the heteroskedastic example (with Lean
 counterexamples), the interchanged HC2/HC3 weights, the Cramér condition of Theorem 7.15 (which
 can never hold as printed), the coverage of `c = 1.96`, and a missing rank condition in
-Exercise 7.27 (with a counterexample). The library contains **178 theorems**.
+Exercise 7.27 (with a counterexample). The library contains **190 theorems**.
 
 * **Setup and designs** (§§7.1, 7.3): the projection coefficient (`projCoef`), Assumptions
   7.1–7.2 (`Assumption71`, `Assumption72`), the reduction to Hayashi (`setup_olsAssumptions`,
@@ -50,8 +50,10 @@ Exercise 7.27 (with a counterexample). The library contains **178 theorems**.
   (`edge_cramer_printed_false`) and the two-sided cancellation (`edge_two_sided`).
 * **Residuals and leverage** (§§7.20–7.21): (7.39)–(7.42), Theorems 7.16–7.17 and (7.24)
   (`eq_7_39`, `eq_7_40`, `theorem_7_16`, `eq_7_42`, `theorem_7_17`, `eq_7_24`).
-* **Exercises** (§7.22): the analytic content of Exercises 7.1–7.9, 7.11–7.17, 7.20, 7.22–7.25
-  and 7.27 (`exercise_7_1` … `exercise_7_27`).
+* **Exercises** (§7.22): the analytic content of Exercises 7.1–7.9, 7.11–7.17, 7.19, 7.20,
+  7.22–7.25 and 7.27 (`exercise_7_1` … `exercise_7_27`); Exercise 7.19 (`exercise_7_19`,
+  least squares on the two halves of a split sample, `√n(β̂₁ − β̂₂) →d N(0, 2V_β)`) uses F4's
+  joint convergence of independent sequences (`indjoint_sub_gaussian`).
 
 ## Library map
 
@@ -71,6 +73,7 @@ Exercise 7.27 (with a counterexample). The library contains **178 theorems**.
 | `HANAsymptoticLeastSquares/Exercises.lean` | 9 | Exercises 7.1–7.3, 7.6–7.7 |
 | `HANAsymptoticLeastSquares/ExercisesB.lean` | 15 | Exercises 7.8–7.9, 7.11–7.14, 7.16–7.17, 7.23 |
 | `HANAsymptoticLeastSquares/ExercisesC.lean` | 14 | Exercises 7.15, 7.20, 7.22, 7.24–7.25, 7.27 |
+| `HANAsymptoticLeastSquares/SplitSample.lean` | 12 | Exercise 7.19: independent half-samples, `√n(β̂₁ − β̂₂) →d N(0, 2V_β)` |
 
 ## Build and verify
 

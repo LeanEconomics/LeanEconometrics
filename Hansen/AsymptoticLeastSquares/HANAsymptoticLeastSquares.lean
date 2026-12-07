@@ -12,3 +12,4 @@ import HANAsymptoticLeastSquares.Edgeworth
 import HANAsymptoticLeastSquares.Exercises
 import HANAsymptoticLeastSquares.ExercisesB
 import HANAsymptoticLeastSquares.ExercisesC
+import HANAsymptoticLeastSquares.SplitSample
