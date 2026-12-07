@@ -1,0 +1,5 @@
+import HANMEstimators.Examples
+import HANMEstimators.Consistency
+import HANMEstimators.Normality
+import HANMEstimators.Covariance
+import HANMEstimators.Exercises

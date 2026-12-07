@@ -1,0 +1,910 @@
+{
+  "checked_at_utc": "2026-12-07T09:03:08.078301+00:00",
+  "theorems": 76,
+  "module_theorems": {
+    "HANMEstimators/Examples.lean": 25,
+    "HANMEstimators/Consistency.lean": 13,
+    "HANMEstimators/Normality.lean": 14,
+    "HANMEstimators/Covariance.lean": 7,
+    "HANMEstimators/Exercises.lean": 17
+  },
+  "audited_declarations": 87,
+  "declarations": [
+    {
+      "name": "Hansen.MEstimators.eq_22_S",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.example_ols",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.example_ols_V",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.example_nlls",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.checkFn",
+      "kind": "def",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.example_quantile_max",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.example_quantile_nonneg",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.example_quantile_convex",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.example_lad",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.example_ml_identified",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.probitRho",
+      "kind": "def",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.example_probit_model",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.example_probit_rho",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.example_probit_convex",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.example_probit_score",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.IsIdentifiedBy",
+      "kind": "def",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.isIdentifiedBy_iff",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.isIdentifiedBy_sq",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.identified_wellSeparated",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.marriageIndex",
+      "kind": "def",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.marriage_index_ge",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.marriage_tail",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.marriage_printed_near_one",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.marriage_corrected_index",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.marriage_corrected_lt",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.marriage_index_strictMonoOn",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.marriage_index_strictAntiOn",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.marriage_prob_strictAntiOn",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.marriage_not_increasing",
+      "kind": "theorem",
+      "module": "HANMEstimators/Examples.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.def_22_1",
+      "kind": "theorem",
+      "module": "HANMEstimators/Consistency.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.theorem_22_1_step1",
+      "kind": "theorem",
+      "module": "HANMEstimators/Consistency.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.theorem_22_1",
+      "kind": "theorem",
+      "module": "HANMEstimators/Consistency.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.theorem_22_1_cond2_iff",
+      "kind": "theorem",
+      "module": "HANMEstimators/Consistency.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.wellSeparated_iff_seq",
+      "kind": "theorem",
+      "module": "HANMEstimators/Consistency.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.identified_not_wellSeparated",
+      "kind": "theorem",
+      "module": "HANMEstimators/Consistency.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.fig1aCenter",
+      "kind": "def",
+      "module": "HANMEstimators/Consistency.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.fig1aS",
+      "kind": "def",
+      "module": "HANMEstimators/Consistency.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.fig_22_1a",
+      "kind": "theorem",
+      "module": "HANMEstimators/Consistency.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.theorem_22_2",
+      "kind": "theorem",
+      "module": "HANMEstimators/Consistency.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.theorem_22_2_envelope",
+      "kind": "theorem",
+      "module": "HANMEstimators/Consistency.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.theorem_22_2_ergodic",
+      "kind": "theorem",
+      "module": "HANMEstimators/Consistency.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.theorem_22_3",
+      "kind": "theorem",
+      "module": "HANMEstimators/Consistency.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.theorem_22_3_ergodic",
+      "kind": "theorem",
+      "module": "HANMEstimators/Consistency.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.theorem_22_3_instance",
+      "kind": "theorem",
+      "module": "HANMEstimators/Consistency.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.eq_22_psi_n",
+      "kind": "theorem",
+      "module": "HANMEstimators/Normality.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.eq_22_foc",
+      "kind": "theorem",
+      "module": "HANMEstimators/Normality.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.eq_22_2",
+      "kind": "theorem",
+      "module": "HANMEstimators/Normality.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.eq_22_3",
+      "kind": "theorem",
+      "module": "HANMEstimators/Normality.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.theorem_22_4",
+      "kind": "theorem",
+      "module": "HANMEstimators/Normality.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.theorem_22_4_instance",
+      "kind": "theorem",
+      "module": "HANMEstimators/Normality.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.theorem_22_4_lipschitz",
+      "kind": "theorem",
+      "module": "HANMEstimators/Normality.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.theorem_22_4_ml",
+      "kind": "theorem",
+      "module": "HANMEstimators/Normality.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.ml_information_equality",
+      "kind": "theorem",
+      "module": "HANMEstimators/Normality.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.footnote_3",
+      "kind": "theorem",
+      "module": "HANMEstimators/Normality.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.footnote_3_single_false",
+      "kind": "theorem",
+      "module": "HANMEstimators/Normality.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.theorem_22_4_decomp",
+      "kind": "theorem",
+      "module": "HANMEstimators/Normality.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.IsAsympEquicontinuousAt",
+      "kind": "def",
+      "module": "HANMEstimators/Normality.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.theorem_22_4_rn",
+      "kind": "theorem",
+      "module": "HANMEstimators/Normality.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.isAsympEquicontinuousAt_location",
+      "kind": "theorem",
+      "module": "HANMEstimators/Normality.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.eq_22_5",
+      "kind": "theorem",
+      "module": "HANMEstimators/Covariance.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.eq_22_5_ml_iff",
+      "kind": "theorem",
+      "module": "HANMEstimators/Covariance.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.omegaHat",
+      "kind": "def",
+      "module": "HANMEstimators/Covariance.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.omegaHat_posSemidef",
+      "kind": "theorem",
+      "module": "HANMEstimators/Covariance.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.omegaCluster",
+      "kind": "def",
+      "module": "HANMEstimators/Covariance.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.omegaCluster_posSemidef",
+      "kind": "theorem",
+      "module": "HANMEstimators/Covariance.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.omegaCluster_id",
+      "kind": "theorem",
+      "module": "HANMEstimators/Covariance.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.omegaNW",
+      "kind": "def",
+      "module": "HANMEstimators/Covariance.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.omegaNW_zero",
+      "kind": "theorem",
+      "module": "HANMEstimators/Covariance.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.stdErr",
+      "kind": "def",
+      "module": "HANMEstimators/Covariance.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.stdErr_sq",
+      "kind": "theorem",
+      "module": "HANMEstimators/Covariance.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.exercise_22_1_a",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.exercise_22_1_b",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.exercise_22_1_hessian",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.exercise_22_1_info",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.exercise_22_1_expect",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.exercise_22_1_c",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.exercise_22_2_a",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.exercise_22_2_b",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.exercise_22_2_popJac",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.exercise_22_2_covMat",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.exercise_22_2_center",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.exercise_22_3",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.sandwich_smul",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.exercise_22_3_V",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.exercise_22_3_counterexample",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.exercise_22_4",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    },
+    {
+      "name": "Hansen.MEstimators.exercise_22_4_periodic",
+      "kind": "theorem",
+      "module": "HANMEstimators/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.MEstimators.eq_22_S": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.example_ols": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.example_ols_V": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.example_nlls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.checkFn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.example_quantile_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.example_quantile_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.example_quantile_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.example_lad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.example_ml_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.probitRho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.example_probit_model": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.example_probit_rho": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.example_probit_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.example_probit_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.IsIdentifiedBy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.isIdentifiedBy_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.isIdentifiedBy_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.identified_wellSeparated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.marriageIndex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.marriage_index_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.marriage_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.marriage_printed_near_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.marriage_corrected_index": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.marriage_corrected_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.marriage_index_strictMonoOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.marriage_index_strictAntiOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.marriage_prob_strictAntiOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.marriage_not_increasing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.def_22_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.theorem_22_1_step1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.theorem_22_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.theorem_22_1_cond2_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.wellSeparated_iff_seq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.identified_not_wellSeparated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.fig1aCenter": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.fig1aS": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.fig_22_1a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.theorem_22_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.theorem_22_2_envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.theorem_22_2_ergodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.theorem_22_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.theorem_22_3_ergodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.theorem_22_3_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.eq_22_psi_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.eq_22_foc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.eq_22_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.eq_22_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.theorem_22_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.theorem_22_4_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.theorem_22_4_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.theorem_22_4_ml": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.ml_information_equality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.footnote_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.footnote_3_single_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.theorem_22_4_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.IsAsympEquicontinuousAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.theorem_22_4_rn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.isAsympEquicontinuousAt_location": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.eq_22_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.eq_22_5_ml_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.omegaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.omegaHat_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.omegaCluster": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.omegaCluster_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.omegaCluster_id": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.omegaNW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.omegaNW_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.stdErr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.stdErr_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.exercise_22_1_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.exercise_22_1_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.exercise_22_1_hessian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.exercise_22_1_info": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.exercise_22_1_expect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.exercise_22_1_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.exercise_22_2_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.exercise_22_2_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.exercise_22_2_popJac": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.exercise_22_2_covMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.exercise_22_2_center": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.exercise_22_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.sandwich_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.exercise_22_3_V": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.exercise_22_3_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.exercise_22_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.MEstimators.exercise_22_4_periodic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANMEstimators/Examples.lean": "84122b584af799ec42b255c64f2a4daff928ba6523cfdf2b8970ca93893e010c",
+    "HANMEstimators/Consistency.lean": "7c51f8a9cb0e8e0e31657584203bf15f866ee35588d041df01202d94a597de53",
+    "HANMEstimators/Normality.lean": "f1f1fd49e1e70cc2b43eb773c87c679cc52e2352563f9418ac684106ba4bc964",
+    "HANMEstimators/Covariance.lean": "f544e2b405073a199ec6628a6ad814b4e149dc545f41e8be6464a819a41b364c",
+    "HANMEstimators/Exercises.lean": "2c491c6b455ec3d959a4fbdd091de9fb7cba700bed0139a2a3bd821f0b25ddaf",
+    "HANMEstimators.lean": "74f899b419c59fee93bc69b0bb6bb587dd1044be0dcc513f0082b7d90cc85a29",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "a250de345ca1b540de055a2d5dd2156c54e0108eaa84311893d2f8bb5d27435f",
+    "lake-manifest.json": "adae2a030eb5d41e7e7b28f974212881e00719d936b5d5914b171a1ab6c81373",
+    "proof-manifest.json": "3c9024251ae6a6dc9743be650cd4d7bc1dd98b110e4fcaf7a9df42238d21ccc3",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "683f2d4fbdfd43badfcf186d30fc2776e0ee05b2defa84da7046f9401301a676",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hansen Chapter 22 (M-Estimators): the examples (OLS, NLLS, LAD, quantile, ML, probit), identification, the probit marriage example (printed errors), Definition 22.1 and Theorems 22.1-22.4 as corollaries of F6 with the pointwise-convergence counterexample of Figure 22.1(a), the score algebra (22.1)-(22.3), the information equality and the ML case, the asymptotic-equicontinuity step of the proof of Theorem 22.4, covariance estimation (22.5) with cluster and Newey-West estimators, and Exercises 22.1-22.4 (including the conditional density of 22.1(a)); Theorems 22.5-22.6 deferred.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 22"
+}

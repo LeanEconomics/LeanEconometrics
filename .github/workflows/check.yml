@@ -46,6 +46,7 @@ jobs:
           - Hansen/NonparametricRegression
           - Hansen/SeriesRegression
           - Hansen/RegressionDiscontinuity
+          - Hansen/MEstimators
     defaults:
       run:
         working-directory: ${{ matrix.project }}

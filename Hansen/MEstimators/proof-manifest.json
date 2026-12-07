@@ -1,0 +1,19 @@
+{
+  "library": "HANMEstimators",
+  "modules": [
+    "HANMEstimators/Examples.lean",
+    "HANMEstimators/Consistency.lean",
+    "HANMEstimators/Normality.lean",
+    "HANMEstimators/Covariance.lean",
+    "HANMEstimators/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANMEstimators/Examples.lean": 25,
+    "HANMEstimators/Consistency.lean": 13,
+    "HANMEstimators/Normality.lean": 14,
+    "HANMEstimators/Covariance.lean": 7,
+    "HANMEstimators/Exercises.lean": 17
+  },
+  "scope": "Hansen Chapter 22 (M-Estimators): the examples (OLS, NLLS, LAD, quantile, ML, probit), identification, the probit marriage example (printed errors), Definition 22.1 and Theorems 22.1-22.4 as corollaries of F6 with the pointwise-convergence counterexample of Figure 22.1(a), the score algebra (22.1)-(22.3), the information equality and the ML case, the asymptotic-equicontinuity step of the proof of Theorem 22.4, covariance estimation (22.5) with cluster and Newey-West estimators, and Exercises 22.1-22.4 (including the conditional density of 22.1(a)); Theorems 22.5-22.6 deferred.",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 22"
+}
