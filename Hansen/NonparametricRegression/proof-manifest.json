@@ -1,0 +1,35 @@
+{
+  "library": "HANNonparametricRegression",
+  "modules": [
+    "HANNonparametricRegression/Kernels.lean",
+    "HANNonparametricRegression/KernelTable.lean",
+    "HANNonparametricRegression/Epanechnikov.lean",
+    "HANNonparametricRegression/AIMSE.lean",
+    "HANNonparametricRegression/Estimators.lean",
+    "HANNonparametricRegression/FiniteSample.lean",
+    "HANNonparametricRegression/CrossValidation.lean",
+    "HANNonparametricRegression/Exercises.lean",
+    "HANNonparametricRegression/KernelAverages.lean",
+    "HANNonparametricRegression/Model.lean",
+    "HANNonparametricRegression/Consistency.lean",
+    "HANNonparametricRegression/BiasExpansion.lean",
+    "HANNonparametricRegression/Normality.lean"
+  ],
+  "theorem_counts": {
+    "HANNonparametricRegression/Kernels.lean": 24,
+    "HANNonparametricRegression/KernelTable.lean": 21,
+    "HANNonparametricRegression/Epanechnikov.lean": 12,
+    "HANNonparametricRegression/AIMSE.lean": 17,
+    "HANNonparametricRegression/Estimators.lean": 11,
+    "HANNonparametricRegression/FiniteSample.lean": 14,
+    "HANNonparametricRegression/CrossValidation.lean": 2,
+    "HANNonparametricRegression/Exercises.lean": 8,
+    "HANNonparametricRegression/KernelAverages.lean": 10,
+    "HANNonparametricRegression/Model.lean": 7,
+    "HANNonparametricRegression/Consistency.lean": 7,
+    "HANNonparametricRegression/BiasExpansion.lean": 5,
+    "HANNonparametricRegression/Normality.lean": 8
+  },
+  "scope": "Chapter 19 (Nonparametric Regression) of Hansen, Econometrics (2022): kernels, NW/LL/LP estimators, AIMSE and optimal bandwidths, Epanechnikov optimality, finite-sample moments, cross-validation, consistency and asymptotic normality",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Hansen, Econometrics (2022), Chapter 19"
+}

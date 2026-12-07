@@ -1,0 +1,2206 @@
+{
+  "checked_at_utc": "2026-12-07T03:31:48.450915+00:00",
+  "theorems": 146,
+  "module_theorems": {
+    "HANNonparametricRegression/Kernels.lean": 24,
+    "HANNonparametricRegression/KernelTable.lean": 21,
+    "HANNonparametricRegression/Epanechnikov.lean": 12,
+    "HANNonparametricRegression/AIMSE.lean": 17,
+    "HANNonparametricRegression/Estimators.lean": 11,
+    "HANNonparametricRegression/FiniteSample.lean": 14,
+    "HANNonparametricRegression/CrossValidation.lean": 2,
+    "HANNonparametricRegression/Exercises.lean": 8,
+    "HANNonparametricRegression/KernelAverages.lean": 10,
+    "HANNonparametricRegression/Model.lean": 7,
+    "HANNonparametricRegression/Consistency.lean": 7,
+    "HANNonparametricRegression/BiasExpansion.lean": 5,
+    "HANNonparametricRegression/Normality.lean": 8
+  },
+  "audited_declarations": 215,
+  "declarations": [
+    {
+      "name": "Hansen.NonparametricRegression.IsKernel",
+      "kind": "structure",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsKernel.mk",
+      "kind": "constructor",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsKernel.nonneg",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsKernel.bdd",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsKernel.symm",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsKernel.integral_one",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsKernel.moments",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kernMoment",
+      "kind": "def",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.roughness",
+      "kind": "def",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsNormalizedKernel",
+      "kind": "structure",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsNormalizedKernel.mk",
+      "kind": "constructor",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsNormalizedKernel.isKernel",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsNormalizedKernel.var_one",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsKernel.integrable",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsKernel.aesm",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsKernel.integrable_pow",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsKernel.integrable_sq",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsNormalizedKernel.nonneg",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsNormalizedKernel.integral_one",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsNormalizedKernel.integrable",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsNormalizedKernel.integrable_pow",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsNormalizedKernel.integrable_sq",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kern_roughness_le",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kern_odd_moment",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kern_moment_one",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kern_moment_three",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kern_var_nonneg",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kern_roughness_pos",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kern_var_pos",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kernRescale",
+      "kind": "def",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kern_rescale_isKernel",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kern_rescale_var",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kern_rescale_roughness",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kern_normalize",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kern_integral_indicator",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kern_indicator_mul",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kern_integrable_indicator",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.kern_indicator_isKernel",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Kernels.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.rectKernel",
+      "kind": "def",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.gaussKernel",
+      "kind": "def",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epanKernel",
+      "kind": "def",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.triKernel",
+      "kind": "def",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.biweightKernel",
+      "kind": "def",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ktab_integral_pow",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ktab_integral_poly",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ktab_sqrt_sq",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.rectKernel_isKernel",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.rectKernel_isNormalizedKernel",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.rectKernel_roughness",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epanKernel_isKernel",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epanKernel_isNormalizedKernel",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epanKernel_roughness",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.biweightKernel_isKernel",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.biweightKernel_isNormalizedKernel",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.biweightKernel_roughness",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ktab_integral_abs",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ktab_integral_poly0",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.triKernel_isKernel",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.triKernel_isNormalizedKernel",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.triKernel_roughness",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.gaussKernel_apply",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.gaussKernel_isKernel",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.gaussKernel_isNormalizedKernel",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.gaussKernel_roughness",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelTable.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epanQuad",
+      "kind": "def",
+      "module": "HANNonparametricRegression/Epanechnikov.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epan_integrable_mul",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Epanechnikov.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epan_abs_bdd",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Epanechnikov.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epan_pointwise",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Epanechnikov.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epan_quad_orth",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Epanechnikov.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epan_cross_nonneg",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Epanechnikov.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epan_roughness_add_le",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Epanechnikov.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epan_roughness_le",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Epanechnikov.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epan_roughness_le_scaled",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Epanechnikov.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epan_rpow_two_fifths_bounds",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Epanechnikov.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epan_efficiency_tri",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Epanechnikov.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epan_efficiency_gauss",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Epanechnikov.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epan_efficiency_rect",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Epanechnikov.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.aimse",
+      "kind": "def",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.aimseD",
+      "kind": "def",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.biasNW",
+      "kind": "def",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.biasLL",
+      "kind": "def",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.hOpt",
+      "kind": "def",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.aimse_rpow_pow",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.aimse_amgm",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.aimseD_min",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.theorem_19_3",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.theorem_19_3_rate",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.aimse_at_opt",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.aimse_const_bounds",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.theorem_19_4",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.eq_19_7",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.aimse_fifth_root_bounds",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.aimse_footnote3_epan",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.aimse_footnote3_gauss",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.aimse_footnote3_tri",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.aimse_footnote3_biweight",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.aimse_footnote3_rect",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.theorem_19_11",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.theorem_19_11_rate",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/AIMSE.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.binnedMean",
+      "kind": "def",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.nw",
+      "kind": "def",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.eq_19_1_nw",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.nw_smul_kernel",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.binned_eq_nw_rect",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.nw_wls_decomp",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.nw_wls",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.wlsCoef",
+      "kind": "def",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.wssr",
+      "kind": "def",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.wls_min",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.lpDesign",
+      "kind": "def",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.lpCoef",
+      "kind": "def",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.llEst",
+      "kind": "def",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.lp_zero_eq_nw",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.wls_reproduces",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ll_reproduces_line",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.nw_tendsto_mean",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.nw_eventually_eq_obs",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Estimators.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.nw_eq_sum",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.fs_mean_linear",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.fs_cov_linear",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.eq_19_3",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.eq_19_4",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.wlsMat",
+      "kind": "def",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.wlsCoef_eq_mulVec",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.wls_cond_mean",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.wls_cond_cov",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.wls_sandwich",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.eq_19_18_posSemidef",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.nwLoo",
+      "kind": "def",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.looErr",
+      "kind": "def",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.nwLoo_indep_obs",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.looErr_decomp",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.cvCrit",
+      "kind": "def",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.sigma2Hat",
+      "kind": "def",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.sigma2Hat_nonneg",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.fHat",
+      "kind": "def",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.fHat_nonneg",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/FiniteSample.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.imse",
+      "kind": "def",
+      "module": "HANNonparametricRegression/CrossValidation.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.cvGen",
+      "kind": "def",
+      "module": "HANNonparametricRegression/CrossValidation.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.cv_term",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/CrossValidation.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.theorem_19_7",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/CrossValidation.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.exercise_19_1_bias",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.exercise_19_1_constants",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.exercise_19_1",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.exercise_19_2",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.exercise_19_3",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.exercise_19_4",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.exercise_19_5",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.exercise_19_6",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ka_wlln",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelAverages.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ka_integral_law",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelAverages.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ka_change_var",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelAverages.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ka_kernel_mean",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelAverages.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ka_approx",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelAverages.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ka_tendsto_nhdsGT",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelAverages.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ka_integrable_of_bdd",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelAverages.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ka_local_bound",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelAverages.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ka_consistent",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelAverages.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ka_density_consistent",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/KernelAverages.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.NPModel",
+      "kind": "structure",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.NPModel.mk",
+      "kind": "constructor",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.NPModel.sample",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.NPModel.f_meas",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.NPModel.f_nonneg",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.NPModel.density",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.NPModel.err_sq",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.NPModel.\u03c32_meas",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.NPModel.cond_mean",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.NPModel.cond_var",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsBSKernel",
+      "kind": "structure",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsBSKernel.mk",
+      "kind": "constructor",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsBSKernel.isKernel",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsBSKernel.meas",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsBSKernel.a_nonneg",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsBSKernel.supp",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsBandwidth",
+      "kind": "structure",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsBandwidth.mk",
+      "kind": "constructor",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsBandwidth.pos",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsBandwidth.to_zero",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.IsBandwidth.nh_top",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.NPModel.xSample",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.epanKernel_isBSKernel",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.bandwidth_instance",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.uniDens",
+      "kind": "def",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.uniDens_isProb",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.uniDens_continuousAt",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.npInstLaw",
+      "kind": "def",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.npInstLaw_isProb",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.CondMomentBound",
+      "kind": "structure",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.CondMomentBound.mk",
+      "kind": "constructor",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.CondMomentBound.r_gt",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.CondMomentBound.bound",
+      "kind": "projection",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.npModel_instance",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Model.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.nwSample",
+      "kind": "def",
+      "module": "HANNonparametricRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.nwCondVar",
+      "kind": "def",
+      "module": "HANNonparametricRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.ka_consistent_local",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.cons_error_avg",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.cons_nw_decomp",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.theorem_19_8",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.cons_condVar_eq",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.theorem_19_2",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.theorem_19_2_isop",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.bias_taylor2",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/BiasExpansion.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.bias_taylor1",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/BiasExpansion.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.bias_product_bound",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/BiasExpansion.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.bias_integral",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/BiasExpansion.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.bias_integral_eq_B",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/BiasExpansion.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.norm_local_integrable",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.norm_bias_step",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.norm_lind_ineq",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.norm_clt",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.nwSample_measurable",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.norm_eq_off_null",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.theorem_19_9",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.NonparametricRegression.theorem_19_10",
+      "kind": "theorem",
+      "module": "HANNonparametricRegression/Normality.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.NonparametricRegression.IsKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsKernel.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsKernel.nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsKernel.bdd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsKernel.symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsKernel.integral_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsKernel.moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kernMoment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.roughness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsNormalizedKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsNormalizedKernel.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsNormalizedKernel.isKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsNormalizedKernel.var_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsKernel.integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsKernel.aesm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsKernel.integrable_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsKernel.integrable_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsNormalizedKernel.nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsNormalizedKernel.integral_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsNormalizedKernel.integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsNormalizedKernel.integrable_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsNormalizedKernel.integrable_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kern_roughness_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kern_odd_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kern_moment_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kern_moment_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kern_var_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kern_roughness_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kern_var_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kernRescale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kern_rescale_isKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kern_rescale_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kern_rescale_roughness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kern_normalize": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kern_integral_indicator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kern_indicator_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kern_integrable_indicator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.kern_indicator_isKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.rectKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.gaussKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epanKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.triKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.biweightKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ktab_integral_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ktab_integral_poly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ktab_sqrt_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.rectKernel_isKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.rectKernel_isNormalizedKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.rectKernel_roughness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epanKernel_isKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epanKernel_isNormalizedKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epanKernel_roughness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.biweightKernel_isKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.biweightKernel_isNormalizedKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.biweightKernel_roughness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ktab_integral_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ktab_integral_poly0": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.triKernel_isKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.triKernel_isNormalizedKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.triKernel_roughness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.gaussKernel_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.gaussKernel_isKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.gaussKernel_isNormalizedKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.gaussKernel_roughness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epanQuad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epan_integrable_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epan_abs_bdd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epan_pointwise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epan_quad_orth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epan_cross_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epan_roughness_add_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epan_roughness_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epan_roughness_le_scaled": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epan_rpow_two_fifths_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epan_efficiency_tri": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epan_efficiency_gauss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epan_efficiency_rect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.aimse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.aimseD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.biasNW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.biasLL": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.hOpt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.aimse_rpow_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.aimse_amgm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.aimseD_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.theorem_19_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.theorem_19_3_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.aimse_at_opt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.aimse_const_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.theorem_19_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.eq_19_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.aimse_fifth_root_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.aimse_footnote3_epan": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.aimse_footnote3_gauss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.aimse_footnote3_tri": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.aimse_footnote3_biweight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.aimse_footnote3_rect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.theorem_19_11": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.theorem_19_11_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.binnedMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.nw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.eq_19_1_nw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.nw_smul_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.binned_eq_nw_rect": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.nw_wls_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.nw_wls": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.wlsCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.wssr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.wls_min": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.lpDesign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.lpCoef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.llEst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.lp_zero_eq_nw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.wls_reproduces": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ll_reproduces_line": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.nw_tendsto_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.nw_eventually_eq_obs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.nw_eq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.fs_mean_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.fs_cov_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.eq_19_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.eq_19_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.wlsMat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.wlsCoef_eq_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.wls_cond_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.wls_cond_cov": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.wls_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.eq_19_18_posSemidef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.nwLoo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.looErr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.nwLoo_indep_obs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.looErr_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.cvCrit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.sigma2Hat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.sigma2Hat_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.fHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.fHat_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.imse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.cvGen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.cv_term": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.theorem_19_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.exercise_19_1_bias": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.exercise_19_1_constants": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.exercise_19_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.exercise_19_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.exercise_19_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.exercise_19_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.exercise_19_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.exercise_19_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ka_wlln": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ka_integral_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ka_change_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ka_kernel_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ka_approx": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ka_tendsto_nhdsGT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ka_integrable_of_bdd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ka_local_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ka_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ka_density_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.NPModel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.NPModel.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.NPModel.sample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.NPModel.f_meas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.NPModel.f_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.NPModel.density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.NPModel.err_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.NPModel.\u03c32_meas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.NPModel.cond_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.NPModel.cond_var": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsBSKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsBSKernel.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsBSKernel.isKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsBSKernel.meas": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsBSKernel.a_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsBSKernel.supp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsBandwidth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsBandwidth.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsBandwidth.pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsBandwidth.to_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.IsBandwidth.nh_top": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.NPModel.xSample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.epanKernel_isBSKernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.bandwidth_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.uniDens": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.uniDens_isProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.uniDens_continuousAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.npInstLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.npInstLaw_isProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.CondMomentBound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.CondMomentBound.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.CondMomentBound.r_gt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.CondMomentBound.bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.npModel_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.nwSample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.nwCondVar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.ka_consistent_local": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.cons_error_avg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.cons_nw_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.theorem_19_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.cons_condVar_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.theorem_19_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.theorem_19_2_isop": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.bias_taylor2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.bias_taylor1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.bias_product_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.bias_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.bias_integral_eq_B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.norm_local_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.norm_bias_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.norm_lind_ineq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.norm_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.nwSample_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.norm_eq_off_null": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.theorem_19_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.NonparametricRegression.theorem_19_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANNonparametricRegression/Kernels.lean": "79a87a9d431431b46269ff9d057c25266d72920dfeae661efcac56353fb8f40e",
+    "HANNonparametricRegression/KernelTable.lean": "aa26c437f8fe9868e9370c5bde1c20683f8b2806a275075a8abf0b3e50cebdcc",
+    "HANNonparametricRegression/Epanechnikov.lean": "caed8b7285cffbee771141f69185c3e53bbb8fd69e27e3bf189ccf92fac37164",
+    "HANNonparametricRegression/AIMSE.lean": "b45baef1cbf9fbb8d48107d144711f11f0a9975bbaf4c6a4411cd6bd1841ecfc",
+    "HANNonparametricRegression/Estimators.lean": "ad6e52ce66b7fc35601c5bc46aee7b9a011e8bd8801f1b36f43d24b2acfec016",
+    "HANNonparametricRegression/FiniteSample.lean": "15debd1522f6afc5b796c42ede4d6974a7ae8bc53f3be943c2de227c29f7bd2d",
+    "HANNonparametricRegression/CrossValidation.lean": "278774c24619b1f1aa6afa37b5a91562109f46142ba65445bc86c716edb46e6c",
+    "HANNonparametricRegression/Exercises.lean": "9d89b34c86411a8c75265f76e3cfb750d7a8d907511f12af81a21a0ff71e43f1",
+    "HANNonparametricRegression/KernelAverages.lean": "968552b7ebbd36c3de17e4074aea609545628ba0efb837f8771aa24f67071c80",
+    "HANNonparametricRegression/Model.lean": "c3986a68631df00a27b3af66840ec2ea810f82d06834ed23d261462ba83cef98",
+    "HANNonparametricRegression/Consistency.lean": "391d7652431ce8fb30e86ad80472eeee2bc267c57ef589e127e2c6a8f8d25b6c",
+    "HANNonparametricRegression/BiasExpansion.lean": "9dbec5c53face2413a2538d8f08068e10494103d0a7d9107a6951e11af9187c3",
+    "HANNonparametricRegression/Normality.lean": "41bba77f6953c3279dbdaa1b15f3c125874be09df6e249f0ffaeefff045f0ccb",
+    "HANNonparametricRegression.lean": "4047bd0dd85fd56d4e027f7c5337ee827b2ac1d829151202ade82966e4bd618b",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "8c1c35eeea1ca153502610d3cb39f68d7d8df4bd17853258a290eaebb89b19a3",
+    "lake-manifest.json": "5c2c273e2e8d4d0b9f1549790004a6da27822d93a83417951bad5081a7830eee",
+    "proof-manifest.json": "51f37f93c59001a0287e66035a09f014e782f1b3e50dac5829050e81ed5c7a13",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "bc32a766e43e50641607326bc069d6db8700b59a920bb4808a55e0cd68c01822",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Chapter 19 (Nonparametric Regression) of Hansen, Econometrics (2022): kernels, NW/LL/LP estimators, AIMSE and optimal bandwidths, Epanechnikov optimality, finite-sample moments, cross-validation, consistency and asymptotic normality",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Hansen, Econometrics (2022), Chapter 19"
+}

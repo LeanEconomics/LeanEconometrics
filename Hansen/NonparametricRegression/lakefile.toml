@@ -1,0 +1,29 @@
+name = "HANNonparametricRegression"
+version = "0.1.0"
+keywords = ["math", "economics", "econometrics", "statistics"]
+defaultTargets = ["HANNonparametricRegression"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.34.0"
+
+[[require]]
+name = "EMFAsymptotics"
+path = "../../Foundations/Asymptotics"
+
+[[require]]
+name = "ApproximationAndLearning"
+git = "https://github.com/LeanEconomics/DynamicProgramming.git"
+rev = "570b1e542742a8b8162739da76979e89336e0d64"
+subDir = "GeneralStates/ApproximationAndLearning"
+
+[[lean_lib]]
+name = "HANNonparametricRegression"

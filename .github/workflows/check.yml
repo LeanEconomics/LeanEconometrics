@@ -43,6 +43,7 @@ jobs:
           - Hansen/NonStationaryTimeSeries
           - Hansen/PanelData
           - Hansen/DifferenceInDifferences
+          - Hansen/NonparametricRegression
     defaults:
       run:
         working-directory: ${{ matrix.project }}
