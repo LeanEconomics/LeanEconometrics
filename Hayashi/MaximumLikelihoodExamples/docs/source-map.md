@@ -67,7 +67,7 @@ by printed page. Every formula was read from the page images. Lean names are rel
 | p. 519, (8.3.10) | reparameterised | `tobitLogFt`, `eq_8_3_10` |
 | p. 520 | concave in `(δ, γ)` (Olsen 1978) | `tobit_concave` (Ch 7 `nr_logFt_concave`, F3 `mills_logCdf_strictConcaveOn`) |
 | p. 520, (8.3.11)–(8.3.12) | score and Hessian | `tobitS`, `eq_8_3_11`, `tobit_hasDerivAt_logcdf`, `tobitH`, `eq_8_3_12`, `tobit_quad` |
-| p. 520 | consistency, asymptotic normality (Amemiya 1973) | not formalised (Hayashi does not verify the conditions) |
+| p. 520 | consistency, asymptotic normality (Amemiya 1973) | not formalised here (Hayashi does not verify the conditions); closed downstream for random samples with censoring point `0` in Hansen Ch 27 (`Hansen.CensoringSelection`): consistency `tobit_consistent`, `tobit_consistent_model`; asymptotic normality with the information matrix equality `tobit_asymptotic_normality` (F6 `prop_7_9`), instance `tobit_asymptotic_normality_instance` |
 | pp. 520–521 | recovering `(β, σ²)` | as in §8.2 (`eq_8_2_18`) |
 | p. 521, RQ 8.3.1 | `E(y | x)` | `review_8_3_1` |
 | p. 521, RQ 8.3.2 | Hessian NSD | `review_8_3_2` (F3 `tn_millsUpper_gt`) |

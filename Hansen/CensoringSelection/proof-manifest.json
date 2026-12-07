@@ -5,10 +5,12 @@
     "HANCensoringSelection/Greene.lean",
     "HANCensoringSelection/Tobit.lean",
     "HANCensoringSelection/TobitConsistency.lean",
+    "HANCensoringSelection/TobitNormality.lean",
     "HANCensoringSelection/Identification.lean",
     "HANCensoringSelection/Selection.lean",
     "HANCensoringSelection/Heckman.lean",
     "HANCensoringSelection/HeckitVariance.lean",
+    "HANCensoringSelection/HeckitAsymptotics.lean",
     "HANCensoringSelection/Panel.lean",
     "HANCensoringSelection/Exercises.lean"
   ],
@@ -17,13 +19,15 @@
     "HANCensoringSelection/Greene.lean": 13,
     "HANCensoringSelection/Tobit.lean": 14,
     "HANCensoringSelection/TobitConsistency.lean": 14,
+    "HANCensoringSelection/TobitNormality.lean": 67,
     "HANCensoringSelection/Identification.lean": 15,
     "HANCensoringSelection/Selection.lean": 15,
     "HANCensoringSelection/Heckman.lean": 10,
     "HANCensoringSelection/HeckitVariance.lean": 4,
+    "HANCensoringSelection/HeckitAsymptotics.lean": 75,
     "HANCensoringSelection/Panel.lean": 5,
     "HANCensoringSelection/Exercises.lean": 11
   },
-  "scope": "Hansen, Econometrics (2022), Chapter 27 (Censoring and Selection): censored and truncated means, Greene's formula, the Tobit likelihood and Olsen's concave reparameterisation, identification and censored quantiles (CLAD/CQR), sample selection, Heckman's model, Honore's panel symmetry, and the analytic exercises",
+  "scope": "Hansen, Econometrics (2022), Chapter 27 (Censoring and Selection): censored and truncated means, Greene's formula, the Tobit likelihood, Olsen's concave reparameterisation, consistency and asymptotic normality of Tobit ML, identification and censored quantiles (CLAD/CQR), sample selection, Heckman's model with the consistency and asymptotic normality of the Heckit two-step estimator, Honore's panel symmetry, and the analytic exercises",
   "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 27, pp. 853-869"
 }

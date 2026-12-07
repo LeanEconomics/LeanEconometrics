@@ -29,9 +29,9 @@ sandwich into the generated-regressor variance:
   that makes the cross-derivative block `C` vanish at `σ₂₁ = 0`, so the `t`-statistic for
   `σ̂₂₁` can be computed with the conventional variance under the null (Hansen, p. 864).
 
-Not formalised (open item): verifying the regularity conditions of `prop_13_1` (consistency,
-dominance of the Jacobian, CLT) for the Heckman moment function, i.e. Heckman's consistency and
-asymptotic normality theorem itself, which the text cites.
+The regularity conditions of `prop_13_1` (consistency, dominance of the Jacobian, CLT) for the
+Heckman moment function, i.e. Heckman's consistency and asymptotic normality theorem itself, are
+verified in `HeckitAsymptotics`.
 -/
 
 namespace Hansen.CensoringSelection

@@ -48,7 +48,7 @@ Reused from dependencies (proposal decision 1, cited and not re-proved). F3
 | (27.4), p. 856 | `β_BLP = β(1 − π)` | `eq_27_4`; non-vacuity `greene_instance` (`greeneP`, `greene_coord_laws`) |
 | p. 856 | rule of thumb, 5%/10% | not formalised (discussion) |
 
-## §27.5 Tobit estimator (pp. 857–858) — `Tobit`, `TobitConsistency`
+## §27.5 Tobit estimator (pp. 857–858) — `Tobit`, `TobitConsistency`, `TobitNormality`
 
 | Source | Claim | Lean |
 | --- | --- | --- |
@@ -59,7 +59,7 @@ Reused from dependencies (proposal decision 1, cited and not re-proved). F3
 | p. 858 | globally concave in `(γ, ν)` | `tobit_olsen_concave` (Hayashi `tobit_concave`) |
 | p. 858 | `∂²/∂γ∂γ' Σ log Φ(−Xᵢ'γ) = Σ XᵢXᵢ'λ'(−Xᵢ'γ)` | `tobit_hasFDerivAt_logcdf`, `tobit_hasFDerivAt_score`, `millsLowerDeriv`, `tobitHess`, `tobit_hess_quad` |
 | p. 858 | "negative definite because `λ' < 0`" | corrected: `tobit_millsLowerDeriv_neg`, `tobit_hess_nsd`, `tobit_hess_nd`; `tobit_hess_nd_printed_false` (corrections 6) |
-| p. 858 | MLE; Amemiya (1973): consistency and asymptotic normality | consistency: `tobit_consistent` (F6 `prop_7_6`; `tobitParams`, `tcons_*`), the conditional density from the latent model `tobit_isCondDensity`, instance `tobit_consistent_instance`; asymptotic normality not formalised (open item) |
+| p. 858 | MLE; Amemiya (1973): consistency and asymptotic normality | consistency: `tobit_consistent` (F6 `prop_7_6`; `tobitParams`, `tcons_*`), the conditional density from the latent model `tobit_isCondDensity`, instance `tobit_consistent_instance`; with `E y² < ∞` derived from the model: `tan_memLp_y`, `tobit_consistent_model`; asymptotic normality `√n(λ̂ − λ₀) →d N(0, 𝓘⁻¹)`, `𝓘 = E[ss'] = −E[H]` nonsingular: `tobit_asymptotic_normality` (F6 `prop_7_9`; score `tanScore`, Hessian `tanHess`, mean-zero score `tan_score_mean`, information matrix equality `tan_info_zero`, dominance `tan_hess_abs_le`, nonsingularity `tan_info_det_ne_zero`, partial moments `tan_integral_Ioi_cube`, `tan_integral_Ioi_four`), instance `tobit_asymptotic_normality_instance` |
 | p. 858 | Stata/R, Tobin box | not formalised (software, history) |
 
 ## §§27.6–27.7 Identification; CLAD and CQR (pp. 858–861) — `Identification`
@@ -100,14 +100,14 @@ Reused from dependencies (proposal decision 1, cited and not re-proved). F3
 | p. 863 | `X'γ = γ₀`: intercept shift only | `sel_intercept_shift` |
 | p. 863 | selection can steepen or flatten | not formalised (discussion) |
 
-## §27.10 Heckman's model (pp. 863–865) — `Heckman`, `HeckitVariance`
+## §27.10 Heckman's model (pp. 863–865) — `Heckman`, `HeckitVariance`, `HeckitAsymptotics`
 
 | Source | Claim | Lean |
 | --- | --- | --- |
 | p. 863 | the model | hypotheses of `eq_27_7`, `heck_condDistrib` |
 | (27.7), p. 864 | `E[Y | X, Z, S = 1] = X'β + σ₂₁λ(Z'γ)` | `eq_27_7` (via `sel_h1_normal`) |
 | p. 864 | two-step steps 1–4 | `heckitW`, `heckitW_dot`; population moment `heckit_moment` |
-| p. 864 | consistency, asymptotic normality (Heckman); generated regressor (§12.26) | the two-step estimator as just-identified GMM: `heckit_sandwich_just`; generated-regressor variance `heckit_avar_block`, `heckit_avar_exog`; the regularity conditions of Hansen Ch 13 `prop_13_1` for the Heckman moments are not verified (open item) |
+| p. 864 | consistency, asymptotic normality (Heckman); generated regressor (§12.26) | the two-step estimator as just-identified stacked GMM (probit score; `S·W(γ)(Y − W(γ)'b)`), moment `hkaG`, Jacobian `hkaDg`; it maximises the GMM objective (`hka_twoStep_isMax`); identification `hka_ident`; consistency `heckit_consistent` (F6 `prop_13_1_consistency`); asymptotic normality `√n(θ̂ − θ₀) →d N(0, Q⁻¹ΩQ⁻¹')` with `Q` nonsingular: `heckit_asymptotic_normality` (F6 `prop_13_1`, `heckit_sandwich_just`; rank `hka_rank`); block-triangular `Q` and the generated-regressor variance of `b̂`: `heckit_avar_generated` (`heckit_avar_block`, `heckit_avar_exog`); instance `heckit_asymptotic_normality_instance` |
 | p. 864 | `σ₂₁ = 0` under exogenous selection; `t`-test | `heckit_exog_moment`, `heckit_avar_exog` |
 | p. 864 | `f(s, y | x, z)` | `heckDens` |
 | p. 864 | "selection probability `P[S = 0 | x, z] = 1 − Φ(z'γ)`" | `heck_selection_prob` (corrections 5) |
@@ -161,7 +161,7 @@ Reused from dependencies (proposal decision 1, cited and not re-proved). F3
 | Item | Status |
 | --- | --- |
 | CLAD and CQR asymptotic distribution (Powell 1984, 1986) | deferred (proposal decision 6: empirical processes) |
-| Tobit MLE asymptotic normality (Amemiya 1973) | open: needs score dominance and the information equality for the mixed density (F6 `prop_7_9`) |
-| Tobit consistency: `E y² < ∞` | assumed in `tobit_consistent` (it follows from the model and `E‖X‖² < ∞`) |
-| Heckit consistency and asymptotic normality | open: the regularity conditions of Hansen Ch 13 `prop_13_1` for the stacked probit/least-squares moments; the variance algebra is proved (`heckit_sandwich_just`, `heckit_avar_block`) |
+| Tobit MLE asymptotic normality (Amemiya 1973) | closed: `tobit_asymptotic_normality` (instance `tobit_asymptotic_normality_instance`) |
+| Tobit consistency: `E y² < ∞` | assumed in `tobit_consistent`; derived from the model in `tan_memLp_y`, `tobit_consistent_model` |
+| Heckit consistency and asymptotic normality | closed: `heckit_consistent`, `heckit_asymptotic_normality`, `heckit_avar_generated` (instance `heckit_asymptotic_normality_instance`) |
 | Honoré, Kyriazidou, Das–Newey–Vella estimators | cited in the text; not formalised |

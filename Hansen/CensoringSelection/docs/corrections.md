@@ -63,13 +63,20 @@ not in the survey.
     error and `E[XX']` nonsingular, in the form `E[XY] = (1 − π)E[XX']β` and
     `E[XX']⁻¹E[XY] = (1 − π)β` (`eq_27_4`).
 14. Tobit consistency (`tobit_consistent`) is proved in Olsen's/Hayashi's parameter `(δ, γ)` with
-    `E y² < ∞` assumed (it follows from the model); the asymptotic normality cited to Amemiya
-    (1973) is not formalised.
-15. Heckit: the two-step estimator's variance is formalised as the algebra of the
-    just-identified GMM sandwich with a block-triangular Jacobian (`heckit_sandwich_just`,
-    `heckit_avar_block`, `heckit_avar_exog`); Heckman's consistency and asymptotic normality,
-    cited in the text, are not formalised (the regularity conditions of Hansen Ch 13
-    `prop_13_1` for these moments are not verified).
+    `E y² < ∞` assumed; `tobit_consistent_model` derives it from the model (`tan_memLp_y`). The
+    asymptotic normality cited to Amemiya (1973) is `tobit_asymptotic_normality` (F6
+    `prop_7_9`): the estimator maximises over a convex `Θ ⊆ {γ > 0}` containing a ball around
+    `λ₀` (compact in the instance, so a maximiser exists for every sample), and `E‖x‖⁴ < ∞` is
+    assumed for the square integrability of the score.
+15. Heckit: the two-step estimator is formalised as the just-identified stacked GMM estimator
+    (identity weight) over a compact parameter set `B` containing a ball around `θ₀`; it equals
+    the two-step estimator whenever the latter lies in `B` (`hka_twoStep_isMax`). Heckman's
+    consistency and asymptotic normality (`heckit_consistent`, `heckit_asymptotic_normality`,
+    Hansen Ch 13 `prop_13_1` with its regularity conditions verified) assume Gaussian `(u, e)`
+    independent of `(x, z)`, `E|xⱼ|⁴, E|zᵢ|⁴ < ∞`, `E zz'` nonsingular and
+    `M = E[Φ(z'γ₀)W₀W₀']` nonsingular (the text states no conditions); the selection indicator is
+    a real in `{0, 1}` and `y = S·Y*`. The variance algebra is `heckit_sandwich_just`,
+    `heckit_avar_block`, `heckit_avar_exog`, combined in `heckit_avar_generated`.
 16. Exercises 27.4–27.5 (NLLS): identification is proved pointwise in `x` (`exercise_27_4`,
     `exercise_27_5`); the estimators' asymptotics are those of Hansen Ch 23 / F6.
 17. CLAD and CQR distribution theory: deferred (proposal decision 6).
