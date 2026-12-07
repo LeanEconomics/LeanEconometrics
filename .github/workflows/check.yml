@@ -51,6 +51,7 @@ jobs:
           - Hansen/QuantileRegression
           - Hansen/BinaryChoice
           - Hansen/MultipleChoice
+          - Hansen/CensoringSelection
     defaults:
       run:
         working-directory: ${{ matrix.project }}

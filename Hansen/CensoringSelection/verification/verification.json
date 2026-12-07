@@ -1,0 +1,1440 @@
+{
+  "checked_at_utc": "2026-12-07T12:45:03.089341+00:00",
+  "theorems": 115,
+  "module_theorems": {
+    "HANCensoringSelection/Censoring.lean": 14,
+    "HANCensoringSelection/Greene.lean": 13,
+    "HANCensoringSelection/Tobit.lean": 14,
+    "HANCensoringSelection/TobitConsistency.lean": 14,
+    "HANCensoringSelection/Identification.lean": 15,
+    "HANCensoringSelection/Selection.lean": 15,
+    "HANCensoringSelection/Heckman.lean": 10,
+    "HANCensoringSelection/HeckitVariance.lean": 4,
+    "HANCensoringSelection/Panel.lean": 5,
+    "HANCensoringSelection/Exercises.lean": 11
+  },
+  "audited_declarations": 139,
+  "declarations": [
+    {
+      "name": "Hansen.CensoringSelection.censY",
+      "kind": "def",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.eq_27_1",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cens_le",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cens_abs_le",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cens_eq_zero_iff",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cens_hasLaw_latent",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cens_prob",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.censMean",
+      "kind": "def",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.truncMean",
+      "kind": "def",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.eq_27_2",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.eq_27_3",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cens_mean_order",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cens_hasDerivAt_censMean",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cens_hasDerivAt_truncMean",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cens_factor_bounds",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cens_hasFDerivAt_censored",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cens_hasFDerivAt_truncated",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Censoring.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.greene_partial",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Greene.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.greene_goldberger",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Greene.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.greene_shift",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Greene.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.greene_pair",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Greene.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.greene_pair_coord",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Greene.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.greene_index_gauss",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Greene.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.greene_mean",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Greene.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.greene_latent_law",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Greene.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.greene_var_eq",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Greene.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.greene_cross",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Greene.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.eq_27_4",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Greene.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.greeneP",
+      "kind": "def",
+      "module": "HANCensoringSelection/Greene.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.greene_coord_laws",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Greene.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.greene_instance",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Greene.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobitCdf",
+      "kind": "def",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobit_cdf",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.hansenTobitDens",
+      "kind": "def",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobit_dens_eq",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobit_density",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobitLik",
+      "kind": "def",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobit_loglik",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.olsenLik",
+      "kind": "def",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.eq_27_5",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobit_olsen_eq_hayashi",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobit_olsen_concave",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.millsLowerDeriv",
+      "kind": "def",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobit_millsLowerDeriv_neg",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobit_hasFDerivAt_logcdf",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobit_hasFDerivAt_score",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobitHess",
+      "kind": "def",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobit_hess_quad",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobit_hess_nsd",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobit_hess_nd",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobit_hess_nd_printed_false",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Tobit.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobitParams",
+      "kind": "def",
+      "module": "HANCensoringSelection/TobitConsistency.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tcons_params_open",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/TobitConsistency.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tcons_params_convex",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/TobitConsistency.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tcons_dens_pos",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/TobitConsistency.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tcons_var_pos",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/TobitConsistency.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tcons_dens_eq_exp",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/TobitConsistency.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tcons_density",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/TobitConsistency.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tcons_logFt_measurable",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/TobitConsistency.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tcons_abs_le",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/TobitConsistency.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tcons_integrable",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/TobitConsistency.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tcons_ident_pointwise",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/TobitConsistency.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tcons_ident",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/TobitConsistency.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobit_consistent",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/TobitConsistency.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobit_isCondDensity",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/TobitConsistency.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.tobit_consistent_instance",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/TobitConsistency.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.obsLaw",
+      "kind": "def",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.ident_obs_cdf",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.ident_np",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.identPM",
+      "kind": "def",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.ident_obsLaw_pm",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.ident_np_needs_strictMono",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.ident_intercept_not_identified",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.censored_quantile",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.censored_quantile_identified",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.censored_quantile_not_identified",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.clad_median",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cladCrit",
+      "kind": "def",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cqrCrit",
+      "kind": "def",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.clad_eq_cqr",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cqr_one_obs",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cqr_not_convex",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cqr_not_concave",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cqr_integrable",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.cqr_isMinOn",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Identification.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.sel_cef",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Selection.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.sel_projection",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Selection.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.sel_mills",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Selection.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.eq_27_6",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Selection.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.sel_eq_27_3",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Selection.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.sel_no_bias_iff",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Selection.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.sel_intercept_shift",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Selection.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.sel_propensity",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Selection.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.sel_propensity_identifies",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Selection.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.selH1",
+      "kind": "def",
+      "module": "HANCensoringSelection/Selection.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.eq_27_8",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Selection.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.eq_27_9",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Selection.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.eq_27_10",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Selection.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.sel_h1_normal",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Selection.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.exercise_27_7",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Selection.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.sel_h3_normal",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Selection.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.eq_27_7",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Heckman.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.exercise_27_8",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Heckman.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.heck_selection_prob",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Heckman.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.heck_condDistrib",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Heckman.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.heck_cond_prob",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Heckman.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.heck_joint",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Heckman.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.heck_var_printed_false",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Heckman.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.heckDens",
+      "kind": "def",
+      "module": "HANCensoringSelection/Heckman.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.heckLogLik",
+      "kind": "def",
+      "module": "HANCensoringSelection/Heckman.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.heck_loglik",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Heckman.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.heckitW",
+      "kind": "def",
+      "module": "HANCensoringSelection/Heckman.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.heckitW_dot",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Heckman.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.heckit_moment",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Heckman.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.heckit_sandwich_just",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/HeckitVariance.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.heckit_avar_block",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/HeckitVariance.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.heckit_avar_exog",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/HeckitVariance.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.heckit_exog_moment",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/HeckitVariance.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.honoreShift",
+      "kind": "def",
+      "module": "HANCensoringSelection/Panel.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.honoreRefl",
+      "kind": "def",
+      "module": "HANCensoringSelection/Panel.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.honore_measurable_shift",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Panel.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.honore_measurable_refl",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Panel.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.honore_symmetry",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Panel.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.honore_needs_exchangeable",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Panel.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.honore_point_printed",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Panel.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.exercise_27_1",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Exercises.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.truncAboveMean",
+      "kind": "def",
+      "module": "HANCensoringSelection/Exercises.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.exercise_27_2_a",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Exercises.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.exercise_27_2_b",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Exercises.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.exercise_27_2_c",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Exercises.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.exercise_27_3_a",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Exercises.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.exercise_27_3_b_moments",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Exercises.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.exercise_27_3_b",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Exercises.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.nllsCens",
+      "kind": "def",
+      "module": "HANCensoringSelection/Exercises.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.nllsTrunc",
+      "kind": "def",
+      "module": "HANCensoringSelection/Exercises.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.ex_sq_decomp",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Exercises.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.exercise_27_4",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Exercises.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.exercise_27_5",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Exercises.lean"
+    },
+    {
+      "name": "Hansen.CensoringSelection.exercise_27_6",
+      "kind": "theorem",
+      "module": "HANCensoringSelection/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.CensoringSelection.censY": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.eq_27_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cens_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cens_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cens_eq_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cens_hasLaw_latent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cens_prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.censMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.truncMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.eq_27_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.eq_27_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cens_mean_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cens_hasDerivAt_censMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cens_hasDerivAt_truncMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cens_factor_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cens_hasFDerivAt_censored": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cens_hasFDerivAt_truncated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.greene_partial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.greene_goldberger": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.greene_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.greene_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.greene_pair_coord": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.greene_index_gauss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.greene_mean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.greene_latent_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.greene_var_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.greene_cross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.eq_27_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.greeneP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.greene_coord_laws": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.greene_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobitCdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobit_cdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.hansenTobitDens": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobit_dens_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobit_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobitLik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobit_loglik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.olsenLik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.eq_27_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobit_olsen_eq_hayashi": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobit_olsen_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.millsLowerDeriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobit_millsLowerDeriv_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobit_hasFDerivAt_logcdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobit_hasFDerivAt_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobitHess": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobit_hess_quad": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobit_hess_nsd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobit_hess_nd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobit_hess_nd_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobitParams": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tcons_params_open": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tcons_params_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tcons_dens_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tcons_var_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tcons_dens_eq_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tcons_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tcons_logFt_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tcons_abs_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tcons_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tcons_ident_pointwise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tcons_ident": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobit_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobit_isCondDensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.tobit_consistent_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.obsLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.ident_obs_cdf": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.ident_np": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.identPM": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.ident_obsLaw_pm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.ident_np_needs_strictMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.ident_intercept_not_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.censored_quantile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.censored_quantile_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.censored_quantile_not_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.clad_median": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cladCrit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cqrCrit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.clad_eq_cqr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cqr_one_obs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cqr_not_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cqr_not_concave": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cqr_integrable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.cqr_isMinOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.sel_cef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.sel_projection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.sel_mills": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.eq_27_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.sel_eq_27_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.sel_no_bias_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.sel_intercept_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.sel_propensity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.sel_propensity_identifies": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.selH1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.eq_27_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.eq_27_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.eq_27_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.sel_h1_normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.exercise_27_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.sel_h3_normal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.eq_27_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.exercise_27_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.heck_selection_prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.heck_condDistrib": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.heck_cond_prob": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.heck_joint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.heck_var_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.heckDens": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.heckLogLik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.heck_loglik": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.heckitW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.heckitW_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.heckit_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.heckit_sandwich_just": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.heckit_avar_block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.heckit_avar_exog": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.heckit_exog_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.honoreShift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.honoreRefl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.honore_measurable_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.honore_measurable_refl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.honore_symmetry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.honore_needs_exchangeable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.honore_point_printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.exercise_27_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.truncAboveMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.exercise_27_2_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.exercise_27_2_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.exercise_27_2_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.exercise_27_3_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.exercise_27_3_b_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.exercise_27_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.nllsCens": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.nllsTrunc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.ex_sq_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.exercise_27_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.exercise_27_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.CensoringSelection.exercise_27_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANCensoringSelection/Censoring.lean": "4d9c9eff71f8eb08522e7385a1c0bc3b1a7ce0f34d787a7fa98c5eb376514bd1",
+    "HANCensoringSelection/Greene.lean": "b5168f911526f5f79d1f32d01f48bacde6130003f31d93998d68a8aeaa2ceb28",
+    "HANCensoringSelection/Tobit.lean": "f4d2a48a8afa7f87f30fce62a3e0ba697294491915f827dbad86dc69551f7c2c",
+    "HANCensoringSelection/TobitConsistency.lean": "360a63d29d2fdbb126688670a5c40e100f331c5abb15c5a4afba30ccff89cf23",
+    "HANCensoringSelection/Identification.lean": "adb9e1459009341b7ddd7414df7b7fcc22619f2b44f48f113eef3caf503ccbd3",
+    "HANCensoringSelection/Selection.lean": "da0a7e058b066f43e827d4e15f1acc403073f48a4ebee75cf4a2e92b79b7184a",
+    "HANCensoringSelection/Heckman.lean": "048586a456be72d6b52f012ef4ed8e2faf6e3c3030f322bd75725d4980c52db8",
+    "HANCensoringSelection/HeckitVariance.lean": "445049d435ac6c599461e2a4f65fb7d721522ed8ed278dbdb72536370e590192",
+    "HANCensoringSelection/Panel.lean": "ace97b592a5133a1e045a72704ce20cae039b9fc1d9e58b3e228c3e0e8537de3",
+    "HANCensoringSelection/Exercises.lean": "30b06d9ff4aa91439444a2c774775f876c1330cfc5e67fec0124c1adf4f73764",
+    "HANCensoringSelection.lean": "6a8aedc47d88b98d6f4bef54fc683288d272371da83479168edd4f3b269ba4fc",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "f7e0a60db662ec55d079be4b75fab2413daa988c775db1797945957fa7ac675d",
+    "lake-manifest.json": "3b4ee995f9996dcc8f3e3c20ec0d2c3e53dfa4469b5c90ef086b97d6fa6c7c41",
+    "proof-manifest.json": "cc7d75b27aae8cdb209e45af3f0c2f9f73a938e35c176f0ebb7a306a47393eb4",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "61348910b9f120bea30914253200a4c5ba0a8497c42cc526ee1466ef16ce1f98",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Hansen, Econometrics (2022), Chapter 27 (Censoring and Selection): censored and truncated means, Greene's formula, the Tobit likelihood and Olsen's concave reparameterisation, identification and censored quantiles (CLAD/CQR), sample selection, Heckman's model, Honore's panel symmetry, and the analytic exercises",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 27, pp. 853-869"
+}
