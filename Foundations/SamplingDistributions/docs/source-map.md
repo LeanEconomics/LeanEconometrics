@@ -202,6 +202,19 @@ F1 `EMFMatrixAlgebra` (`eigenH`, `eigen_H_orthonormal`, `eigen_quadForm`, `idem_
 | RQ 8.2.1, p. 517 | `E(y² \| x, in sample) = γ⁻²[1 + λγc + (x'δ)² + λx'δ]` | `tn_second_moment_Ioi` (`σ² + μ² + σλ(c + μ)`, the same expression with `γ = 1/σ`, `δ = β/σ`) |
 | (8.2.9)–(8.2.18), RQ 8.2.2, fns 3–5 | likelihood, score, Hessian, GMM | Hayashi Ch 8 project |
 
+## Conditioning on independent information (module `CondExpIndep`)
+
+Mathlib v4.34.0 has only `condExp_indep_eq` (`E[f | m₂] = E[f]` for `f` measurable for a
+σ-algebra independent of `m₂`); the conditional version is new here.
+
+| Source | Claim | Lean |
+| --- | --- | --- |
+| Hayashi, p. 12 (used in (1.1.15)) | `σ(f) ∨ m₁ ⟂ m₂` ⇒ `E[f \| m₁ ∨ m₂] = E[f \| m₁]` | `cei_condExp_sup_indep_eq` (any Banach space; tools `cei_isPiSystem_inter`, `cei_sup_eq_generateFrom`, `cei_setIntegral_inter`) |
+| Hayashi (1.1.15), lines 1–2, p. 12; Hansen (4.4), first equality, p. 100 | random sample: `E[h \| X₁, …, Xₙ] = E[h \| Xᵢ]` for `h` a function of `(yᵢ, xᵢ)` | `cei_condExp_sample`; with further independent information `cei_condExp_sample_sup` |
+| Hayashi RQ 1.1.2, p. 13 (last line of (1.1.15)); Hansen p. 102 | `E(εᵢεⱼ \| X) = E(εᵢ \| xᵢ)E(εⱼ \| xⱼ)`, `i ≠ j` | `cei_condExp_mul_sample` (the book's hint is the proof); integrability `cei_integrable_mul_sample`; the review question is the Hayashi Ch 1 project's `review_1_1_2` |
+| Hayashi (1.1.16)–(1.1.17); Hansen (4.8), p. 102 | `E(εᵢ \| X) = 0`, `E(εᵢεⱼ \| X) = 0`, `E(εᵢ² \| X) = E(εᵢ² \| xᵢ)`: `D` diagonal | `cei_sample_errors`; vector errors `εᵢₘ` (Hayashi Anal. Ex. 4.3(b), 5.1(c)) `cei_sample_errors_vec` |
+| — | non-vacuity: coordinates of a product measure are an independent sample | `cei_instance` |
+
 ## Not formalised
 
 | Item | Status |

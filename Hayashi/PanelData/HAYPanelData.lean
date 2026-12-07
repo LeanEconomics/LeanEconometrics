@@ -11,3 +11,4 @@ import HAYPanelData.Unbalanced
 import HAYPanelData.GMMInterpretation
 import HAYPanelData.ReviewQuestions
 import HAYPanelData.Instance
+import HAYPanelData.FixedEffectsRandomSample

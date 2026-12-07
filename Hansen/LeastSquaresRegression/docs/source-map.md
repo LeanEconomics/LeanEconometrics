@@ -37,13 +37,13 @@ F1 (`Econometrics.MatrixAlgebra`): `projMat`, `annMat`, `idem_annMat_transpose`,
 
 | Source | Claim | Lean |
 | --- | --- | --- |
-| (4.4), p. 100 | `E[Yᵢ | X₁, …, Xₙ] = E[Yᵢ | Xᵢ] = Xᵢ'β` | not formalised (random-sample conditioning step; corrections, item 9) |
+| (4.4), p. 100 | `E[Yᵢ | X₁, …, Xₙ] = E[Yᵢ | Xᵢ] = Xᵢ'β` | `eq_4_4` (module `RandomSample`; from F3's `cei_condExp_sample`; corrections, item 9) |
 | p. 101 | `E[β̂ | X] = β` (summation and matrix derivations) | `theorem_4_1` |
 | (4.5) | `E[Y | X] = Xβ`, `E[e | X] = 0` | the fixed-`X` hypotheses (corrections, item 9) |
 | (4.6), p. 101 | `β̂ = β + (X'X)⁻¹X'e` | `eq_4_6` (Hayashi `moments_ols_affine`) |
 | Theorem 4.1, p. 102 | `E[β̂ | X] = β` | `theorem_4_1` (corollary of Hayashi `prop_1_1_a`) |
 | p. 102 | `var[Z]`, `var[Z | X]` definitions | Hayashi `varMat` |
-| (4.8), p. 102 | `D = diag(σᵢ²)` under independence | hypothesis `varMat P e = diagonal s` (derivation not formalised; corrections, item 9) |
+| (4.8), p. 102 | `D = diag(σᵢ²)` under independence | derivation `eq_4_8` (`E[eᵢeⱼ | X] = σᵢ²` if `i = j`, else `0`, with `σᵢ² = E[eᵢ² | Xᵢ]`; the off-diagonal step `E[eᵢ | Xᵢ]E[eⱼ | Xⱼ]` is F3's `cei_condExp_mul_sample`); the fixed-design results take it as the hypothesis `varMat P e = diagonal s` (corrections, item 9) |
 | (4.9), p. 103 | `var[A'Y | X] = A'DA` | `eq_4_9` |
 | p. 103 | `X'DX = Σ XᵢXᵢ'σᵢ²` | `mom_XDX_sum` |
 | Theorem 4.2, (4.10) | `V_β̂ = (X'X)⁻¹X'DX(X'X)⁻¹`; homoskedastic `σ²(X'X)⁻¹` | `theorem_4_2`, `theorem_4_2_sum`, `theorem_4_2_homo` (Hayashi `prop_1_1_b`) |

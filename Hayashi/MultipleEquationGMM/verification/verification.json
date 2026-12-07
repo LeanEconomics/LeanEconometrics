@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-01T19:55:47.230492+00:00",
-  "theorems": 339,
+  "checked_at_utc": "2026-12-07T20:21:14.395374+00:00",
+  "theorems": 340,
   "module_theorems": {
     "HAYMultipleEquationGMM/LinearGMM.lean": 28,
     "HAYMultipleEquationGMM/Setup.lean": 32,
@@ -16,9 +16,10 @@
     "HAYMultipleEquationGMM/Instance.lean": 18,
     "HAYMultipleEquationGMM/Exercises.lean": 43,
     "HAYMultipleEquationGMM/ReviewQuestions.lean": 17,
-    "HAYMultipleEquationGMM/ExercisesB.lean": 21
+    "HAYMultipleEquationGMM/ExercisesB.lean": 21,
+    "HAYMultipleEquationGMM/SURRandomSample.lean": 1
   },
-  "audited_declarations": 436,
+  "audited_declarations": 437,
   "declarations": [
     {
       "name": "Hayashi.MultipleEquationGMM.LinGMM",
@@ -2199,6 +2200,11 @@
       "name": "Hayashi.MultipleEquationGMM.exercise_4_3_d_iv",
       "kind": "theorem",
       "module": "HAYMultipleEquationGMM/ExercisesB.lean"
+    },
+    {
+      "name": "Hayashi.MultipleEquationGMM.exercise_4_3_b",
+      "kind": "theorem",
+      "module": "HAYMultipleEquationGMM/SURRandomSample.lean"
     }
   ],
   "full_build": "passed",
@@ -4385,6 +4391,11 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "Hayashi.MultipleEquationGMM.exercise_4_3_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "source_sha256": {
@@ -4403,15 +4414,16 @@
     "HAYMultipleEquationGMM/Exercises.lean": "9a1b95ae31db115800f7224a6da2c823defb3cb3d23bb2f57f0d60348b5390dd",
     "HAYMultipleEquationGMM/ReviewQuestions.lean": "9d4ccc378d46811b3fb48d6f1668536c205c3ba35622beb5dea0f90a64330069",
     "HAYMultipleEquationGMM/ExercisesB.lean": "649cc3ad77cd19d5223ff7f462b552080a9cdb876d8d516e4d0d7f28b987fb0e",
-    "HAYMultipleEquationGMM.lean": "2036d58a0a6a147f21605b0984956f276024a175a6c2056691fab88b1c53117f",
+    "HAYMultipleEquationGMM/SURRandomSample.lean": "c9f8441552cdc1e2b04889fcb72be0f1909af395efe22aeb5f9ca519e75b3f6e",
+    "HAYMultipleEquationGMM.lean": "707eeb17dd19aca231f7f079066496527c6c266623faea530ec634f8ffa29a33",
     "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
     "lakefile.toml": "10dead53b9297112e0282de447cb3657a6b437ffe97154605cacf5fcdde6e4e0",
     "lake-manifest.json": "50d693aed2dacbd9a8d0fbc9afc131b9c4d450e8d7ab24d201500a28947e8eb0",
-    "proof-manifest.json": "8fa584aefbef4e95c74ec265b01edcd20a7235ddde4dc7ee1f78ce303c2c5e2a",
+    "proof-manifest.json": "b23b4f7a18e07e49a7fcb4404a2e4a16bdff1efceed6961a0891ec1fd7f715e5",
     "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
   },
-  "fresh_audit_sha256": "67940e0a84fdf924dfc74754f09ddb6cc2f237cc2fe8101a4d59a138398b79f7",
+  "fresh_audit_sha256": "e6cbaf5bbdefe0e5d00e5ab946a164e326265b218c9426868be4cfd2f74d169b",
   "lean_toolchain": "leanprover/lean4:v4.34.0",
   "scope": "Hayashi Chapter 4: multiple-equation GMM, its relation to equation-by-equation estimation, FIVE, 3SLS, SUR and multivariate regression, and common coefficients including random effects.",
   "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 4"

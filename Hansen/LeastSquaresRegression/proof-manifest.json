@@ -7,7 +7,8 @@
     "HANLeastSquaresRegression/CovarianceEstimation.lean",
     "HANLeastSquaresRegression/MeasuresOfFit.lean",
     "HANLeastSquaresRegression/Clustering.lean",
-    "HANLeastSquaresRegression/Exercises.lean"
+    "HANLeastSquaresRegression/Exercises.lean",
+    "HANLeastSquaresRegression/RandomSample.lean"
   ],
   "theorem_counts": {
     "HANLeastSquaresRegression/Sampling.lean": 4,
@@ -16,7 +17,8 @@
     "HANLeastSquaresRegression/CovarianceEstimation.lean": 20,
     "HANLeastSquaresRegression/MeasuresOfFit.lean": 9,
     "HANLeastSquaresRegression/Clustering.lean": 9,
-    "HANLeastSquaresRegression/Exercises.lean": 27
+    "HANLeastSquaresRegression/Exercises.lean": 27,
+    "HANLeastSquaresRegression/RandomSample.lean": 2
   },
   "scope": "Hansen Chapter 4: finite-sample moments of least squares, Hansen's Gauss-Markov and Aitken theorems without linearity, GLS, variance estimators, heteroskedasticity-robust and cluster-robust covariance matrices.",
   "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 4"

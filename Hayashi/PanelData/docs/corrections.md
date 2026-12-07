@@ -58,7 +58,9 @@ book item is located in the [source map](source-map.md).
     conditional-independence lemma for conditional expectations given the whole sample, so
     the small-sample results (unbiasedness, the variance, the unbiased `s²`) are proved for a
     fixed design `W` with `E(η) = 0` and `E(ηη') = σ²I` (`exercise_5_1_c_unbiased`,
-    `exercise_5_1_c_var`, `exercise_5_1_c_s2`).
+    `exercise_5_1_c_var`, `exercise_5_1_c_s2`). The conditioning step itself is now proved,
+    `E(η | W) = 0` and `E(ηη' | W) = σ²I_{Mn}` from (i)–(iii) (`exercise_5_1_c_cond`, from F3's
+    conditional independence lemma `cei_condExp_sup_indep_eq`).
 12. **Analytical Exercise 2(c)–(g).** The transformed `M − 1` equation system is represented as
     an error-components model with no common regressors (`B` with no columns, `γ` empty), no
     individual effect and error covariance `C'ΣC`; its coefficient is indexed by

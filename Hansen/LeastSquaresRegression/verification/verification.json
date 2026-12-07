@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-02T13:02:48.591375+00:00",
-  "theorems": 122,
+  "checked_at_utc": "2026-12-07T20:22:50.552037+00:00",
+  "theorems": 124,
   "module_theorems": {
     "HANLeastSquaresRegression/Sampling.lean": 4,
     "HANLeastSquaresRegression/GaussMarkov.lean": 23,
@@ -8,9 +8,10 @@
     "HANLeastSquaresRegression/CovarianceEstimation.lean": 20,
     "HANLeastSquaresRegression/MeasuresOfFit.lean": 9,
     "HANLeastSquaresRegression/Clustering.lean": 9,
-    "HANLeastSquaresRegression/Exercises.lean": 27
+    "HANLeastSquaresRegression/Exercises.lean": 27,
+    "HANLeastSquaresRegression/RandomSample.lean": 2
   },
-  "audited_declarations": 152,
+  "audited_declarations": 154,
   "declarations": [
     {
       "name": "Hansen.LeastSquaresRegression.Assumption41",
@@ -771,6 +772,16 @@
       "name": "Hansen.LeastSquaresRegression.exercise_4_22",
       "kind": "theorem",
       "module": "HANLeastSquaresRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_4",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/RandomSample.lean"
+    },
+    {
+      "name": "Hansen.LeastSquaresRegression.eq_4_8",
+      "kind": "theorem",
+      "module": "HANLeastSquaresRegression/RandomSample.lean"
     }
   ],
   "full_build": "passed",
@@ -1539,6 +1550,16 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.LeastSquaresRegression.eq_4_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "source_sha256": {
@@ -1549,15 +1570,16 @@
     "HANLeastSquaresRegression/MeasuresOfFit.lean": "1d5c8d82ae2df4ba4d1b4b2d80aeee8cb781a8ad422882aa3bd3f2ef49bc987e",
     "HANLeastSquaresRegression/Clustering.lean": "9fa543a2575e5af3c1e46dca1ab63b9d7f859efe1c8e9213e8f7307f35996b4e",
     "HANLeastSquaresRegression/Exercises.lean": "3304a6c81b134ad2e413e5f5be85de0b828de78f733f99f540c231bd695244e4",
-    "HANLeastSquaresRegression.lean": "9003ab3b7c83822c1e81f3206355b559abaac707855adfc38618452383d1bc6d",
+    "HANLeastSquaresRegression/RandomSample.lean": "80d364293b24875707cf877b0e4d1c3115011d7dff8dbe58a8f0fc1234034bc1",
+    "HANLeastSquaresRegression.lean": "f25d5fc44247a00dffeae5f1900687954b26026d2daa67628f99747bfb0555c9",
     "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
     "lakefile.toml": "dc3a8e6548b7bf1a95cab74bfd14c1e2b17da66c51bd34ee2f31bce182660d70",
     "lake-manifest.json": "182182c2fbcfca461e8c47eb0a5b881000a6871ddd74b8c8c9b899a4fbdca74e",
-    "proof-manifest.json": "3fc6eee124414f15b7be77e028fea6c4507a217d07263bba6f035b6cd59e7cd5",
+    "proof-manifest.json": "79f7a1736c4329e6d50f04054326879f310d6ce2892ceea3ea9633ba8ac08847",
     "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
   },
-  "fresh_audit_sha256": "e57d6ab371f46af653058d481f9fbd6abe5aba58d5043c44be1bbc7d8cb25f2a",
+  "fresh_audit_sha256": "3530ded4e2c86b2216ed4697ca404461ec01af437c2dc9c76667b6b04a185a1b",
   "lean_toolchain": "leanprover/lean4:v4.34.0",
   "scope": "Hansen Chapter 4: finite-sample moments of least squares, Hansen's Gauss-Markov and Aitken theorems without linearity, GLS, variance estimators, heteroskedasticity-robust and cluster-robust covariance matrices.",
   "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Chapter 4"

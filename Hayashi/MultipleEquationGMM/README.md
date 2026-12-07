@@ -18,14 +18,15 @@ single- versus multiple-equation estimation, FIVE, 3SLS, SUR, the multivariate r
 random effects and pooled OLS, with the Kronecker algebra of (A.11)–(A.15) on stacked indices.
 §4.7's translog factor-demand system is formalised as calculus and linear algebra (homogeneity,
 symmetry, adding up, the singular error covariance), with three printed slips corrected. All
-eleven analytical exercises and every review question that makes a claim are proved, except the
-conditional-moment step of Analytical Exercise 3(b) (see the source map). Assumptions 4.1–4.7,
+eleven analytical exercises and every review question that makes a claim are proved; the
+conditional-moment step of Analytical Exercise 3(b) rests on F3's conditional independence lemma
+for random samples. Assumptions 4.1–4.7,
 the SUR assumption and Assumption 4.4′ have proved instances (i.i.d. Gaussian data, with an
 endogenous regressor). The [corrections](docs/corrections.md) list every departure and printed
 error, and the [source map](docs/source-map.md) locates every item. The project depends on F1
 (`EMFMatrixAlgebra`), F6 (`EMFExtremumEstimators`), Hayashi Chapter 1 (`HAYFiniteSampleOLS`),
 Chapter 2 (`HAYLargeSampleTheory`) and Chapter 3 (`HAYSingleEquationGMM`), and through them F3–F5.
-The library contains **339 theorems**.
+The library contains **340 theorems**.
 
 * **Linear GMM** (§4.3, Table 4.1): Propositions 3.1, 3.3 and 3.5–3.8 for every linear GMM
   structure, and the bias formula (4.4.4) (`lgmm_consistent` … `lgmm_lr`, `lgmm_bias`).
@@ -40,7 +41,8 @@ The library contains **339 theorems**.
 * **Common coefficients** (§4.6): Assumption 4.4′, random effects and Proposition 4.7, pooled OLS,
   the "beautified" formulas, the restriction that isn't.
 * **Factor demands** (§4.7): the translog cost function, (4.7.1)–(4.7.17).
-* **Analytical Exercises 1–11** and **Review Questions** for §§4.4–4.7.
+* **Analytical Exercises 1–11** and **Review Questions** for §§4.4–4.7; Exercise 3(b)'s
+  `E(εε' | Z) = Σ ⊗ Iₙ` for an i.i.d. sample (`exercise_4_3_b`, from F3's `cei_sample_errors_vec`).
 
 ## Library map
 
@@ -61,6 +63,7 @@ The library contains **339 theorems**.
 | [`Exercises`](HAYMultipleEquationGMM/Exercises.lean) | 43 | Anal. Ex. 1, 2, 7, 10: data matrices and Kronecker products (pp. 308–316) |
 | [`ReviewQuestions`](HAYMultipleEquationGMM/ReviewQuestions.lean) | 17 | RQs 4.5.1–4.5.4, 4.5.6, 4.5.8(a), 4.5.9, 4.6.2–4.6.3 (pp. 283–286, 294) |
 | [`ExercisesB`](HAYMultipleEquationGMM/ExercisesB.lean) | 21 | Anal. Ex. 3, 4, 5, 9 (pp. 310–315) |
+| [`SURRandomSample`](HAYMultipleEquationGMM/SURRandomSample.lean) | 1 | Anal. Ex. 3(b): `E(ε \| Z) = 0`, `E(εε' \| Z) = Σ ⊗ Iₙ` for an i.i.d. sample (p. 311) |
 
 ## Build and verify
 

@@ -15,8 +15,10 @@ transform and critical values (Hansen Chs 9 and 24); the calculus of the normal 
 function `Φ`, truncated-normal moments and the Mills-ratio inequalities behind probit, Tobit,
 truncated regression and Heckman's model (Hansen Chs 25 and 27, Hayashi §§8.1–8.3); the
 conditional distributions of jointly Gaussian vectors (Hansen Theorem 5.3.8); Stein's lemma
-(Hansen Ch 28); and the Wishart law, the normal sample covariance and Hotelling's statistic
-(Hansen §11.17). Statements are about random variables with given laws (`HasLaw`) on an arbitrary
+(Hansen Ch 28); the Wishart law, the normal sample covariance and Hotelling's statistic
+(Hansen §11.17); and the conditional independence lemma `E[f | m₁ ∨ m₂] = E[f | m₁]`
+for independent information with its random-sample corollaries. Statements are about random
+variables with given laws (`HasLaw`) on an arbitrary
 probability space, with vector-valued Gaussians from Mathlib's `stdGaussian` and
 `multivariateGaussian` on finite index types; the chapter projects state the books' numbered
 results as corollaries. Five printed errors are corrected, with Lean counterexamples where the
@@ -26,7 +28,7 @@ zero mean), the scaling in Hansen's Theorem 11.12 (`T² ~ m(n − 1)/(n − m) F
 `m/((n − m)(n − 1)) F(m, n − m)`), and a slip in the proof of Theorem 11.11, as recorded in
 [corrections](docs/corrections.md). Hansen's Theorem 11.11 and Theorem 11.12 for `m > 1` are not
 formalised; the densities of `t` and `F` are not derived. The project depends on F1
-`MatrixAlgebra`. The library contains **240 theorems**.
+`MatrixAlgebra`. The library contains **251 theorems**.
 
 * **Chi-squared laws** (Hansen §5.3, Ex 5.1; Hayashi §1.4): `χ²ₖ = Γ(k/2, 1/2)` (`chiSq`);
   uniqueness of laws from moment generating functions on an interval (`chisq_ext_of_mgf`); the
@@ -95,6 +97,15 @@ formalised; the densities of `t` and `F` are not derived. The project depends on
   `Σ̂ ~ W_m(n − 1, Σ/(n − 1))` (`wish_sampleCov`), `Ȳ ⟂ Σ̂` (`wish_mean_indep`), Theorem 11.12
   at `m = 1` (`wish_hotelling_one`), and the printed Definition 11.2 and Theorem 11.12 refuted
   (`wish_def_printed_false`, `wish_hotelling_printed_false`).
+* **Conditioning on independent information** (Hayashi (1.1.15)–(1.1.17), RQ 1.1.2, Analytical
+  Exercises 4.3(b) and 5.1(c); Hansen (4.4), (4.8)): `E[f | m₁ ∨ m₂] = E[f | m₁]` when
+  `σ(f) ∨ m₁` is independent of `m₂`, for Banach-valued `f` (`cei_condExp_sup_indep_eq`, via
+  the π-system factorisation `cei_setIntegral_inter`); for an independent sample with
+  `Xᵢ = φ(Dᵢ)`, `E[h | X₁, …, Xₙ] = E[h | Xᵢ]` for `h` a function of `Dᵢ`
+  (`cei_condExp_sample`, `cei_condExp_sample_sup`), `E[UV | X] = E[U | Xᵢ]E[V | Xⱼ]` for
+  `i ≠ j` (`cei_condExp_mul_sample`), the scalar and vector error moments
+  (`cei_sample_errors`, `cei_sample_errors_vec`) and a product-measure instance
+  (`cei_instance`).
 
 All names are in the namespace `Econometrics.SamplingDistributions`.
 
@@ -114,6 +125,7 @@ All names are in the namespace `Econometrics.SamplingDistributions`.
 | [GaussianConditioning](EMFSamplingDistributions/GaussianConditioning.lean) | 20 | Conditional laws and means of jointly Gaussian vectors, the bivariate case (Hansen Thm 5.3.8, §5.4; Hayashi RQ 1.1.4) |
 | [SteinLemma](EMFSamplingDistributions/SteinLemma.lean) | 7 | Stein's lemma, scalar, coordinate and divergence forms (for Hansen Thm 28.12) |
 | [Wishart](EMFSamplingDistributions/Wishart.lean) | 28 | Wishart law, Theorem 11.10, `Ȳ ⟂ Σ̂`, Hotelling at `m = 1`, Definition 11.2 and Theorem 11.12 as printed refuted (Hansen §11.17, pp. 328–330) |
+| [CondExpIndep](EMFSamplingDistributions/CondExpIndep.lean) | 11 | `E[f \| m₁ ∨ m₂] = E[f \| m₁]` for independent information; random-sample conditioning `E[h \| X₁, …, Xₙ] = E[h \| Xᵢ]`, `E[UV \| X] = E[U \| Xᵢ]E[V \| Xⱼ]` and the error moments (Hayashi (1.1.15), RQ 1.1.2; Hansen (4.4), (4.8)) |
 
 ## Build and verify
 

@@ -24,7 +24,7 @@ leave-one-out formula, Proposition 1.5, the confidence interval's endpoints and 
 identities), all recorded in [corrections](docs/corrections.md). Empirical results, figures and
 the remark citing Rao on unbiased estimators of `σ²` are not formalised (see the
 [source map](docs/source-map.md)). The project depends on F1 `MatrixAlgebra` and F3
-`SamplingDistributions`. The library contains **238 theorems**.
+`SamplingDistributions`. The library contains **242 theorems**.
 
 * **Algebra of least squares** (§1.2): `SSR` and its gradient (`eq_1_2_2`, `eq_1_2_3_grad`), the
   add-and-subtract identity and unique minimisation (`alg_ssr_add_subtract`, `eq_1_2_1`,
@@ -61,6 +61,10 @@ the remark citing Rao on unbiased estimators of `σ²` are not formalised (see t
   the bound for `σ²` and `s²` (`cr_sigma2_bound`, `cr_s2_not_attained`).
 * **Conditioning on `X`** (§§1.1, 1.3): (1.1.8)–(1.1.11), (1.3.2), Review Questions 1.1.3,
   1.1.6, 1.3.4 (`eq_1_1_8`, `eq_1_1_9`, `cond_unbiased`, `eq_1_3_2`, `review_1_3_4_b`).
+* **Random samples** (§1.1, pp. 12–14): (1.1.15)–(1.1.17) (`eq_1_1_15`, `eq_1_1_16_17`), Review
+  Question 1.1.2 `E(εᵢεⱼ | X) = E(εᵢ | xᵢ)E(εⱼ | xⱼ)` (`review_1_1_2`) and Review Question 1.1.4,
+  a normal random sample satisfies Assumptions 1.1, 1.2 and 1.4 (`review_1_1_4`), from F3's
+  conditional independence lemma and Gaussian conditioning.
 * **Nerlove's cost function** (§1.7): Cobb–Douglas duality (`cost_min_le`, `cost_min_attained`,
   `eq_1_7_2`), homogeneity (`eq_1_7_5_homog`, `cost_homog_iff`), (1.7.6) and the numeraire
   (`eq_1_7_6`, `review_1_7_5`), (1.7.4′) (`eq_1_7_4'`), the printed statistics
@@ -83,6 +87,7 @@ the remark citing Rao on unbiased estimators of `σ²` are not formalised (see t
 | `HAYFiniteSampleOLS/CostFunction.lean` | 14 | §1.7: Cobb–Douglas duality, (1.7.6), Review Questions 1.7.x |
 | `HAYFiniteSampleOLS/Exercises.lean` | 21 | Analytical Exercises 1–7 |
 | `HAYFiniteSampleOLS/ReviewQuestions.lean` | 18 | Review Questions not stated in the topic modules |
+| `HAYFiniteSampleOLS/RandomSample.lean` | 4 | §1.1: random samples, (1.1.15)–(1.1.17), Review Questions 1.1.2, 1.1.4 |
 
 ## Build and verify
 

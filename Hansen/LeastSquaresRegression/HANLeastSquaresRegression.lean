@@ -5,3 +5,4 @@ import HANLeastSquaresRegression.CovarianceEstimation
 import HANLeastSquaresRegression.MeasuresOfFit
 import HANLeastSquaresRegression.Clustering
 import HANLeastSquaresRegression.Exercises
+import HANLeastSquaresRegression.RandomSample

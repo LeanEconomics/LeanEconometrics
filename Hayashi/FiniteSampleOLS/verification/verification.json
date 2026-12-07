@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-01T13:32:59.206245+00:00",
-  "theorems": 238,
+  "checked_at_utc": "2026-12-07T20:19:23.941850+00:00",
+  "theorems": 242,
   "module_theorems": {
     "HAYFiniteSampleOLS/Algebra.lean": 44,
     "HAYFiniteSampleOLS/Partitioned.lean": 15,
@@ -12,9 +12,10 @@
     "HAYFiniteSampleOLS/Conditioning.lean": 11,
     "HAYFiniteSampleOLS/CostFunction.lean": 14,
     "HAYFiniteSampleOLS/Exercises.lean": 21,
-    "HAYFiniteSampleOLS/ReviewQuestions.lean": 18
+    "HAYFiniteSampleOLS/ReviewQuestions.lean": 18,
+    "HAYFiniteSampleOLS/RandomSample.lean": 4
   },
-  "audited_declarations": 280,
+  "audited_declarations": 284,
   "declarations": [
     {
       "name": "Hayashi.FiniteSampleOLS.ssr",
@@ -1415,6 +1416,26 @@
       "name": "Hayashi.FiniteSampleOLS.review_1_7_7",
       "kind": "theorem",
       "module": "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_1_15",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/RandomSample.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_1_2",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/RandomSample.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.eq_1_1_16_17",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/RandomSample.lean"
+    },
+    {
+      "name": "Hayashi.FiniteSampleOLS.review_1_1_4",
+      "kind": "theorem",
+      "module": "HAYFiniteSampleOLS/RandomSample.lean"
     }
   ],
   "full_build": "passed",
@@ -2823,6 +2844,26 @@
       "propext",
       "Classical.choice",
       "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_1_15": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_1_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.eq_1_1_16_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hayashi.FiniteSampleOLS.review_1_1_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
     ]
   },
   "source_sha256": {
@@ -2837,15 +2878,16 @@
     "HAYFiniteSampleOLS/CostFunction.lean": "932cb5b469db7e8f2553b9be613eba6326c687a499e5396b489a925ade66a9c0",
     "HAYFiniteSampleOLS/Exercises.lean": "dc396764bfb556477c70177e91414e6c46f15b539eb35e7706f6503fb0c92686",
     "HAYFiniteSampleOLS/ReviewQuestions.lean": "4e1accded154e708ce58b4480268ca83f356ef2f7f1fb34f1733bd1e75aadfc5",
-    "HAYFiniteSampleOLS.lean": "12532356e2f18f2c07cd44fcfa40bb6e42aec5e26b8e3cea960336cc7643a5ca",
+    "HAYFiniteSampleOLS/RandomSample.lean": "def4faf814be681209c0b5d72adfca97bf5d7f45cb55fcfa7f41e1e318df0a52",
+    "HAYFiniteSampleOLS.lean": "36550a891aefa973671dd505dbdeac31f46cd25253b2b6291a8bbe231c295dbf",
     "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
     "lakefile.toml": "5a10ff0b83e2e12f926b94d63a58de3b661904357c4ded1e36a6df3cd8913bf1",
     "lake-manifest.json": "164ea2e60545d63da64c665087342bb237dcebf6fd5cc150e50c1b5108fbecce",
-    "proof-manifest.json": "e698ef2a969b5ee9c26aa36a8551f7962be91c9f43d737edbc53d5481570473d",
+    "proof-manifest.json": "2995e8b703b8f0dc8f86c8f2ed0dc998cf744b95da0b9a98ade8b2a959a5e089",
     "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
   },
-  "fresh_audit_sha256": "d65feef6405f0185bb13abc2dbe1ac80149633ae3b7400eb0350f0003701e70a",
+  "fresh_audit_sha256": "1e57b7c13d3af0874d2241ac9973d3c16268e3cf8b623d45b2ce002ecdc54235",
   "lean_toolchain": "leanprover/lean4:v4.34.0",
   "scope": "Hayashi Chapter 1: the classical linear regression model, the algebra of least squares, finite-sample properties of OLS, exact t and F tests under normality, maximum likelihood and the Cramer-Rao bound, and generalised least squares.",
   "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 1"

@@ -25,11 +25,13 @@ counterexamples to the proof's bound, to the strict order (4.40) of the HC estim
 second printed form of `R̄²`. Kinal's Theorem 4.3 is deferred (proposal decision 6). The project
 depends on F1 (`EMFMatrixAlgebra`), Hayashi Chapter 1 (`HAYFiniteSampleOLS`) and Hansen
 Chapters 2–3 (`HANConditionalExpectation`, `HANLeastSquaresAlgebra`). The library contains
-**122 theorems**.
+**124 theorems**.
 
 * **Sampling** (§§4.2–4.7): Assumption 4.1 with a product-measure instance (`Assumption41`),
   Definition 4.1 (`IsUnbiasedEst`), `E[Ȳ] = μ` and `var[Ȳ] = σ²/n` (`smp_sample_mean`), the dummy
-  regressor with `P[ΣDᵢ = 0] = (1 − p)ⁿ > 0` (`smp_dummy_undefined`, `smp_dummy_instance`).
+  regressor with `P[ΣDᵢ = 0] = (1 − p)ⁿ > 0` (`smp_dummy_undefined`, `smp_dummy_instance`);
+  random-sample conditioning `E[Yᵢ | X₁, …, Xₙ] = E[Yᵢ | Xᵢ] = Xᵢ'β` ((4.4), `eq_4_4`) and
+  `D = diag(σ₁², …, σₙ²)` ((4.8), `eq_4_8`), from F3's conditional independence lemma.
 * **Gauss–Markov without linearity** (§§4.8–4.9, §4.24): Theorems 4.4–4.5 (`theorem_4_4`,
   `theorem_4_5`), the unbiasedness class (`IsUnbiasedLR`), the repaired proof
   (`gm_tilt_identity`, `gm_cr_bound`, `gm_submodel_bound`, `gm_trunc_tendsto`), GLS attains the
@@ -65,6 +67,7 @@ Chapters 2–3 (`HANConditionalExpectation`, `HANLeastSquaresAlgebra`). The libr
 | `HANLeastSquaresRegression/MeasuresOfFit.lean` | 9 | §4.16 sparse dummies, §4.18 `R̄²`, `R̃²`, §4.20 multicollinearity |
 | `HANLeastSquaresRegression/Clustering.lean` | 9 | §4.21: Theorem 4.7, (4.49)–(4.58), the Moulton factor |
 | `HANLeastSquaresRegression/Exercises.lean` | 27 | Exercises 4.1–4.23 |
+| `HANLeastSquaresRegression/RandomSample.lean` | 2 | (4.4) and (4.8): conditioning on the regressors of a random sample |
 
 ## Build and verify
 

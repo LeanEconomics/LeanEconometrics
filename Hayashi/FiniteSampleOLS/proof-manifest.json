@@ -11,7 +11,8 @@
     "HAYFiniteSampleOLS/Conditioning.lean",
     "HAYFiniteSampleOLS/CostFunction.lean",
     "HAYFiniteSampleOLS/Exercises.lean",
-    "HAYFiniteSampleOLS/ReviewQuestions.lean"
+    "HAYFiniteSampleOLS/ReviewQuestions.lean",
+    "HAYFiniteSampleOLS/RandomSample.lean"
   ],
   "theorem_counts": {
     "HAYFiniteSampleOLS/Algebra.lean": 44,
@@ -24,7 +25,8 @@
     "HAYFiniteSampleOLS/Conditioning.lean": 11,
     "HAYFiniteSampleOLS/CostFunction.lean": 14,
     "HAYFiniteSampleOLS/Exercises.lean": 21,
-    "HAYFiniteSampleOLS/ReviewQuestions.lean": 18
+    "HAYFiniteSampleOLS/ReviewQuestions.lean": 18,
+    "HAYFiniteSampleOLS/RandomSample.lean": 4
   },
   "scope": "Hayashi Chapter 1: the classical linear regression model, the algebra of least squares, finite-sample properties of OLS, exact t and F tests under normality, maximum likelihood and the Cramer-Rao bound, and generalised least squares.",
   "source": "Fumio Hayashi, Econometrics (Princeton University Press, 2000), Chapter 1"

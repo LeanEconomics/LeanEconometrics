@@ -117,7 +117,7 @@ sample. Analytical Exercises are cited as "Ex."; review questions as "RQ".
 | Ex. 1(a) | LSDV: `M_D = Iₙ ⊗ Q`, the `F` coefficients are FE | `lsdvD`, `exercise_5_1_MD`, `lsdv_MD_stack`, `exercise_5_1_a` |
 | Ex. 1(b) | `aᵢ = ȳᵢ − f̄ᵢ'b` | `exercise_5_1_b` |
 | Ex. 1(c) | SSR equality; small-sample unbiasedness, variance, `s²` | `exercise_5_1_c_ssr`, `exercise_5_1_c_unbiased`, `exercise_5_1_c_var`, `exercise_5_1_c_s2` |
-| Ex. 1(c) | `E(η | W) = 0`, `E(ηη' | W) = σ²I` from i.i.d. sampling | not formalised: no conditional-independence lemma for `E(· | whole sample)` in Mathlib (corrections, item 11) |
+| Ex. 1(c) | `E(η | W) = 0`, `E(ηη' | W) = σ²I` from i.i.d. sampling | `exercise_5_1_c_cond` (module `FixedEffectsRandomSample`; `σ(W) = σ(F₁, …, Fₙ)`, `D` non-random; from F3's `cei_sample_errors_vec`; corrections, item 11) |
 | Ex. 2, (8), (11) | `C(C'C)⁻¹C' = Q` | `exercise_5_2_11` |
 | Ex. 2(a) | first differences and truncated `Q` satisfy (8) | `firstDiff`, `exercise_5_2_a_diff`, `truncQ`, `exercise_5_2_a_trunc` |
 | Ex. 2(b), (9) | the `M − 1` transformed equations | `gmA`, `gmY`, `gm_F`, `gm_eps`, `gm_eta`, `exercise_5_2_b` |

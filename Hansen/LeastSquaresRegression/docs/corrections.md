@@ -76,8 +76,9 @@ is located in the [source map](source-map.md).
    `var[e | X] = D`); homoskedasticity (Assumption 4.3) is Hayashi's `ErrorMoments` with `V = I`.
    Each such statement then holds for every realisation of `X`. The measure-theoretic step from
    i.i.d. sampling to `E[Yᵢ | X₁, …, Xₙ] = E[Yᵢ | Xᵢ]` ((4.4)) and to the diagonal form of `D`
-   ((4.8)) is not formalised (as in Hayashi's Chapter 1, RQ 1.1.2); the fixed-`X` results take `D`
-   as given, diagonal where Hansen's argument uses (4.8).
+   ((4.8)) is proved separately (`eq_4_4`, `eq_4_8`, from F3's conditional independence lemma, as
+   Hayashi's Chapter 1 RQ 1.1.2); the fixed-`X` results take `D` as given, diagonal where
+   Hansen's argument uses (4.8).
 
 10. **Theorems 4.4–4.5, the class of unbiased estimators.** The theorems say "if `β̃` is an
     unbiased estimator of `β`" without naming the model over which unbiasedness holds. The proof

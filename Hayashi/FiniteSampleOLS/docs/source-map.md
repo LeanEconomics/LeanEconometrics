@@ -26,12 +26,12 @@ random error (corrections, item 10); the unconditional versions are in `Conditio
 | p. 11 | rank `K` implies `n ≥ K` | not formalised separately (immediate from the rank bound) |
 | Example 1.4, p. 11 | `TENURE = EXPR` violates 1.3 | not formalised (illustration; cf. `review_1_7_7`) |
 | Assumption 1.4, (1.1.12)–(1.1.14), pp. 10–12 | `E(εε' | X) = σ²Iₙ` | `ErrorMoments` with `V = 1`; `E(εᵢεⱼ) = σ²Vᵢⱼ`: `moments_second`; `Var(ε) = E(εε')` given mean zero (p. 11): `moments_second` |
-| (1.1.15)–(1.1.17), p. 12 | random-sample simplification | not formalised (needs conditional independence for `condExp` under joint independence; see RQ 1.1.2) |
+| (1.1.15)–(1.1.17), p. 12 | random-sample simplification | `eq_1_1_15` (first two lines), `review_1_1_2` (third line), `eq_1_1_16_17` (Assumptions 1.2, 1.4 reduce to (1.1.16)–(1.1.17)); module `RandomSample`, from F3's `cei_condExp_sample`, `cei_condExp_mul_sample`, `cei_sample_errors` |
 | (1.1.18)–(1.1.19), p. 13 | fixed regressors | the formalisation itself (corrections, item 10) |
 | RQ 1.1.1 | units in the semi-log form | `review_1_1_1` |
-| RQ 1.1.2 | last equality of (1.1.15) | not formalised (as above) |
+| RQ 1.1.2 | last equality of (1.1.15) | `review_1_1_2` (the hint is the proof of F3's `cei_condExp_mul_sample`) |
 | RQ 1.1.3 | (1.1.20) and converse | `review_1_1_3` |
-| RQ 1.1.4 | normal random sample satisfies 1.1, 1.2, 1.4 | not formalised (would need F3's Gaussian conditioning transported to a random sample) |
+| RQ 1.1.4 | normal random sample satisfies 1.1, 1.2, 1.4 | `review_1_1_4` (independent jointly normal pairs with common means, variances, covariance; `β₂ = c/v_x`, `σ² = v_y − c²/v_x`; from F3's `gc_biv_condExp`, `gc_biv_indep`, `cei_sample_errors`); `σ² > 0` (non-degenerate pair) is not part of the statement |
 | RQ 1.1.5 | rank condition in simple regression | `review_1_1_5` |
 | RQ 1.1.6 | unconditional `Var`, `Cov` | `review_1_1_6` |
 

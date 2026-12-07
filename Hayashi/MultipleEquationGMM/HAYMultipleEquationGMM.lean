@@ -13,3 +13,4 @@ import HAYMultipleEquationGMM.Instance
 import HAYMultipleEquationGMM.Exercises
 import HAYMultipleEquationGMM.ReviewQuestions
 import HAYMultipleEquationGMM.ExercisesB
+import HAYMultipleEquationGMM.SURRandomSample

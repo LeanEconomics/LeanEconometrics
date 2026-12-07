@@ -9,3 +9,4 @@ import HAYFiniteSampleOLS.Conditioning
 import HAYFiniteSampleOLS.CostFunction
 import HAYFiniteSampleOLS.Exercises
 import HAYFiniteSampleOLS.ReviewQuestions
+import HAYFiniteSampleOLS.RandomSample

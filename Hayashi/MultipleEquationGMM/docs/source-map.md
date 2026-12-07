@@ -203,7 +203,7 @@ the relevant matrices nonsingular.
 | Ex 2(e) | pooled OLS `(Z'Z)⁻¹Z'y`, `Avar̂` | `ex_Zc_one`, `exercise_4_2_e` |
 | Ex 2(f) | rows ordered by observation: `Iₙ ⊗ Σ̂` | `exReorder`, `exercise_4_2_f` |
 | Ex 3(a) | stronger assumptions | `exercise_4_3_a` (conditional mean zero ⇒ orthogonality); i.i.d. ⇒ ergodic stationary is F5's `erg_randomSample` |
-| Ex 3(b) | `E(ε | Z) = 0`, `E(εε' | Z) = Σ ⊗ Iₙ` | **not formalised**: needs `E[f | σ(zᵢ) ∨ σ(zⱼ, j ≠ i)] = E[f | σ(zᵢ)]` for `σ(f, zᵢ)` independent of `(zⱼ)ⱼ≠ᵢ`, which Mathlib does not provide; parts (c)–(d) take the resulting fixed-`Z` moments as Ch 1's `ErrorMoments` |
+| Ex 3(b) | `E(ε | Z) = 0`, `E(εε' | Z) = Σ ⊗ Iₙ` | `exercise_4_3_b` (module `SURRandomSample`; entry `((m, i), (h, j))` of `kronS Σ 1`; from F3's conditional independence lemma `cei_condExp_sup_indep_eq` via `cei_sample_errors_vec`); parts (c)–(d) take the resulting fixed-`Z` moments as Ch 1's `ErrorMoments` |
 | Ex 3(c)(i) | GLS assumptions: `Σ ⊗ Iₙ` positive definite, `Z` full rank | `exercise_4_3_c_i` |
 | Ex 3(c)(ii), (d)(ii) | SUR, RE are GLS | `exercise_4_3_c_ii` (any stacked `Z`; with `exercise_4_2_b`, `exercise_4_2_d`) |
 | Ex 3(c)(iii), (d)(iii) | unbiased; `Var = [Z'(Σ⁻¹ ⊗ Iₙ)Z]⁻¹` | `exercise_4_3_c_iii` (Ch 1's `prop_1_7_a`, `prop_1_7_b`) |
