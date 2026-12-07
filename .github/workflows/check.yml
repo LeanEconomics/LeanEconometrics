@@ -44,6 +44,7 @@ jobs:
           - Hansen/PanelData
           - Hansen/DifferenceInDifferences
           - Hansen/NonparametricRegression
+          - Hansen/SeriesRegression
     defaults:
       run:
         working-directory: ${{ matrix.project }}

@@ -1,0 +1,13 @@
+import HANSeriesRegression.Basics
+import HANSeriesRegression.Jackson
+import HANSeriesRegression.Approximation
+import HANSeriesRegression.SplineApprox
+import HANSeriesRegression.Splines
+import HANSeriesRegression.OrthogonalPolynomials
+import HANSeriesRegression.RegressorBounds
+import HANSeriesRegression.SeriesLeastSquares
+import HANSeriesRegression.MatrixConvergence
+import HANSeriesRegression.Consistency
+import HANSeriesRegression.Normality
+import HANSeriesRegression.NPIV
+import HANSeriesRegression.Exercises

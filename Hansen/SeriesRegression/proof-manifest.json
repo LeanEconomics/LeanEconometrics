@@ -1,0 +1,35 @@
+{
+  "library": "HANSeriesRegression",
+  "modules": [
+    "HANSeriesRegression/Basics.lean",
+    "HANSeriesRegression/Jackson.lean",
+    "HANSeriesRegression/Approximation.lean",
+    "HANSeriesRegression/SplineApprox.lean",
+    "HANSeriesRegression/Splines.lean",
+    "HANSeriesRegression/OrthogonalPolynomials.lean",
+    "HANSeriesRegression/RegressorBounds.lean",
+    "HANSeriesRegression/SeriesLeastSquares.lean",
+    "HANSeriesRegression/MatrixConvergence.lean",
+    "HANSeriesRegression/Consistency.lean",
+    "HANSeriesRegression/Normality.lean",
+    "HANSeriesRegression/NPIV.lean",
+    "HANSeriesRegression/Exercises.lean"
+  ],
+  "theorem_counts": {
+    "HANSeriesRegression/Basics.lean": 6,
+    "HANSeriesRegression/Jackson.lean": 15,
+    "HANSeriesRegression/Approximation.lean": 2,
+    "HANSeriesRegression/SplineApprox.lean": 38,
+    "HANSeriesRegression/Splines.lean": 13,
+    "HANSeriesRegression/OrthogonalPolynomials.lean": 56,
+    "HANSeriesRegression/RegressorBounds.lean": 31,
+    "HANSeriesRegression/SeriesLeastSquares.lean": 8,
+    "HANSeriesRegression/MatrixConvergence.lean": 31,
+    "HANSeriesRegression/Consistency.lean": 35,
+    "HANSeriesRegression/Normality.lean": 47,
+    "HANSeriesRegression/NPIV.lean": 14,
+    "HANSeriesRegression/Exercises.lean": 20
+  },
+  "scope": "Chapter 20 (Series Regression) of Hansen, Econometrics (2022): polynomial, orthogonal-polynomial and spline bases, Jackson approximation rates, regressor-length bounds, matrix convergence, ISE consistency and rate, asymptotic normality, cross-validation, NPIV identification, and the analytic exercises",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Hansen, Econometrics (2022), Chapter 20"
+}

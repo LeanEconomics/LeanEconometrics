@@ -1,0 +1,3826 @@
+{
+  "checked_at_utc": "2026-12-07T08:10:29.637994+00:00",
+  "theorems": 316,
+  "module_theorems": {
+    "HANSeriesRegression/Basics.lean": 6,
+    "HANSeriesRegression/Jackson.lean": 15,
+    "HANSeriesRegression/Approximation.lean": 2,
+    "HANSeriesRegression/SplineApprox.lean": 38,
+    "HANSeriesRegression/Splines.lean": 13,
+    "HANSeriesRegression/OrthogonalPolynomials.lean": 56,
+    "HANSeriesRegression/RegressorBounds.lean": 31,
+    "HANSeriesRegression/SeriesLeastSquares.lean": 8,
+    "HANSeriesRegression/MatrixConvergence.lean": 31,
+    "HANSeriesRegression/Consistency.lean": 35,
+    "HANSeriesRegression/Normality.lean": 47,
+    "HANSeriesRegression/NPIV.lean": 14,
+    "HANSeriesRegression/Exercises.lean": 20
+  },
+  "audited_declarations": 377,
+  "declarations": [
+    {
+      "name": "Hansen.SeriesRegression.seriesFn",
+      "kind": "def",
+      "module": "HANSeriesRegression/Basics.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.powerBasis",
+      "kind": "def",
+      "module": "HANSeriesRegression/Basics.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.deltaStar",
+      "kind": "def",
+      "module": "HANSeriesRegression/Basics.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.deltaStar_nonneg",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Basics.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.deltaStar_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Basics.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.basics_exists_le_deltaStar_add",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Basics.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.basics_powerBasis_dot_eq_eval",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Basics.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.basics_exists_powerBasis_of_natDegree_lt",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Basics.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.basics_deltaStar_powerBasis_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Basics.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.truncPow",
+      "kind": "def",
+      "module": "HANSeriesRegression/Basics.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splineBasis",
+      "kind": "def",
+      "module": "HANSeriesRegression/Basics.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.uniformKnots",
+      "kind": "def",
+      "module": "HANSeriesRegression/Basics.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.jacksonOmega",
+      "kind": "def",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.jackson_omega_nonneg",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.jackson_omega_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.jackson_abs_sub_le_omega",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.jackson_omega_mono",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.jackson_omega_zero",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.jackson_omega_add_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.jackson_omega_nsmul_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.jackson_omega_mul_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.jackson_omega_tendsto_zero",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.jackson_omega_le_of_hasDerivWithinAt",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.jackson_omega_le_mul_derivWithin",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.jacksonConst",
+      "kind": "def",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.jackson_lipschitz",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.jackson_deriv_step",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.jackson_rate",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_1_poly",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Jackson.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.eq_20_7_tendsto",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Approximation.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.eq_20_7",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Approximation.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapxIsSpline",
+      "kind": "def",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_splineBasis_dot",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_deltaStar_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_isSpline_congr",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_isSpline_zero",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_isSpline_add",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_isSpline_const_mul",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_isSpline_sum",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_isSpline_poly",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_isSpline_knot",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_uniformKnots_eq",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_isSpline_truncPow_of_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_isSpline_truncPow_of_ge",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_isSpline_grid",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_fwdDiff_congr",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_fwdDiff_truncPow_of_lt",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_fwdDiff_truncPow_of_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapxB",
+      "kind": "def",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_B_of_neg",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_B_of_ge",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_abs_B_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_B_shift",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_B_sum",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_zeroth_zero",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapxConst",
+      "kind": "def",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_one_le_const",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_truncPow_scale",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_isSpline_B",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_zeroth_pos",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_zeroth",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_truncPow_hasDerivWithinAt_Ici",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_truncPow_continuous",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_truncPow_hasDerivAt",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_truncPow_contDiff",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_antideriv",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_omega_le_of_right_deriv",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_deriv_step",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_first_order",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.splapx_rate",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_1_spline",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_1_linear_spline",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SplineApprox.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.linSpline1",
+      "kind": "def",
+      "module": "HANSeriesRegression/Splines.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.spline_linear_left",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Splines.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.spline_linear_right",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Splines.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.spline_linear_continuous",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Splines.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.spline_linear_slope_left",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Splines.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.spline_linear_slope_right",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Splines.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.linSpline2Printed",
+      "kind": "def",
+      "module": "HANSeriesRegression/Splines.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.spline_two_knot_printed_false",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Splines.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.spline_two_knot_continuous",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Splines.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.quadSpline1",
+      "kind": "def",
+      "module": "HANSeriesRegression/Splines.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.spline_quadratic_hasDerivAt",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Splines.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.spline_quadratic_deriv_at_knot",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Splines.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.spline_quadratic_second_left",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Splines.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.spline_quadratic_second_right",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Splines.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.spline_card",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Splines.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.spline_contDiff",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Splines.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre",
+      "kind": "def",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_eq_ni",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_eval_one",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_eval_neg_one",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_iterate_derivative_gen_mul",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_derivative_gen_succ",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_derivative_two_gen",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_gen_deriv_A",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_gen_deriv_B",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_gen_ode",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_deriv_succ",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_deriv_succ_succ",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_bonnet",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_recurrence",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_zero",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_one",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_two",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_three",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_ode",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_energy_deriv",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_abs_le_one",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_natDegree_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_integral_mul_low",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_orthogonal",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_norm_step",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_sq_integral",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendre_coeff_self_pos",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendreMatrix",
+      "kind": "def",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendreMatrix_mulVec",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendreMatrix_lowerTriangular",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_legendreMatrix_det_pos",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_hermite",
+      "kind": "def",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_hermite_succ",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_hermite_zero",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_hermite_one",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_hermite_two",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_hermite_three",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_hermite_derivative",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_hermite_recurrence_succ",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_hermite_recurrence",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_ni_hermite_succ",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_ni_hermite_eq",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_ni_hermite_orthogonal",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_hermite_orthogonal",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_factorial_two_mul",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_hermite_formula",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_hermite_printed",
+      "kind": "def",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_hermite_formula_printed_false",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_laguerre",
+      "kind": "def",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_laguerre_eval",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_laguerre_coeff",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_laguerre_X_deriv",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_laguerre_deriv_succ",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_laguerre_recurrence_succ",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_laguerre_recurrence",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_laguerre_zero_one",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_laguerre_two",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_laguerre_three",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_lagOp_iterate",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_laguerre_eq_ni",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.orth_laguerre_orthogonal",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/OrthogonalPolynomials.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.zetaSq",
+      "kind": "def",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.zeta",
+      "kind": "def",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.zetaSup",
+      "kind": "def",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.eq_20_16",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.eq_20_17",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_zetaSq_nonneg",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_zeta_sq",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_cauchySchwarz",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_christoffel",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_christoffel_eq",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_qXX_mulVec",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_zetaSq_mulVec",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_zeta_mulVec",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_integral_zetaSq",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_one_le_zeta",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_uniform",
+      "kind": "def",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_uniform_isProbabilityMeasure",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_integral_uniform",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_uniform_ae_mem",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_memLp_of_continuous",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_legendreONB",
+      "kind": "def",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_legendreONBMatrix",
+      "kind": "def",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_legendreONB_eq_mulVec",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_legendreONBMatrix_isUnit",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_qXX_legendreONB",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_memLp_powerBasis_uniform",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_zetaSq_powerBasis_uniform",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_sum_odd",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_zetaSq_powerBasis_uniform_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_zeta_powerBasis_uniform_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_zeta_powerBasis_uniform_one",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_zetaSup_powerBasis_uniform",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_nikolskii",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_nikolskii_Icc",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_3_poly",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_3_poly_sup",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.regb_theorem_20_3_poly_uniform",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/RegressorBounds.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.seriesDesign",
+      "kind": "def",
+      "module": "HANSeriesRegression/SeriesLeastSquares.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.seriesEst",
+      "kind": "def",
+      "module": "HANSeriesRegression/SeriesLeastSquares.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.sls_design_reparam",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SeriesLeastSquares.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.sls_seriesEst_reparam",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SeriesLeastSquares.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.sls_resid_reparam",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SeriesLeastSquares.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.sls_leverage_reparam",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SeriesLeastSquares.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.qHatK",
+      "kind": "def",
+      "module": "HANSeriesRegression/SeriesLeastSquares.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.wHatK",
+      "kind": "def",
+      "module": "HANSeriesRegression/SeriesLeastSquares.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.sls_equivalent_kernel",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SeriesLeastSquares.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.eq_20_29",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SeriesLeastSquares.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.cvK",
+      "kind": "def",
+      "module": "HANSeriesRegression/SeriesLeastSquares.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.eq_20_30",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SeriesLeastSquares.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.sls_homoskedastic_variance",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/SeriesLeastSquares.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_sampleGram",
+      "kind": "def",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_sampleMean_sq",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_fnorm_sq",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_frobenius_bound",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_tendstoInMeasure_of_moment",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_qXX_inv_isHermitian",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_qInvSqrt",
+      "kind": "def",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_qHat",
+      "kind": "def",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_qTilde",
+      "kind": "def",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_qInvSqrt_props",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_qTilde_eq",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_qInvSqrt_dot",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_measurable_mulVec",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_qTilde_frobenius",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_4",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_snorm_nonneg",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_vnorm_mulVec_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_inv_bound",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_abs_eigenvalue_sub_one_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_lambdaMax",
+      "kind": "def",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_lambda_sub_one_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_lambdaMax_inv",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_qTilde_isHermitian",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_qTilde_inv_isHermitian",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_tendstoInMeasure_of_control",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_small_ratio",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_5",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_5_lambda",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_theorem_20_5_of_rate",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_qXX_isHermitian",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_Assumption201",
+      "kind": "def",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_uniformSample",
+      "kind": "def",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_uniformSample_props",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_measurable_powerBasis",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_qXX_powerBasis_uniform_posDef",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_Kn",
+      "kind": "def",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_Kn_rate",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_theorem_20_4_uniform",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_assumption201_legendre",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/MatrixConvergence.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_betaHat",
+      "kind": "def",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_score",
+      "kind": "def",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_rK",
+      "kind": "def",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_deltaSq",
+      "kind": "def",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_delta",
+      "kind": "def",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_ise",
+      "kind": "def",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_deltaSq_nonneg",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_delta_sq",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.eq_20_43",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.eq_20_44",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_deltaSq_le_ise",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.eq_20_14",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_2",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_2_spline",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_qHat_mulVec",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_qHat_betaHat_sub",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.eq_20_45",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_measurable_dot",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_measurable_rK",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_memLp_comp",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.eq_20_46",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_measurable_zetaSq",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_zetaSq_moments",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_tendstoInMeasure_of_dom",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_isOpOne_of_dom",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_ise_sub_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_6",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_theorem_20_6_of_rate",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_7",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_2_linear_spline",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_isOp_mono",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_7_rate",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_iseRate",
+      "kind": "def",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_iseRate_sub",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_optimal_K",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_optimal_rate",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_optimal_K_double",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_optimal_K_mul32",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_figure_20_5",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_uniformPairs",
+      "kind": "def",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_uniformPairs_props",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_theorem_20_7_uniform",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.asy_projCoef_Y",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Consistency.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_omegaK",
+      "kind": "def",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_VK",
+      "kind": "def",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_qXX_inv_transpose",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_coord_sq_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_quad_inv",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_integrable_entry",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_VK_eq",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_integral_W_sq",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.eq_20_52",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_linear_functional",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_measurable_inv",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_fnorm_sub_comm",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_snorm_le_add",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_continuous_snorm",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_Assumption202",
+      "kind": "def",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_sigmaBar",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_indep_integral",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_indep_mean_zero",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_indep_sq_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_split_sample",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_condVar_sum",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_W_sq_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_V_facts",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_lind_pt",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_clt",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_qHatv",
+      "kind": "def",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_qHat_eq",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_qTv_eq",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_inv_sandwich",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_det_bound",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_tendstoInMeasure_of_trunc",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_measurable_mulVec'",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_measurable_dot_const",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_measurable_qHatv",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_48_identity",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_term_48",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_score_split",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_decomp",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_scale",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_term_49",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_measurable_betaHat",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_8",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_8_functional",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_theorem_20_8_of_rate",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_9",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_homoskedastic_V",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.eq_20_56",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.eq_20_57",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.theorem_20_10",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_uX",
+      "kind": "def",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_ue",
+      "kind": "def",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_uniform_moments",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.norm_uniform_instance",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Normality.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.npiv_moment_expand",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.npivGamma",
+      "kind": "def",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.npiv_gamma_lowerTriangular",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.npiv_gamma_det",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.npiv_gamma_three",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.npivOp",
+      "kind": "def",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.NpivClass",
+      "kind": "def",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.prop_20_1",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.npivUnifDens",
+      "kind": "def",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.npiv_op_unif",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.npiv_periodic_null",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.npiv_sin_pi_null",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.npiv_not_complete",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.npiv_sin_div_pi_printed_false",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.npiv_rsq",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.npiv_rate_balance",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.npiv_rate_slower",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.npiv_partially_linear_not_identified",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/NPIV.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.ex1Model",
+      "kind": "def",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.exercise_20_1",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.linSpline3",
+      "kind": "def",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.ex_tp_incr",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.ex_lin3_sub",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.ex_tp_sub_of_le",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.exercise_20_2",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.ex_tp_convex",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.exercise_20_3",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.quadSpline3",
+      "kind": "def",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.ex_quad3_hasDerivAt",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.exercise_20_4",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.exercise_20_4_printed_false",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.ex5Row",
+      "kind": "def",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.exercise_20_5_below",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.exercise_20_5_above",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.derivBasis",
+      "kind": "def",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.exercise_20_6",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.ex_olsCoef_smul",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.exercise_20_7_y",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.exercise_20_7_x",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.exercise_20_7_argmin",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.exercise_20_8_a",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.exercise_20_8_b",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    },
+    {
+      "name": "Hansen.SeriesRegression.exercise_20_8_c",
+      "kind": "theorem",
+      "module": "HANSeriesRegression/Exercises.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "Hansen.SeriesRegression.seriesFn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.powerBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.deltaStar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.deltaStar_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.deltaStar_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.basics_exists_le_deltaStar_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.basics_powerBasis_dot_eq_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.basics_exists_powerBasis_of_natDegree_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.basics_deltaStar_powerBasis_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.truncPow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splineBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.uniformKnots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.jacksonOmega": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.jackson_omega_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.jackson_omega_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.jackson_abs_sub_le_omega": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.jackson_omega_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.jackson_omega_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.jackson_omega_add_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.jackson_omega_nsmul_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.jackson_omega_mul_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.jackson_omega_tendsto_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.jackson_omega_le_of_hasDerivWithinAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.jackson_omega_le_mul_derivWithin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.jacksonConst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.jackson_lipschitz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.jackson_deriv_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.jackson_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_1_poly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.eq_20_7_tendsto": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.eq_20_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapxIsSpline": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_splineBasis_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_deltaStar_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_isSpline_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_isSpline_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_isSpline_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_isSpline_const_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_isSpline_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_isSpline_poly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_isSpline_knot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_uniformKnots_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_isSpline_truncPow_of_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_isSpline_truncPow_of_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_isSpline_grid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_fwdDiff_congr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_fwdDiff_truncPow_of_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_fwdDiff_truncPow_of_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapxB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_B_of_neg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_B_of_ge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_abs_B_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_B_shift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_B_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_zeroth_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapxConst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_one_le_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_truncPow_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_isSpline_B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_zeroth_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_zeroth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_truncPow_hasDerivWithinAt_Ici": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_truncPow_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_truncPow_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_truncPow_contDiff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_antideriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_omega_le_of_right_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_deriv_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_first_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.splapx_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_1_spline": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_1_linear_spline": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.linSpline1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.spline_linear_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.spline_linear_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.spline_linear_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.spline_linear_slope_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.spline_linear_slope_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.linSpline2Printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.spline_two_knot_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.spline_two_knot_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.quadSpline1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.spline_quadratic_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.spline_quadratic_deriv_at_knot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.spline_quadratic_second_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.spline_quadratic_second_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.spline_card": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.spline_contDiff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_eq_ni": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_eval_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_eval_neg_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_iterate_derivative_gen_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_derivative_gen_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_derivative_two_gen": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_gen_deriv_A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_gen_deriv_B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_gen_ode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_deriv_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_deriv_succ_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_bonnet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_ode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_energy_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_abs_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_natDegree_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_integral_mul_low": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_norm_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_sq_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendre_coeff_self_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendreMatrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendreMatrix_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendreMatrix_lowerTriangular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_legendreMatrix_det_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_hermite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_hermite_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_hermite_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_hermite_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_hermite_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_hermite_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_hermite_derivative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_hermite_recurrence_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_hermite_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_ni_hermite_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_ni_hermite_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_ni_hermite_orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_hermite_orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_factorial_two_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_hermite_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_hermite_printed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_hermite_formula_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_laguerre": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_laguerre_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_laguerre_coeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_laguerre_X_deriv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_laguerre_deriv_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_laguerre_recurrence_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_laguerre_recurrence": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_laguerre_zero_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_laguerre_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_laguerre_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_lagOp_iterate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_laguerre_eq_ni": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.orth_laguerre_orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.zetaSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.zeta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.zetaSup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.eq_20_16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.eq_20_17": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_zetaSq_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_zeta_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_cauchySchwarz": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_christoffel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_christoffel_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_qXX_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_zetaSq_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_zeta_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_integral_zetaSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_one_le_zeta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_uniform_isProbabilityMeasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_integral_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_uniform_ae_mem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_memLp_of_continuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_legendreONB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_legendreONBMatrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_legendreONB_eq_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_legendreONBMatrix_isUnit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_qXX_legendreONB": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_memLp_powerBasis_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_zetaSq_powerBasis_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_sum_odd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_zetaSq_powerBasis_uniform_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_zeta_powerBasis_uniform_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_zeta_powerBasis_uniform_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_zetaSup_powerBasis_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_nikolskii": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_nikolskii_Icc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_3_poly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_3_poly_sup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.regb_theorem_20_3_poly_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.seriesDesign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.seriesEst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.sls_design_reparam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.sls_seriesEst_reparam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.sls_resid_reparam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.sls_leverage_reparam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.qHatK": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.wHatK": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.sls_equivalent_kernel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.eq_20_29": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.cvK": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.eq_20_30": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.sls_homoskedastic_variance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_sampleGram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_sampleMean_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_fnorm_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_frobenius_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_tendstoInMeasure_of_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_qXX_inv_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_qInvSqrt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_qHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_qTilde": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_qInvSqrt_props": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_qTilde_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_qInvSqrt_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_measurable_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_qTilde_frobenius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_snorm_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_vnorm_mulVec_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_inv_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_abs_eigenvalue_sub_one_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_lambdaMax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_lambda_sub_one_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_lambdaMax_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_qTilde_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_qTilde_inv_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_tendstoInMeasure_of_control": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_small_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_5_lambda": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_theorem_20_5_of_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_qXX_isHermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_Assumption201": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_uniformSample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_uniformSample_props": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_measurable_powerBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_qXX_powerBasis_uniform_posDef": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_Kn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_Kn_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_theorem_20_4_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_assumption201_legendre": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_betaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_rK": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_deltaSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_delta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_ise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_deltaSq_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_delta_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.eq_20_43": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.eq_20_44": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_deltaSq_le_ise": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.eq_20_14": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_2_spline": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_qHat_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_qHat_betaHat_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.eq_20_45": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_measurable_dot": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_measurable_rK": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_memLp_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.eq_20_46": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_measurable_zetaSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_zetaSq_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_tendstoInMeasure_of_dom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_isOpOne_of_dom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_ise_sub_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_theorem_20_6_of_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_2_linear_spline": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_isOp_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_7_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_iseRate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_iseRate_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_optimal_K": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_optimal_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_optimal_K_double": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_optimal_K_mul32": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_figure_20_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_uniformPairs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_uniformPairs_props": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_theorem_20_7_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.asy_projCoef_Y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_omegaK": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_VK": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_qXX_inv_transpose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_coord_sq_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_quad_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_integrable_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_VK_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_integral_W_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.eq_20_52": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_linear_functional": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_measurable_inv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_fnorm_sub_comm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_snorm_le_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_continuous_snorm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_Assumption202": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_sigmaBar": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_indep_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_indep_mean_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_indep_sq_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_split_sample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_condVar_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_W_sq_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_V_facts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_lind_pt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_clt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_qHatv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_qHat_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_qTv_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_inv_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_det_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_tendstoInMeasure_of_trunc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_measurable_mulVec'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_measurable_dot_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_measurable_qHatv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_48_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_term_48": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_score_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_term_49": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_measurable_betaHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_8_functional": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_theorem_20_8_of_rate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_9": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_homoskedastic_V": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.eq_20_56": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.eq_20_57": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.theorem_20_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_uX": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_ue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_uniform_moments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.norm_uniform_instance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.npiv_moment_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.npivGamma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.npiv_gamma_lowerTriangular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.npiv_gamma_det": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.npiv_gamma_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.npivOp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.NpivClass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.prop_20_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.npivUnifDens": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.npiv_op_unif": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.npiv_periodic_null": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.npiv_sin_pi_null": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.npiv_not_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.npiv_sin_div_pi_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.npiv_rsq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.npiv_rate_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.npiv_rate_slower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.npiv_partially_linear_not_identified": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.ex1Model": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.exercise_20_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.linSpline3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.ex_tp_incr": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.ex_lin3_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.ex_tp_sub_of_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.exercise_20_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.ex_tp_convex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.exercise_20_3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.quadSpline3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.ex_quad3_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.exercise_20_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.exercise_20_4_printed_false": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.ex5Row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.exercise_20_5_below": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.exercise_20_5_above": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.derivBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.exercise_20_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.ex_olsCoef_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.exercise_20_7_y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.exercise_20_7_x": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.exercise_20_7_argmin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.exercise_20_8_a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.exercise_20_8_b": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Hansen.SeriesRegression.exercise_20_8_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "HANSeriesRegression/Basics.lean": "c24d72acac3db6d8dd55fe45c9389b4a34c6d7fec0caaa0de5cabd87b4e07f70",
+    "HANSeriesRegression/Jackson.lean": "cb8b60011567f5c09c50e1c015e22bf91d4c156b61fda8d916744b0fec4ef91c",
+    "HANSeriesRegression/Approximation.lean": "606894941f0dde1c57d1f979d5c33f976f4ee39f91473ea4ccbce158e8060729",
+    "HANSeriesRegression/SplineApprox.lean": "9945f010c63450becde27a0590090444e322c69c3b841194b27e65f00e6d1d37",
+    "HANSeriesRegression/Splines.lean": "86129bdd60680ae85a6f46a45a50fc03f2a73b8978eced46c3bdc7dede3c7d97",
+    "HANSeriesRegression/OrthogonalPolynomials.lean": "9d678c55449ffb3b41125391419ac7740feb62ede60b450ba12c23199f9c00f3",
+    "HANSeriesRegression/RegressorBounds.lean": "1e4221edae9fa160e96b4bc3e6fc886edc59a132d209320636ee4923fadec323",
+    "HANSeriesRegression/SeriesLeastSquares.lean": "e5d09a7694b2e88b4db99ad897c85084686adcd6f6bde68f2216e81d8652ea05",
+    "HANSeriesRegression/MatrixConvergence.lean": "c9c3cb65f0e54edb9353cc4d5db0863ec8f89b62f99f746974d328e3b7bd29d6",
+    "HANSeriesRegression/Consistency.lean": "4303ed5db5acb9fb7c8261af21d6c790ab29589dc895107eaaaee6670cb94154",
+    "HANSeriesRegression/Normality.lean": "d5ae72ce3725b8c405554e5c18f3cb51eee144f707bb08cbf0be85aa6a9d7bb4",
+    "HANSeriesRegression/NPIV.lean": "b19526b0d2194e358d06787d4e5e796d72d33767f7e813db476a0317099a42a8",
+    "HANSeriesRegression/Exercises.lean": "dd90763a87bb4190752f9516da435fd04bc7cd2ef2dfbdf1a2d33ecaa69f97df",
+    "HANSeriesRegression.lean": "b5141da8e59ab0e2cd459b144ddfbf5041797adbbdb0f5ea168463eb538f136b",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "21539b832b2aa550b2dbcf3185643ba08595d53cbe6a394a1778eb2c3129a1fb",
+    "lake-manifest.json": "90c6d6fd074a17d5974dd72a95e2d0133af19c9b9873129a2e1959cbf98fd41b",
+    "proof-manifest.json": "83b45d6bd1db965c4aa8bfc0d0ae771f1bc2f9f085e19e63023c523193bd63c6",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "6fe76c7a8cf3670f1c5f775313c72f2d9392481abd8ba86245cf0c3191c05527",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Chapter 20 (Series Regression) of Hansen, Econometrics (2022): polynomial, orthogonal-polynomial and spline bases, Jackson approximation rates, regressor-length bounds, matrix convergence, ISE consistency and rate, asymptotic normality, cross-validation, NPIV identification, and the analytic exercises",
+  "source": "Bruce E. Hansen, Econometrics (Princeton University Press, 2022), Hansen, Econometrics (2022), Chapter 20"
+}
